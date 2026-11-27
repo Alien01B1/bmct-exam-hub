@@ -1,0 +1,505 @@
+@U steel | Steel, Corrosion & Stainless Steel | Corrosion types and prevention, stainless steel families, SS in infrastructure, LCC, handling, welding, codes
+
+@T Corrosion
+
+Q: Define corrosion. Explain its mechanism briefly.
+TY: define
+IMP
+A: **Corrosion** is the **deterioration or destruction of a material because of reaction with its environment**.
+- It is a spontaneous **redox (electrochemical)** process converting metal to metal ions.
+- **Anode:** metal dissolves, electrons produced (oxidation).
+- **Cathode:** electrons consumed (reduction).
+- Needs a **metallic path** (electrons) and **electrolyte** (ionic current).
+Ex: Rusting of iron: 4Fe + 3O₂ → 2Fe₂O₃; Fe₂O₃ + xH₂O → rust.
+K: Deterioration; Reaction with environment; Redox; Anode; Cathode; Electrolyte
+M: Definition 1 · mechanism 1.5
+D: cell
+H: Metal apne mahaul se react karke kharab ho — corrosion. Anode ghulta hai, cathode electron leta hai.
+
+Q: Differentiate between corrosion and rusting.
+TY: diff
+A: **Rusting is a special case of corrosion**.
+|Corrosion|Rusting|
+|Deterioration of **metals and non-metals** by environment|**Oxidation of iron/steel** only|
+|Forms oxides, hydroxides, sulphides|Forms **hydrated iron oxide Fe₂O₃·xH₂O**|
+|May occur in dry or wet conditions|Needs **air and moisture**|
+Ex: Green patina on copper is corrosion, not rust.
+K: Metals and non-metals; Iron only; Fe₂O₃·xH₂O; Air and moisture
+M: 3 points 0.75 each + 0.25
+H: Har metal kharab ho = corrosion. Sirf loha laal ho = rusting.
+
+Q: Differentiate between dry and wet corrosion.
+TY: diff
+IMP
+A: Corrosion is classified by **working environment**.
+|Dry (chemical) corrosion|Wet (electrochemical) corrosion|
+|**Direct attack** of gases (O₂, CO₂, SO₂, Cl₂, H₂S) **without moisture**|Needs **anode, cathode, conductive medium**|
+|**Uniform** corrosion|**Non-uniform**|
+|Product forms at the spot|Product accumulates at **cathode**|
+Ex: High-temperature oxidation (dry) vs rebar rusting in concrete (wet).
+K: Direct gas attack; No moisture; Electrochemical; Anode cathode; Non-uniform
+M: 3 points 0.75 each + 0.25
+H: Dry = gas seedha attack, bina paani. Wet = paani mein battery jaisi cell banti hai.
+
+Q: State the factors influencing corrosion.
+TY: list
+A: Corrosion depends on the **nature of metal and its environment**.
+- **Nature of metal** — more **active metal corrodes faster**.
+- **Environment** — oxidising or reducing.
+- **Concentration/conductivity** of electrolyte.
+- **Temperature** — higher → faster.
+- **Electrode potential difference** — larger difference → more corrosion.
+Ex: Steel corrodes faster in Mumbai's saline air than in Jaipur.
+K: Active metal; Environment; Electrolyte conductivity; Temperature; Potential difference
+M: 5 factors 0.5 each
+H: Metal kitna active, mahaul, paani mein namak, garmi, aur potential ka fark.
+
+Q: Name the types of corrosion.
+TY: list
+IMP
+A: Corrosion occurs in **uniform and localised forms**.
+1. **Uniform** — whole surface thins (most common).
+2. **Galvanic** — two dissimilar metals in contact.
+3. **Crevice** — stagnant solution in gaps, under bolts.
+4. **Pitting** — small deep pits (most destructive).
+5. **Intergranular** — at grain boundaries (sensitisation).
+6. **Selective leaching** — e.g. dezincification of brass.
+7. **Erosion corrosion** — flowing fluids; 8. **Stress corrosion cracking**.
+Ex: Pump impellers suffer erosion corrosion.
+K: Uniform; Galvanic; Crevice; Pitting; Intergranular; Stress corrosion
+M: Any 8 types ~0.3 each
+MN: "U-G-C-P-I-S-E-S": Uniform, Galvanic, Crevice, Pitting, Intergranular, Selective, Erosion, Stress.
+D: corrtypes
+H: 8 tarah ka corrosion — poora, do-metal, daraar, gaddhe, grain boundary, ek tatva nikalna, behav, aur stress.
+
+Q: Explain galvanic corrosion with an example.
+TY: explain
+A: **Galvanic corrosion** occurs between **two dissimilar metals in contact in a conducting fluid** due to **potential difference**.
+- The **more active metal becomes anode** and corrodes; the noble metal is protected.
+- Severity ∝ separation in the **galvanic series**.
+- **Prevention:** avoid contact of widely separated metals, or **insulate** them.
+Ex: Zinc paint applied directly on iron, or steel bolts in copper sheet, corrode the active metal.
+K: Dissimilar metals; Potential difference; Active metal anode; Galvanic series; Insulate
+M: Definition 1 · mechanism 1 · example 0.5
+H: Do alag metal jude hon aur paani ho — jo zyada active hai wo kha jaata hai.
+
+Q: Differentiate between pitting and crevice corrosion.
+TY: diff
+A: Both are **localised** forms of corrosion.
+|Pitting corrosion|Crevice corrosion|
+|Produces **small sharp holes/pits** on surface|Occurs **inside crevices**, shielded areas|
+|Due to **local loss of passivation**, inhomogeneity|Due to **stagnant solution** in gaps|
+|Most destructive, insidious|Under gaskets, lap joints, bolt heads|
+Ex: PREN = Cr% + 3.3(Mo% + 0.5W%) + 16N% measures pitting resistance.
+K: Small holes; Loss of passivation; Stagnant solution; Gaskets lap joints; PREN
+M: 3 points 0.75 each + 0.25
+H: Pitting = chhote gehre gaddhe, crevice = daraar mein ruka paani.
+
+Q: What is PREN? Write its formula.
+TY: define
+A: **PREN (Pitting Resistance Equivalent Number)** represents a material's **resistance to pitting corrosion**, based on composition.
+- **PREN = Cr% + 3.3 (Mo% + 0.5 W%) + 16 N%**.
+- **Higher PREN → better pitting resistance**.
+- Molybdenum and nitrogen raise PREN strongly.
+Ex: 316 (with 2–3% Mo) has higher PREN than 304 → preferred in marine sites.
+K: Pitting resistance; Cr; 3.3 Mo; 16 N; Higher is better
+M: Definition 1 · formula 1 · significance 0.5
+H: Chromium, moly, nitrogen se ek number — jitna zyada, pitting utni kam.
+
+Q: Explain stress corrosion cracking and intergranular corrosion.
+TY: explain
+A: Both are **dangerous localised failures** of alloys.
+- **SCC:** simultaneous action of **tensile stress + susceptible material + specific environment** → branching cracks. e.g. stainless steel in **chlorides**, mild steel in alkalis.
+- **Intergranular:** preferential attack **at grain boundaries** due to impurity segregation/phase precipitation; e.g. **sensitisation** of stainless steel near welds.
+Ex: SCC in 316L heat-exchanger tubes exposed to chlorides.
+K: Tensile stress; Specific environment; Chlorides; Grain boundaries; Sensitisation
+M: SCC 1.25 · intergranular 1.25
+H: SCC = tanav + galat mahaul = daraar. Intergranular = grain ki seema par corrosion.
+
+Q: What is passivity? Give examples.
+TY: define
+A: **Passivity** is the **loss of chemical reactivity of certain metals/alloys** under particular conditions, so they behave like **noble metals**.
+- Due to a **thin protective oxide layer** on the surface.
+- Metals showing passivity: **Fe, Ni, Si, Cr, Ti** and alloys.
+- **Passivators** (CrO₄²⁻, NO₂⁻) are oxidising agents acting as **anodic inhibitors**.
+Ex: Chromium gives stainless steel its passive Cr₂O₃ film.
+K: Loss of reactivity; Noble behaviour; Oxide layer; Cr Ni Ti; Passivators
+M: Definition 1 · cause 0.75 · examples 0.75
+H: Metal par patli oxide parat ban jaaye to wo react karna band kar deta hai — passivity.
+
+Q: State the methods of prevention of corrosion.
+TY: list
+IMP
+A: Corrosion is controlled by **material, design, coatings, environment and electrochemical methods**.
+1. **Proper material** — passive alloys (stainless steel).
+2. **Proper design** — no crevices, good drainage, avoid dissimilar contact.
+3. **Coatings & linings** — electroplating, cladding, paint.
+4. **Altering environment** — reduce moisture, temperature, aeration.
+5. **Inhibitors** (< 0.1%) — chromates, phosphates.
+6. **Cathodic** and 7. **anodic protection**.
+Ex: Stainless steel FOB at Naupada station.
+K: Material selection; Design; Coating; Inhibitors; Cathodic protection
+M: Any 5 methods 0.5 each
+H: Achha metal, achha design, coating, mahaul badlo, inhibitor, aur cathodic protection.
+
+Q: Explain cathodic protection and its two methods.
+TY: explain
+IMP
+A: In **cathodic protection** the metal to be protected is **made the cathode**, so its dissolution is suppressed by supplying electrons.
+- **Sacrificial anode:** a **more active metal (Zn, Mg)** connected to the structure **corrodes instead** of it.
+- **Impressed current:** external DC applied; **negative terminal to the structure**, anode kept positive.
+Ex: Zinc anodes on ship hulls; impressed current on buried pipelines.
+K: Made cathode; Sacrificial anode; Zinc magnesium; Impressed current; Negative terminal
+M: Principle 1 · two methods 0.75 each
+H: Jise bachana hai use cathode bana do — ya to zinc ko qurbaan karo, ya bahar se current do.
+
+Q: State the consequences of corrosion.
+TY: list
+A: Corrosion causes **economic loss and safety hazards**.
+- **Waste of metal** — ~**25%** of annual world iron production lost.
+- **Reduced efficiency**, shutdowns.
+- **Failure of equipment**, accidents.
+- **Leakage** → health and fire hazards; **contamination**.
+- In RCC: **rust expansion → cracking, spalling**, loss of steel area.
+Ex: Corroded rebars in coastal bridges need costly repair.
+K: 25% iron wasted; Failure; Accidents; Leakage; Spalling
+M: 5 consequences 0.5 each
+H: Paisa barbaad, machine fail, durghatna, aur RCC building mein spalling.
+
+@T Corrosion-resistant materials in concrete
+
+Q: Why does steel in concrete corrode? State its effects.
+TY: why
+A: Concrete is **alkaline (pH ~12.5)** and forms a **passive film** on steel; corrosion starts when this film is destroyed.
+- **Chlorides** penetrate (seawater, de-icing salts).
+- **Carbonation** lowers pH.
+- **Effects:** rust expansion → **cracking and spalling**, **loss of steel area**, higher maintenance, reduced service life.
+Ex: Marine piers in Chennai show rust stains and spalling.
+K: Alkaline pH 12.5; Passive film; Chlorides; Carbonation; Spalling
+M: Reason 1 · causes 0.75 · effects 0.75
+H: Concrete ki alkalinity sariya ko bachati hai; chloride ya CO₂ use tod de to jung.
+
+Q: Name the corrosion-resistant reinforcement options with their limitations.
+TY: list
+A: Several **materials resist rebar corrosion**.
+- **Stainless steel rebars** — most effective; Cr₂O₃ self-repairing film; high initial cost.
+- **Epoxy-coated** rebars — delay corrosion; coating **damaged in handling**.
+- **Galvanised** steel — zinc gives sacrificial protection; less durable in severe chlorides.
+- **FRP bars** (glass, carbon, aramid) — corrosion-free; **lower modulus**, higher creep, cost.
+- **Inhibitors** (calcium nitrite), sealers, overlays.
+Ex: Marine high-chloride → duplex/austenitic SS; moderate → epoxy-coated.
+K: Stainless rebar; Epoxy-coated; Galvanised; FRP bars; Calcium nitrite
+M: 4 options with limitation 0.625 each
+H: Stainless sariya, epoxy coat, zinc coat, ya FRP bar — sabke apne fayde-nuksaan.
+
+Q: Compare stainless steel and carbon steel reinforcement.
+TY: diff
+IMP
+A: Stainless steel costs more initially but **less over its life**.
+|Feature|Stainless steel|Carbon steel|
+|Corrosion resistance|Excellent|Poor|
+|Life span|**80–100 years**|30–50 years|
+|Maintenance|Minimal|Frequent|
+|Initial / lifecycle cost|High / **often lower**|Low / higher|
+Ex: Danish marine bridge with duplex SS rebars — no corrosion after 15 years.
+K: Excellent corrosion resistance; 80–100 years; Minimal maintenance; Lifecycle cost
+M: 3 rows 0.75 each + 0.25
+H: Stainless mehenga par 100 saal tikta hai; carbon sasta par baar-baar repair.
+
+@T Stainless steel
+
+Q: Define stainless steel. Why does it not rust?
+TY: define
+IMP
+A: **Stainless steel** is an **iron alloy containing at least 10.5% chromium** (by weight), with possible Ni, Mo, Ti, N etc.
+- Chromium forms a **thin passive Cr₂O₃ film** (1–3 nm).
+- The film is **passive, tenacious and self-healing** in presence of oxygen.
+- It reforms within milliseconds, full thickness in **4–24 h**.
+Ex: Harry Brearley (Sheffield, 1913) made the first true stainless steel with 12.8% Cr.
+K: Iron alloy; Minimum 10.5% chromium; Passive film; Self-healing; Harry Brearley 1913
+M: Definition 1 · reason 1 · history 0.5
+H: 10.5% se zyada chromium — upar ek adrishya parat banti hai jo khud theek ho jaati hai.
+
+Q: Differentiate between steel and stainless steel.
+TY: diff
+A: The difference is the **chromium content and surface film**.
+|Steel (carbon)|Stainless steel|
+|Chromium **< 10.5%**|Chromium **≥ 10.5%**|
+|Surface oxide is **rust** (porous)|Surface **passive Cr₂O₃ film**|
+|Needs painting/coating|Self-repairing, low maintenance|
+Ex: SS lasts 10–20 times longer than carbon steel in the same environment.
+K: Chromium 10.5%; Rust; Passive film; Self-repairing
+M: 3 points 0.75 each + 0.25
+H: Chromium 10.5% se kam = jung. Zyada = stainless.
+
+Q: State the role of chromium's passive layer (passive, tenacious, self-renewing).
+TY: explain
+A: Chromium has great affinity for oxygen and forms a protective **chromium oxide boundary layer**.
+- **Passive:** does not react with other elements — very low chemical reactivity.
+- **Tenacious:** **adheres well**, does not chip off.
+- **Self-renewing:** if damaged, exposed chromium **instantly re-forms** the oxide.
+Ex: A scratched SS railing heals its film without painting.
+K: Chromium oxide; Passive; Tenacious; Self-renewing; Affinity for oxygen
+M: Three properties 0.75 each + 0.25
+MN: "PTS – Passive, Tenacious, Self-healing."
+H: Parat react nahi karti, chipki rehti hai, aur kharonch par khud ban jaati hai.
+
+Q: State any five properties of stainless steel.
+TY: list
+A: Stainless steel combines **corrosion resistance with strength and appearance**.
+- **Corrosion and oxidation resistance**.
+- **Fire and heat resistance**; cryogenic toughness.
+- **Hygiene / cleanability** — hospitals, kitchens.
+- **Aesthetic appearance**; many finishes.
+- **High strength-to-weight**, ease of fabrication, **recyclable**, low **life-cycle cost**.
+Ex: Over 50% of new SS is made from scrap — a "green metal".
+K: Corrosion resistance; Heat resistance; Hygiene; Aesthetics; Recyclable; Life-cycle cost
+M: 5 properties 0.5 each
+H: Jung nahi, garmi jhele, saaf rahe, sundar dikhe, recycle ho.
+
+Q: Name the five families of stainless steel with their structure.
+TY: list
+IMP
+A: Stainless steels are named by **metallurgical structure**.
+|Family|Structure|Key feature|
+|**Austenitic** (200, 300)|FCC|Most used, non-magnetic, weldable|
+|**Ferritic** (400)|BCC|Magnetic, SCC resistant, cheaper|
+|**Martensitic** (400)|BCT|Hardenable by heat treatment|
+|**Duplex**|FCC + BCC|~2× strength, chloride resistant|
+|**Precipitation hardening**|—|Very high strength (17-4PH)|
+Ex: 304 austenitic; 430 ferritic; 410 martensitic; 2205 duplex.
+K: Austenitic FCC; Ferritic BCC; Martensitic BCT; Duplex; Precipitation hardening
+M: 5 families 0.5 each
+MN: "A-F-M-D-P: All Fine Metals Don't Pit."
+D: sstypes
+H: Austenitic (sabse aam), ferritic (chumbak wala), martensitic (sakht), duplex (do-phase), PH (sabse strong).
+
+Q: State the properties and uses of austenitic stainless steel.
+TY: explain
+A: **Austenitic SS** is formed by adding **Ni (≥ 8%) or Mn + N** to Fe–Cr, giving an **FCC** structure.
+- **Excellent corrosion resistance**, hygiene, **weldability, formability**.
+- **Non-magnetic** in annealed state; hardened **only by cold work**.
+- Works from **cryogenic to ~600°C**.
+- **300 series** (Fe–Cr–Ni) and **200 series** (Fe–Cr–Mn, less Ni, ~50% higher yield).
+Ex: 304 for railings, kitchenware; 316 (with Mo) for marine works.
+K: Nickel 8%; FCC; Non-magnetic; Cold work hardening; 304 316
+M: Composition 0.75 · properties 1 · uses 0.75
+H: Nickel wala stainless — chumbak nahi pakadta, weld aasaan, sabse zyada use.
+
+Q: Differentiate between ferritic and martensitic stainless steel.
+TY: diff
+A: Both are **400-series, magnetic**, but differ in **hardenability**.
+|Ferritic|Martensitic|
+|**BCC**, Cr 12–30%, little Ni|**BCT**, Cr lower, **carbon added**|
+|**Not hardenable** by heat treatment|**Hardenable** by quench and temper|
+|Good **SCC resistance**; sinks, exhausts|High strength; **knives, surgical tools, turbine blades**|
+Ex: 430 ferritic (sinks); 410/420 martensitic (cutlery).
+K: BCC; BCT; Non-hardenable; Hardenable; Magnetic
+M: 3 points 0.75 each + 0.25
+H: Ferritic garam karke sakht nahi hota; martensitic hota hai — isliye chaaku banta hai.
+
+Q: What is duplex stainless steel? State its advantages.
+TY: define
+A: **Duplex SS** has a **two-phase structure of ~50% austenite and ~50% ferrite**.
+- **Cr 20–28%, Ni 1.5–8%**, with Mo and N.
+- **About twice as strong** as austenitic/ferritic grades.
+- Excellent resistance to **pitting, crevice and chloride SCC**.
+- **Cheaper** than high-Ni austenitics (less Ni, Mo).
+Ex: Grade 2205 for seawater piping, desalination; lean duplex 2101 for dam gates.
+K: Two phase; Austenite ferrite 50:50; Twice as strong; Chloride SCC; 2205
+M: Definition 1 · advantages 1.5
+H: Aadha austenitic, aadha ferritic — dono ke fayde, double strength.
+
+Q: What are 304 and 316 grades? What does "L" indicate?
+TY: explain
+A: **304 and 316** are the most common **austenitic** grades.
+- **304 (1.4301):** 17.5–20% Cr, 8–11% Ni — general use.
+- **316 (1.4401):** 16–18% Cr, 10–14% Ni + **2–3% Mo** → better corrosion resistance; **marine, industrial** sites.
+- **"L" (304L, 316L):** **low carbon** → reduced **sensitisation** and intergranular corrosion at **welds**.
+Ex: Specify 316L for welded coastal railings.
+K: 304; 316 molybdenum; Marine; L = low carbon; Sensitisation at welds
+M: 304 0.75 · 316 0.75 · L meaning 1
+H: 316 mein moly — samundar ke liye. L = kam carbon, weld ke paas corrosion nahi.
+
+Q: State the applications of stainless steel in infrastructure.
+TY: list
+A: SS suits **aggressive, coastal and high-footfall** infrastructure.
+- **Foot over bridges, ROBs, rail bridges** — girders, railings.
+- **Building facades**, curtain walls, roofing, canopies.
+- **Railway/metro stations, airports**, bus terminals.
+- **Port structures**, seawalls, piers; **dams** (gates).
+- **Rebars**, fasteners, anchors, security barriers.
+Ex: Bhayandar FOB (IRS 350CR) and Himalaya FOB at CSMT Mumbai.
+K: Foot over bridges; Facades; Stations; Port structures; Rebars
+M: 5 applications 0.5 each
+H: FOB, station, airport, port aur dam — jahan jung ka khatra ho.
+
+Q: Why is stainless steel preferred for foot over bridges in coastal areas?
+TY: why
+A: Coastal air is **humid and chloride-rich**, causing rapid rusting of carbon steel.
+- SS gives **superior corrosion resistance** → long life.
+- **Low maintenance** — no frequent repainting; lower **life-cycle cost**.
+- **High strength** and reliability for heavy foot traffic.
+- Retains **aesthetic appeal**.
+Ex: Himalaya FOB at CSMT, Mumbai; Naupada & Srikakulam FOBs near the coast.
+K: Chlorides; Corrosion resistance; Low maintenance; Life-cycle cost; Aesthetics
+M: Reason 0.5 · 4 benefits 0.5 each
+H: Samundar ke paas namak — normal steel jaldi sadta hai. Stainless kam maintenance mein lamba chalta hai.
+
+@T Sustainability & life cycle costing
+
+Q: What is life cycle costing (LCC)? What does it include?
+TY: define
+IMP
+A: **LCC** is a method to calculate the **total cost of owning and operating a structure over its whole life**, not just the initial cost.
+- **Initial** construction cost (materials, labour, design).
+- **Maintenance** (inspection, cleaning, repainting).
+- **Repair and rehabilitation**.
+- **End-of-life** (demolition, replacement), minus scrap value.
+- Uses **discounting** to present value for fair comparison.
+Ex: Lean duplex dam gate vs IS 2062 gate — carbon steel ~5.5× costlier over 50 years.
+K: Total cost over life; Initial; Maintenance; Repair; End-of-life; Discounting
+M: Definition 1 · components 1.5
+H: Sirf kharidne ka daam nahi — poori umar ka kharcha jodo. Yahi LCC.
+
+Q: State the three pillars of sustainability in construction.
+TY: list
+A: **Sustainability** = meeting today's needs **without compromising future generations**.
+- **Economic:** efficient use of money, savings over time.
+- **Environmental:** reduce waste, energy, emissions, resource use.
+- **Social:** safety, health, well-being of communities.
+- Goal: **durable, efficient** infrastructure with minimal negative impact.
+Ex: Recyclable SS supports all three pillars.
+K: Economic; Environmental; Social; Future generations
+M: Definition 1 · 3 pillars 0.5 each
+H: Paisa, paryavaran aur samaaj — teeno ka dhyaan.
+
+Q: How does LCC support choosing stainless steel over carbon steel?
+TY: explain
+A: LCC shows that a **higher initial cost can give a lower total cost**.
+- **Carbon steel:** cheaper initially but needs **frequent painting and repairs**.
+- **Stainless steel:** costlier initially but **minimal maintenance**, longer life.
+- Over **50–100 years**, carbon steel's total cost is **much higher**.
+- Also less disruption and better resource use → sustainability.
+Ex: Radial gate study: LCC of IS 2062 ≈ ₹2.93 Cr vs lean duplex ≈ ₹0.51 Cr over ~50 years.
+K: Higher initial cost; Lower maintenance; 50–100 years; Break-even; Lower total cost
+M: Argument 2 · example 0.5
+H: Shuru mein mehenga, par baad ka kharcha bachta hai — lambi umar mein stainless sasta.
+
+@T Handling, welding & codes
+
+Q: State good practices for handling and fabrication of stainless steel.
+TY: list
+A: The biggest rule is **avoiding iron contamination**, which causes rust spots.
+- Use **only stainless-steel brushes and hammers**.
+- **Wood/plastic separators**; no contact with mild steel shelves.
+- **Non-metallic straps**, not steel ropes, for lifting.
+- **Mark on protective polythene**, not on bare sheet.
+- Keep away from **grinding sparks** of carbon steel; remove weld oxide.
+Ex: "Tea staining" on posts is often due to bad workmanship.
+K: Iron contamination; SS brushes; Separators; Non-metallic straps; Grinding sparks
+M: 5 practices 0.5 each
+H: Normal lohe ka sparsh bhi stainless pe jung ka daag laata hai — alag rakho.
+
+Q: Name the welding methods used for stainless steel.
+TY: list
+A: Stainless steel is commonly joined by **arc welding processes**.
+1. **GTAW / TIG** — non-consumable tungsten, argon shield; clean, precise; slow.
+2. **GMAW / MIG** — consumable wire, inert gas; faster, easy.
+3. **SMAW / stick** — flux-coated electrode; versatile.
+4. **FCAW** — flux-cored arc.
+5. **PAW** — plasma arc.
+Ex: Filler metals 308L/316L used for ferritic utility grades.
+K: TIG; MIG; SMAW; FCAW; Plasma arc
+M: 5 methods 0.5 each
+H: TIG, MIG, stick, flux-cored aur plasma — stainless ki welding ke tareeke.
+
+Q: Differentiate between TIG and MIG welding.
+TY: diff
+A: Both are **gas-shielded arc** processes.
+|TIG (GTAW)|MIG (GMAW)|
+|**Non-consumable tungsten** electrode|**Consumable wire** electrode, continuously fed|
+|**High quality, clean**, no spatter; thin sheets|**Faster**, easier; thicker sections|
+|Slow, needs skilled operator|Deeper penetration, no slag cleaning|
+Ex: TIG for SS handrails; MIG for fabricated girders.
+K: Tungsten non-consumable; Consumable wire; Clean welds; Faster; Inert gas
+M: 3 points 0.75 each + 0.25
+H: TIG = tungsten jo pighalta nahi, saaf weld. MIG = taar jo pighal ke weld banata hai, tez.
+
+Q: Explain the AWS electrode designation E6010 and E-308-16.
+TY: explain
+A: AWS numbers tell **strength, position and current** of electrodes.
+- **E** = electrode for arc welding.
+- **E6010:** 60 → **60,000 psi** tensile; 1 → **all positions**; 0 → coating/current type (DC reverse).
+- **Stainless E-308-16:** 308 → **AISI type of SS**; 16 → all positions, **AC or DC reverse**.
+Ex: Electrodes exposed > 2–3 h to damp must be oven-dried 2 h at 500°F.
+K: E = electrode; 60,000 psi; Position digit; 308 SS type; AC DC
+M: E6010 1.25 · E-308-16 1.25
+H: E6010: 60 hazaar psi, har position. E-308-16: 308 type stainless, har position.
+
+Q: Name two surface crack detection methods for welds.
+TY: list
+A: Welds are inspected by **NDT** since a good look does not ensure internal quality.
+- **Liquid penetrant testing (PT):** clean → apply dye → wait 1–3 h → remove excess → apply **developer** → cracks visible.
+- **Magnetic particle testing (MT):** magnetise part; particles **gather at discontinuities**.
+- Weld defects: **cracks, lack of fusion, slag inclusion, porosity, undercut**.
+Ex: MT works only on magnetic (ferritic) steels.
+K: Liquid penetrant; Developer; Magnetic particle; Discontinuities; Porosity
+M: PT 1 · MT 1 · defects 0.5
+H: Rang (dye) se daraar dikhaao, ya chumbak ke kanon se.
+
+Q: Differentiate between code, standard and specification.
+TY: diff
+IMP
+A: They differ in **authority and purpose**.
+|Code|Standard|Specification|
+|**Enforceable by law/contract**|Globally accepted **"how-to"** instructions|**Must-meet** contract requirements|
+|Written by govt/approved body|Public organisation or govt|**Private companies**|
+|ASME, BS, IS, DIN|ASTM, SAE, ISO|EIL, BEML specs|
+Ex: A standard becomes a code when adopted by law or contract.
+K: Enforceable by law; How-to; Must meet; ASME IS; ASTM ISO
+M: Each 0.75 + 0.25
+H: Code = kanooni niyam, standard = kaise karna hai, specification = company ki extra maang.
+
+Q: Explain the ASTM designation system with an example.
+TY: explain
+A: ASTM designations use a **letter + sequential number + year**.
+- Example **ASTM A 582/A 582M-95b (2000)**:
+- **A** = ferrous metal; **582** = sequential number (no meaning of properties).
+- **M** = metric (SI) units.
+- **95b** = adopted 1995, third revision ("b"); **(2000)** = re-approval year.
+- ASME adopts as **SA-xxx** (e.g. SA213 = A213).
+Ex: ASTM A240 covers stainless plate and sheet.
+K: A ferrous; Sequential number; M metric; Year of revision; Re-approval
+M: Structure 1.5 · example 1
+H: A = loha, number = kram, M = metric, 95b = 1995 ka teesra revision.
+
+Q: State the EN/ASTM designations of common stainless steel mill finishes.
+TY: list
+A: Finishes are designated by **EN codes with ASTM equivalents**.
+- **1D / No. 1:** hot rolled, heat treated, pickled — rough (Ra 4–7 µm).
+- **2B / No. 2B:** cold rolled, annealed, pickled, **skin passed** — smooth (Ra 0.1–0.5).
+- **2D / No. 2D:** cold rolled, pickled — matt.
+- **2R / BA:** **bright annealed**, reflective.
+- **2J / No. 4:** brushed; **2P / No. 7–8:** bright polished.
+Ex: No. 4 brushed finish for lift panels.
+K: 1D No.1; 2B; 2D matt; BA bright annealed; No.4 brushed
+M: 5 finishes 0.5 each
+H: 1D khurdura, 2B smooth, BA chamakdaar, No.4 brush wala.
+
+@G Corrosion :: Destruction of a material by reaction with its environment
+@G Rusting :: Corrosion of iron forming Fe₂O₃·xH₂O
+@G Galvanic corrosion :: Corrosion of the more active of two dissimilar metals in contact
+@G Pitting :: Localised corrosion forming small deep holes
+@G PREN :: Cr% + 3.3(Mo% + 0.5W%) + 16N%
+@G Passivity :: Inert state of a metal due to protective oxide film
+@G Cathodic protection :: Making a structure the cathode to stop corrosion
+@G Sacrificial anode :: Active metal (Zn, Mg) that corrodes to protect steel
+@G Stainless steel :: Iron alloy with ≥ 10.5% chromium
+@G Austenitic SS :: FCC, Ni-bearing, non-magnetic (300/200 series)
+@G Ferritic SS :: BCC, magnetic, non-hardenable (e.g. 430)
+@G Martensitic SS :: BCT, hardenable by heat treatment (e.g. 410)
+@G Duplex SS :: ~50% austenite + 50% ferrite; twice as strong
+@G Sensitisation :: Chromium carbide formation at grain boundaries near welds
+@G LCC :: Life cycle costing — total cost over service life
+@G Code :: Standard made enforceable by law or contract

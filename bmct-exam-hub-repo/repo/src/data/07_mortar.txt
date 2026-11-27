@@ -1,0 +1,322 @@
+@U mortar | Mortar | Module 6 · classification, functions, cement/lime/surkhi/mud mortars, special mortars, tests, grout, guniting
+
+@T Introduction & classification
+
+Q: Define mortar. How is it proportioned?
+TY: define
+IMP
+A: **Mortar** is a **paste obtained by mixing water with fine aggregate (sand) and a binding material** (clay, gypsum, lime, cement or combinations).
+- Proportioned **by volume or weight per 1 m³**.
+- **Simple mortar:** one binder, e.g. cement mortar **1:4**.
+- **Combined mortar:** two binders/admixtures, e.g. **1:0.4:5** (cement : clay : sand).
+Ex: Taj Mahal and Indian forts used lime mortar.
+K: Paste; Sand; Binding material; Water; Simple and combined mortar
+M: Definition 1 · proportioning 1 · example 0.5
+H: Ret + binder (cement/chuna) + paani = mortar. Eenton ko jodne wala masala.
+
+Q: Classify mortars on various bases.
+TY: list
+IMP
+A: Mortars are classified by **density, binder, application and strength**.
+- **Bulk density:** heavy (**> 1500 kg/m³**) and light-weight (**< 1500**, pumice, slag).
+- **Binder:** cement, lime, gypsum, **mud**, composite (surkhi, cement–lime, cement–clay).
+- **Application:** brick-laying, finishing, special (acoustic, X-ray, oil-well).
+- **Strength:** **nine grades**, 0.4 to 30 N/mm².
+Ex: Cement–lime (gauged) mortar is a composite mortar.
+K: Bulk density 1500; Binding material; Application; Nine grades; Composite
+M: 4 bases 0.625 each
+D: mortarcls
+H: Vajan, binder, kaam aur strength — char tarah se mortar ka classification.
+
+Q: State the functions of mortar.
+TY: list
+A: Mortar **binds masonry units** and provides a uniform, protective surface.
+- **Binds** bricks/stones; provides **strength and stability**.
+- **Fills joints**, gaps and holes; makes structure **homogeneous**.
+- **Pointing:** rigidity and protection; **plastering:** smooth surface.
+- Provides **base for finishing** (paint, wash).
+- In concrete, **binds aggregates** into a solid mass.
+Ex: 10 mm mortar joints in brickwork distribute load evenly.
+K: Binds units; Fills joints; Homogeneous mass; Plastering; Pointing
+M: 5 functions 0.5 each
+H: Eenton ko jodna, gap bharna, deewar ek jaisi banana, plaster aur pointing.
+
+Q: State the characteristics of a good mortar.
+TY: list
+IMP
+A: Good mortar must be **strong, workable and durable**.
+- **Adequate strength** and **good bond** with units.
+- **Resistance to weathering** and rain penetration.
+- Good **mobility, placeability and water retention** when green.
+- **Joints should not crack**; cheap and durable; harmless to masonry.
+Ex: Too strong a mortar with weak bricks is ineffective and may crack.
+K: Adequate strength; Good bond; Weather resistance; Water retention; No cracks
+M: 5 characteristics 0.5 each
+H: Mazboot, achha chipakne wala, paani rokne wala, aur crack na hone wala mortar.
+
+Q: Define mobility, placeability and water retention of mortar.
+TY: define
+A: These are properties of **green (fresh) mortar**.
+- **Mobility:** the **consistency** of mortar, from stiff to fluid.
+- **Placeability:** ease of **spreading mortar in a thin, uniform layer**.
+- **Water retention:** ability to **retain water and not stratify** during transport; prevents loss to porous bricks.
+- Poor retention → insufficient hydration → weak mortar; improved by **plasticizers**.
+Ex: Pure cement mortar is stiff and needs plasticizer for placeability.
+K: Consistency; Thin uniform layer; Retain water; Plasticizers
+M: Each definition 0.75 + 0.25 note
+H: Mobility = kitna patla, placeability = kitna aasaani se phailta hai, water retention = paani pakad ke rakhna.
+
+Q: State the functions of sand, surkhi and water in mortar.
+TY: list
+A: Each ingredient of mortar has a **specific role**.
+- **Sand:** acts as adulterant, **increases crushing strength**, **reduces shrinkage**; in lime mortar allows **CO₂ penetration** for carbonation.
+- **Surkhi:** economical; gives **hydraulic property** to lime mortar.
+- **Water:** **lubricates** aggregates, spreads binder, causes **hydration**; pH ≥ 6.
+- **Molasses (gur):** makes fat lime mortar **set quickly** (1:80 with water).
+Ex: Fly ash/cinders can replace surkhi in lime mortar.
+K: Sand reduces shrinkage; Surkhi hydraulic; Water hydration; Molasses
+M: Sand 1 · surkhi 0.75 · water 0.75
+H: Ret = shrinkage kam, surkhi = lime ko paani mein set hone laayak, paani = hydration.
+
+Q: State the factors affecting strength of mortar.
+TY: list
+A: Mortar strength depends on **mix, sand and conditions**.
+- Strength **decreases as sand proportion increases**.
+- **Fine sand needs ~2× more cement** than coarse sand for same strength.
+- **Excess water** lowers density and strength; even small **mica** reduces strength.
+- **Cold weather** slows strength gain; very strong mortars cause **shrinkage cracks**.
+Ex: 1:10 cement mortar is too weak — porous joints, poor frost resistance.
+K: Sand proportion; Fine sand more cement; Excess water; Mica; Cold weather
+M: Any 5 factors 0.5 each
+H: Ret zyada = kamzor. Bareek ret mein double cement lagta hai.
+
+@T Types of mortar
+
+Q: Give mix proportions of cement mortar for different works.
+TY: list
+IMP
+A: Cement mortar = **cement + sand + water**; proportion depends on work.
+|Work|Cement : Sand|
+|Masonry|1 : 4–5|
+|Plaster (interior / exterior)|1 : 4 / 1 : 5–6|
+|Pointing|1 : 1–3|
+|Reinforced brickwork|1 : 3|
+|Foundation|1 : 3–4|
+Ex: Use within **30 minutes** of adding water; cure **7 days**.
+K: 1:4 masonry; 1:3 reinforced brickwork; 1:1–3 pointing; 30 minutes
+M: Any 4 proportions 0.5 each + precaution 0.5
+H: Masonry 1:4–5, pointing 1:1–3, RB 1:3. Paani daalne ke 30 minute ke andar use karo.
+
+Q: List the steps of manual mixing of cement mortar.
+TY: steps
+A: Manual mixing is used for **small quantities**.
+1. **Sieve, wash and dry** the sand.
+2. Spread sand on a **pucca platform**; spread cement over it.
+3. **Mix dry** until uniform colour.
+4. Form a **depression** in the middle; add water.
+5. Mix **from edges inward**; finish with spades to a workable mortar.
+Ex: Large quantities use mechanical (e.g., turbulent) mixers.
+K: Sieve sand; Dry mix; Uniform colour; Depression; Edges inward
+M: 5 steps 0.5 each
+H: Ret chhaano, cement milao sookha, beech mein gaddha, paani daalo, kinaare se andar milao.
+
+Q: What is lime mortar? State its advantages and limitations.
+TY: define
+A: **Lime mortar** is prepared by mixing **lime + sand + water** (fat or hydraulic lime).
+- **Fat lime** hardens by **loss of water + absorption of CO₂** (slow carbonation); **hydraulic lime** hardens **under water**.
+- **Advantages:** good **plasticity**, placeability, cohesion, **very little shrinkage**.
+- **Limitations:** **gains strength very slowly**; not for **damp/water-logged** areas.
+Ex: Hydraulic lime mortar used within 1 day; fat lime within 2–3 days.
+K: Fat lime; Hydraulic lime; Carbonation; Little shrinkage; Slow strength
+M: Definition 1 · advantages 0.75 · limitations 0.75
+H: Chuna mortar — narm, kam sikudta, par bahut dheere sakht hota hai.
+
+Q: Differentiate between cement mortar and lime mortar.
+TY: diff
+IMP
+A: They differ in **binder, hardening and strength**.
+|Cement mortar|Lime mortar|
+|Binder: **Portland cement**|Binder: **fat/hydraulic lime**|
+|Hardens by **hydration**, quickly|Hardens by **carbonation** (fat lime), slowly|
+|**High strength**, suits damp & RCC works|Low strength; **good plasticity, little shrinkage**|
+|Use within **30 min**|Use within **36 h** (kept damp)|
+Ex: DPC uses cement mortar; heritage repair uses lime.
+K: Hydration; Carbonation; High strength; Plasticity; 30 min vs 36 h
+M: 3 points 0.75 each + 0.25
+H: Cement = jaldi aur strong. Lime = dheema, narm, kam crack.
+
+Q: What is surkhi mortar? Give its proportions.
+TY: define
+A: **Surkhi mortar** is prepared like lime mortar but **surkhi (burnt clay powder) replaces sand**.
+- Surkhi should **pass 4.75 mm** sieve; **< 15% pass 150 µm**.
+- Proportions: **surkhi mortar 1 : 2** (lime : surkhi); **lime–surkhi–sand 1 : 1 : 1**.
+- Gives **hydraulic property** and economy.
+- Used for **masonry and foundations**.
+Ex: Common in old Indian buildings and canals.
+K: Burnt clay; Replaces sand; 4.75 mm; 1:2; Hydraulic
+M: Definition 1 · requirements 0.75 · proportions/use 0.75
+H: Pisi hui eent (surkhi) + chuna = surkhi mortar. Ret ki jagah surkhi.
+
+Q: What is gauged mortar? State its advantages.
+TY: define
+A: **Gauged (lime–cement) mortar** is made by **mixing cement and lime** with sand.
+- **Higher water retentivity and workability**.
+- **Better bonding**; **improved frost resistance**.
+- Gives a **smooth plaster finish**; helps **autogenous healing** of cracks.
+- Mixes: outside wall **1:1:6 or 1:2:9**; inside **1:2:9 or 1:3:12**.
+Ex: Used for building construction and plastering.
+K: Cement + lime; Water retention; Workability; Frost resistance; 1:1:6
+M: Definition 1 · advantages 1 · mix 0.5
+H: Cement + chuna dono — cement ki taakat, chune ki narmi.
+
+Q: What is mud mortar? How is it prepared?
+TY: define
+A: **Mud mortar** is the **cheapest mortar**, made from **local earth/clay nodules + water**, often with cow dung or fibres.
+1. Remove top **150–200 mm** soil.
+2. Dig clay, wet, **mature 1–2 days**.
+3. Add **fibres** (cow dung, straw) to prevent cracks.
+4. **Knead** thoroughly.
+- Uses: masonry and plaster in **low-cost/temporary houses**; may be sprayed with **bitumen** for water resistance.
+Ex: Rural kuccha houses.
+K: Cheapest; Clay nodules; Cow dung fibres; Mature 1–2 days; Low-cost houses
+M: Definition 1 · preparation 1 · use 0.5
+H: Mitti + gobar + paani — gaon ke kachche ghar ka mortar.
+
+@T Special mortars
+
+Q: Name any five special mortars with their uses.
+TY: list
+IMP
+A: **Special mortars** are made for specific functions.
+- **Joint-filling** (precast RCC): cement + quartz sand, ≥ M10.
+- **Injection** (prestressed ducts): ≥ M40, viscosity reducers.
+- **Packing** (oil wells, tunnels): cement–sand–loam.
+- **Damp-proofing:** SRPC/pozzolana cement, 1:2.5–1:3.5.
+- **Sound-absorbing** (600–1200 kg/m³), **fire-shielding** (aluminous cement + fire-brick powder), **X-ray shielding** (> 2200 kg/m³).
+Ex: X-ray rooms in hospitals are plastered with heavy barite mortar.
+K: Injection mortar; Damp-proofing; Sound-absorbing; Fire-shielding; X-ray shielding
+M: 5 mortars with use 0.5 each
+H: Har special kaam ke liye mortar — awaaz rokne, aag rokne, X-ray rokne wala.
+
+Q: What are fire-shielding and X-ray shielding mortars?
+TY: explain
+A: Both protect against **heat or radiation**.
+- **Fire-shielding:** **aluminous cement + powdered fire bricks (1:2)**; excellent fire resistance; for **furnace refractory brickwork** (trade name Accoset 50).
+- **X-ray shielding:** **heavy mortar > 2200 kg/m³**; Portland/slag cement with **heavy rock sand**; admixtures of H, Li, Cd; plaster for **X-ray rooms**.
+Ex: Kiln linings use fire-shielding mortar.
+K: Aluminous cement; Fire bricks 1:2; Heavy mortar > 2200; X-ray cabinets
+M: Fire 1.25 · X-ray 1.25
+H: Aag ke liye fire-brick powder wala, X-ray ke liye bahut bhaari mortar.
+
+Q: How is mortar selected for different works?
+TY: explain
+A: Mortar is selected based on **strength, exposure and type of work**.
+- **Cement mortar:** strength, durability, **damp-proofing, RCC works** (DPC 1:2, RB 1:3).
+- **Hydraulic lime:** where strength + water resistance needed.
+- **Fat lime:** thin joints, smooth plaster.
+- **Lime–cinder:** economical for internal non-structural works.
+- Brick < 5 MPa → **1:6 or 1:2:9**; brick > 25 MPa → **1:3**.
+Ex: General brickwork 1:6; brickwork below ground 1:3–1:4.
+K: Damp-proof 1:2; Hydraulic lime; Fat lime thin joints; Brick strength
+M: Any 4 selection rules 0.5 each + example 0.5
+H: Kaam aur eent ki taakat dekh ke mortar chuno — DPC 1:2, normal deewar 1:6.
+
+@T Testing, grout & guniting
+
+Q: Name the tests on mortar.
+TY: list
+A: Mortars are tested for **strength, bond and durability**.
+1. **Compressive strength** – 70.6 mm cubes, 28 days.
+2. **Tensile strength** – briquettes in testing machine.
+3. **Adhesion to brick** – pull two bonded bricks apart.
+4. **Brickwork in compression** – masonry prisms.
+5. **Permeability test** – water flow under 1 N/mm² pressure; coefficient k.
+Ex: Cement mortar cubes are cured in water, lime mortar in air.
+K: 70.6 mm cubes; Briquettes; Adhesion; Masonry prism; Permeability
+M: 5 tests 0.5 each
+H: Cube todo, briquette kheencho, eent se chipakna dekho, prism dabao, paani ka risaav napo.
+
+Q: Explain the permeability test of mortar.
+TY: explain
+A: The **permeability test** measures **water flow through a specimen** to assess **water-tightness and durability**.
+1. Cast specimens in split moulds; **cure 28 days at 27 ± 2°C**.
+2. Clean surfaces; fill cell with water.
+3. Apply pressure **1 N/mm²** (0.5–1.5).
+4. Collect percolated water till **steady flow**; continue **100 h**.
+- Coefficient **k = Q / (A·T·H/L)**.
+Ex: Useful to compare leaching resistance of cements.
+K: Water-tightness; 1 N/mm² pressure; Steady flow; 100 hours; Coefficient k
+M: Purpose 0.75 · procedure 1 · formula 0.75
+H: Paani dabaav se dhakelo, kitna paar nikla — usse permeability.
+
+Q: Differentiate between mortar and grout.
+TY: diff
+IMP
+A: **Grout** is **cement mortar of fluid consistency** used to fill voids and cracks.
+|Mortar|Grout|
+|**Stiff** consistency|**Fluid** consistency|
+|**Spread with trowel**|**Poured or pumped** under pressure|
+|Masonry joints, plaster|Cracks, voids, **tunnel linings, soil injection**|
+Ex: Cracks in dams are grouted after hardening.
+K: Stiff; Fluid; Trowel; Pumped under pressure; Fill cracks
+M: 3 points 0.75 each + 0.25
+H: Mortar gaadha — karni se lagao. Grout patla — pump se daraar mein bharo.
+
+Q: State the composition and applications of grout.
+TY: explain
+A: Grout = **cement + fine/coarse sand + water (low w/c)** + admixtures.
+- Admixtures: **accelerators** (CaCl₂), **retarders** (gypsum), **gas-forming** (Al powder), **workability** agents (fly ash, bentonite).
+- Uses: filling **cracks in dams**, space behind **tunnel linings**, hollow blocks, **soil grouting** for bearing capacity.
+- Fine cracks → **chemical grouts** forming gel.
+Ex: Compressive strength of cement grout 20–27 N/mm².
+K: Low w/c; Admixtures; Dams; Tunnel linings; Soil grouting
+M: Composition 1 · applications 1.5
+H: Grout se dam ki daraar, tunnel ke peeche ki jagah aur kamzor mitti bharte hain.
+
+Q: Define guniting. Explain the process.
+TY: define
+IMP
+A: **Guniting** is the **application of mortar/concrete under pneumatic pressure through a cement gun**.
+1. Dry mix (cement + sand) loaded into the gun.
+2. Conveyed pneumatically; **water added at nozzle**.
+3. High-velocity jet strikes surface; **coarse particles rebound**, fine grout bonds.
+4. Built in layers **40–50 mm**; remove rebound before next layer.
+- Result: dense, strong, excellent bond; 28-day strength ≈ **42 N/mm²**.
+Ex: Swimming pool and tunnel linings.
+K: Pneumatic pressure; Cement gun; Water at nozzle; Rebound; 40–50 mm layers
+M: Definition 1 · process 1.5
+D: gunite
+H: Hawa ke zor se mortar phenkna — nozzle pe paani milta hai, ghana aur mazboot coat banta hai.
+
+Q: State the uses and precautions of guniting.
+TY: list
+A: Guniting suits **thin sections, linings and repairs**.
+- **Uses:** shells, folded plates; **tunnel and pool linings**; repair of **fire/earthquake-damaged** concrete; slope stabilisation; protective coats.
+- **Precautions:** water pressure > air pressure; **clean damp surface**; start from bottom; nozzle **0.6–1.5 m**; velocity ≤ 140 m/s; **do not reuse rebound**.
+Ex: Rebound loss: walls 40%, overhead 50%, columns 65%.
+K: Thin sections; Tunnel lining; Repair; Nozzle 0.6–1.5 m; No rebound reuse
+M: Uses 1.25 · precautions 1.25
+H: Patli deewar, tunnel, repair ke liye. Rebound dobara mat use karo.
+
+Q: State the precautions in using mortar.
+TY: list
+A: Mortar must be used **fresh, on wet units and cured**.
+- **Timely use:** cement mortar within **30 min**; lime mortar within **36 h** (kept damp).
+- **Frost protection:** avoid frosty weather.
+- **Soak bricks/blocks** before use.
+- **Cure** by sprinkling water **7–10 days**; protect from sun and wind.
+- Use only needed water; neat joints, even surfaces.
+Ex: Dry bricks suck water from mortar and weaken joints.
+K: 30 minutes; 36 hours; Soak bricks; Cure 7–10 days; Frost
+M: 5 precautions 0.5 each
+H: Jaldi use karo, eent bhigo ke lagao, 7–10 din paani do.
+
+@G Mortar :: Paste of binder, sand and water used to bind masonry units
+@G Surkhi :: Powdered burnt clay used as hydraulic pozzolana in lime mortar
+@G Gauged mortar :: Cement–lime–sand mortar
+@G Fat lime :: High-CaO lime that hardens by carbonation
+@G Hydraulic lime :: Lime with clay impurities that sets under water
+@G Water retention :: Ability of mortar to hold water without separating
+@G Grout :: Fluid cement mortar poured/pumped into voids and cracks
+@G Guniting :: Pneumatic application of mortar through a cement gun
+@G Rebound :: Material bouncing off during guniting; never reused

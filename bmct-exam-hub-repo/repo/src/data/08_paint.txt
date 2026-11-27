@@ -1,0 +1,382 @@
+@U paint | Paints, Varnishes & Washes | Module 7 · components, characteristics, PVC, types, painting procedures, defects, varnish, polish
+
+@T Introduction & components
+
+Q: State the objectives of surface finishing materials like paints.
+TY: list
+A: Surface finishes **protect and decorate** surfaces.
+- **Protection** from mechanical, chemical and weather deterioration.
+- **Decoration** — smooth, colourful finish.
+- **Water resistance** of RCC surfaces.
+- **Hygiene** — prevent bacteria and fungus.
+- **Corrosion prevention** of metals; **preservation of wood**.
+Ex: Red-oxide primer on steel window grills prevents rust.
+K: Protection; Decoration; Water resistance; Hygiene; Corrosion prevention
+M: 5 objectives 0.5 each
+H: Paint = suraksha + sundarta. Jung, nami, fungus se bachaata hai.
+
+Q: Name the components of paint and state their functions.
+TY: list
+IMP
+A: Paint consists of **base, vehicle, thinner, drier and colouring pigment**.
+- **Base pigment:** main body, **opacity**, durability — white lead, red lead, aluminium powder.
+- **Vehicle/binder:** binds particles, **spreads paint** — linseed oil, resins.
+- **Solvent/thinner:** adjusts **viscosity** — turpentine.
+- **Drier:** **speeds drying** — cobalt, lead, manganese compounds.
+- **Colouring pigment/extender:** colour; extenders **reduce cost**.
+Ex: Linseed oil is the classic vehicle of oil paints.
+K: Base; Vehicle; Thinner; Drier; Pigment extender
+M: 5 components 0.5 each
+MN: "BVTDP – Big Vans Take Delhi Passengers."
+D: paintcomp
+H: Base = body, vehicle = gond, thinner = patla karna, drier = jaldi sukhana, pigment = rang.
+
+Q: State the characteristics of a good paint.
+TY: list
+A: A good paint must **apply easily and last long**.
+- **Workable consistency**, **good spreading** capacity.
+- **Adequate film thickness**; proper **drying time**.
+- **Weather resistance**; resist cracking, peeling, flaking.
+- Attractive, **colour-stable** finish.
+- **Non-toxic** and **economical**.
+Ex: Exterior emulsion must withstand monsoon and summer sun.
+K: Spreading capacity; Drying time; Weather resistance; Colour stability; Non-toxic
+M: 5 characteristics 0.5 each
+H: Achha paint — aasaani se lage, zyada area dhake, jaldi sukhe, rang na ude, zehreela na ho.
+
+Q: Define covering power of paint. On what does it depend?
+TY: define
+A: **Covering power (spreading capacity)** is the **ability of paint to cover a given area with a specific quantity** at suitable consistency.
+- Depends on **type and quality** of paint and constituents.
+- **Nature of surface** (wood, metal, plaster).
+- **Number of coats**.
+- Typical: lead primer on wood **10 m²/L**; gloss paint 11 m²/L; varnish 2nd coat **15 m²/L**.
+Ex: Used to estimate litres needed for a building.
+K: Area per litre; Type of paint; Nature of surface; Number of coats
+M: Definition 1 · factors 1 · values 0.5
+H: Ek litre paint kitna area dhakta hai — wahi covering power.
+
+Q: Define pigment volume concentration (PVC). What is CPVC?
+TY: define
+IMP
+A: **PVC** is the **volume of pigment as % of total volume of non-volatile constituents** in paint: PVC = Vp / (Vp + Vnon-volatile vehicle) × 100.
+- **CPVC:** point at which there is **just enough binder to wet all pigment particles**.
+- **Below CPVC:** good gloss, adhesion, durability.
+- **Above CPVC:** porous film, low durability, more permeability.
+- Flat **50–75%**, semi-gloss **35–45%**, gloss **25–35%**.
+Ex: Extenders raise PVC, lowering gloss and cost.
+K: Pigment volume; Non-volatile; Critical PVC; Gloss; Permeability
+M: Definition 1 · CPVC 1 · ranges 0.5
+H: Paint mein pigment kitna hai binder ke mukable. Zyada PVC = matt aur kamzor, kam PVC = chamakdaar.
+
+Q: State the considerations in choosing a paint.
+TY: list
+A: Paint choice depends on **surface, environment and purpose**.
+- **Nature of surface** — plaster, wood or metal.
+- **Moisture** in material → breathable (cement) paints.
+- **Alkalinity** → alkali-resistant primers.
+- **Humidity**; **purpose** (decorative, antifungal, protective).
+- **Cost** and **colour stability** (bright colours fade faster).
+Ex: Fresh plaster is alkaline — needs alkali-resistant primer.
+K: Nature of surface; Moisture; Alkalinity; Purpose; Cost
+M: 5 points 0.5 each
+H: Surface kaisa hai, nami, alkalinity, kaam aur budget dekh ke paint chuno.
+
+@T Types of paints
+
+Q: State the composition and uses of oil paint and enamel paint.
+TY: explain
+A: Both are common decorative paints.
+- **Oil paint:** base + pigment + drier + vehicle (oil); **self-priming**, needs **three coats** (primer, undercoat, finish); general decorative use.
+- **Enamel paint:** white lead/zinc white + oil + petroleum spirit + **resin**; forms **hard, glossy, acid- and alkali-resistant** surface; interior and exterior.
+Ex: Synthetic enamel on doors, windows and steel grills.
+K: Oil vehicle; Three coats; Resin; Hard glossy; Acid alkali resistant
+M: Oil 1.25 · Enamel 1.25
+H: Oil paint — teen coat. Enamel — sakht aur chamakdaar, darwaze-khidki ke liye.
+
+Q: State the characteristics and uses of aluminium, cement and bituminous paints.
+TY: list
+A: These are **special-purpose paints**.
+- **Aluminium paint:** fine Al in varnish → **metallic film**, resists **corrosion and heat**; gas tanks, **hot-water pipes, radiators**.
+- **Cement paint:** white cement + pigment + filler, **dry powder** mixed with water; **rough exterior surfaces**; not for freezing climates.
+- **Bituminous paint:** bitumen in oil/petroleum; **black, waterproof**; **underwater ironwork**, damp places.
+Ex: Water tank exteriors often get cement paint.
+K: Aluminium heat resistant; Cement paint powder; Rough surfaces; Bitumen waterproof; Underwater
+M: 3 paints 0.75 each + 0.25
+H: Aluminium = garam pipe, cement paint = bahar ki khurdari deewar, bitumen = paani ke andar ka loha.
+
+Q: State the uses of anticorrosive, luminous, plastic and cellulose paints.
+TY: list
+A: Each paint serves a **specific function**.
+- **Anticorrosive:** oil + strong drier + **red lead/zinc chromate**; black protective coat for **metal structures**.
+- **Luminous:** **calcium sulphide** + varnish; **glows in dark**; signs, markings.
+- **Plastic (emulsion):** vinyl acetate/acrylate; smooth colourful finish; **showrooms, auditoriums**.
+- **Cellulose:** nitro-cotton; hard, flexible; **cars**.
+- **Asbestos paint:** surfaces exposed to acid gases and steam.
+Ex: Fire-exit signs use luminous paint.
+K: Red lead zinc chromate; Calcium sulphide glows; Plastic emulsion; Cellulose cars
+M: 4 paints 0.5 each + 0.5
+H: Jung ke liye anticorrosive, andhere mein chamakne wala luminous, showroom ke liye plastic paint.
+
+Q: Name the fields of surface coatings in the paint industry.
+TY: list
+A: The industry has **decorative and industrial** sectors (decorative is larger in India).
+- **Decorative paints** — buildings.
+- **Industrial paints** — automobiles, marine; corrosion-resistant.
+- **High-performance coatings** — chemical, fertilizer, offshore plants.
+- **Marine paints** — anticorrosion and anti-fouling on ships.
+- **Powder coatings** — refrigerators, washing machines, aluminium fittings.
+Ex: Powder-coated aluminium window sections.
+K: Decorative; Industrial; High-performance; Marine; Powder coating
+M: 5 fields 0.5 each
+H: Ghar ke liye decorative, gaadi-machine ke liye industrial, jahaaz ke liye marine.
+
+Q: Name the bases of classification of paints with examples.
+TY: list
+A: Paints are classified by **(a) binder, (b) method of drying, (c) use, (d) main component**.
+- **Oil paint** → binder is oil.
+- **Enamel paint** → dries to hard enamel finish.
+- **Anticorrosive paint** → defined by use.
+- **Bituminous paint** → main component bitumen.
+- **Emulsion paint** → water-based.
+Ex: Same paint may fall in more than one class.
+K: Nature of binder; Method of drying; Use; Main component
+M: 4 bases 0.5 each + examples 0.5
+H: Binder, sukhne ka tareeka, kaam, ya mukhya cheez — in par paint ka naam padta hai.
+
+@T Painting procedures
+
+Q: List the steps for painting a new plastered surface.
+TY: steps
+IMP
+A: New plaster is painted after **surface preparation, primer, putty and finish coats**.
+1. **Prepare surface** — free of dust, grease, loose matter; rub with **emery paper** for key.
+2. Apply **primer** (brush/spray), thinned correctly; rub lightly when dry.
+3. Fill dents/cracks with **putty** (knife); two coats if thick; rub smooth.
+4. Apply **two or three finish coats**, each dried before the next.
+Ex: Water-based cement primer + putty + 2 coats acrylic emulsion for new walls.
+K: Surface preparation; Emery paper; Primer; Putty; Finish coats
+M: 4 steps 0.5 each + key point 0.5
+D: paintplaster
+H: Saaf karo → primer → putty → 2–3 coat paint. Har coat sookhne do.
+
+Q: List the steps for painting new woodwork.
+TY: steps
+IMP
+A: New wood needs **preparation, knotting, priming, stopping and finish coats** (3–4 coats total).
+1. **Surface preparation** — seasoned, dry, smooth; nails punched **3 mm** below.
+2. **Knotting** — seal knots to stop resin exuding.
+3. **Priming** coat (red/white lead + linseed oil) to fill pores.
+4. **Stopping** — putty in holes/cracks.
+5. **Finish coats** — brush one way, then **cross-brush**.
+Ex: Door shutters get 3 coats of synthetic enamel.
+K: Seasoned dry wood; Knotting; Priming; Stopping putty; Cross-brushing
+M: 5 steps 0.5 each
+D: paintwood
+H: Lakdi taiyaar → gaanth seal (knotting) → primer → putty (stopping) → paint coats.
+
+Q: What is knotting? Name its methods.
+TY: define
+A: **Knotting** is the treatment of **knots in wood** to **prevent resin exuding**, which causes cracking, peeling and discolouration.
+- **Ordinary (size) knotting:** hot **red lead + glue size**, then red lead in boiled linseed oil.
+- **Lime knotting:** **hot lime for 24 h**, scrape, then ordinary knotting.
+- **Patent knotting:** **two coats of varnish or shellac**.
+Ex: Pine furniture with many knots needs knotting before painting.
+K: Knots; Resin exudation; Size knotting; Lime knotting; Patent knotting
+M: Definition 1 · 3 methods 0.5 each
+H: Lakdi ki gaanth se ras (resin) nikalta hai, paint kharab — isliye gaanth ko seal karte hain.
+
+Q: Explain the procedure for painting new iron/steel work.
+TY: steps
+A: Metal is painted mainly to **prevent corrosion**.
+1. **Surface preparation:** remove scales and rust with **hard wire brush**; grease with petroleum or hot **Na₂CO₃/NaOH** solution.
+2. **Priming coat:** **red lead + barytes + raw linseed oil**.
+3. **Undercoats** after primer dries.
+4. Smooth **finish coat**.
+- **Never** apply lead or zinc paint directly on iron — **galvanic corrosion**.
+Ex: Steel trusses of factory sheds get red-oxide/red-lead primer.
+K: Wire brush; Remove grease; Red lead primer; Undercoat; Galvanic corrosion
+M: Steps 2 · caution 0.5
+H: Jung aur tel hatao → red lead primer → undercoat → finish coat.
+
+Q: State the recommended paints for structural steelwork.
+TY: list
+A: Structural steel needs a **corrosion-resistant priming and finish system**.
+- **Red lead primer** — best; tough, elastic, air- and moisture-proof film.
+- **Graphite paint** — resists sulphur, ammonia, chlorine gases.
+- **Silica-graphite** — best finish; resists cracking and blistering.
+- **Aluminium paint** — shiny, heat and chemical resistant.
+- **Bituminous** — pipes, piles, underwater iron; not for sunlight.
+Ex: Pure linseed oil alone is not recommended — may stimulate corrosion.
+K: Red lead primer; Graphite; Silica-graphite; Aluminium; Bituminous
+M: 5 paints 0.5 each
+H: Steel ke liye red lead primer, upar silica-graphite ya aluminium paint.
+
+@T Defects in painting
+
+Q: State the causes of defects in painting.
+TY: list
+A: Most painting defects arise from **wrong paint, damp surface or poor workmanship**.
+- **Dampness** — trapped moisture reduces adhesion.
+- **Dirt/dust** — prevents bond.
+- **Structural movements** — shrinkage/thermal cracking.
+- **Chemical reactions** — salts or free lime soften, discolour, push off paint.
+- **Weather** — sunlight, heat; bright colours (blue, green) fade.
+Ex: Oil paint on fresh lime plaster gets saponified.
+K: Dampness; Dirt; Movement; Free lime salts; Weather
+M: 5 causes 0.5 each
+H: Nami, dhool, deewar ka hilna, chuna/namak, aur dhoop — paint kharab karte hain.
+
+Q: Differentiate between blistering and flaking of paint.
+TY: diff
+A: Both are adhesion failures of the paint film.
+|Blistering|Flaking|
+|**Localised swelling** of paint film|Paint **detaches** from surface in flakes|
+|Cause: moist air, grease, **trapped gases** expanding with heat|Cause: **moisture penetration** through cracks|
+|Cure: emulsion paint on porous surface; remove moisture/grease|Cure: plastic emulsion; clean and rub before repainting|
+Ex: Blisters appear on south-facing walls in summer.
+K: Swelling; Trapped moisture; Detachment; Moisture through cracks
+M: 3 points 0.75 each + 0.25
+H: Blister = phoolna (bulbula). Flaking = papdi banke girna.
+
+Q: Explain chalking, wrinkling, alligatoring and grinning defects.
+TY: explain
+A: These defects spoil appearance and durability.
+- **Chalking:** film turns to **powder**; cause **insufficient oil in primer**.
+- **Wrinkling/crawling:** upper film **shrinks**; cause **thick coats, excess oil**.
+- **Alligatoring:** one layer **slides over another**; hard paint over soft or vice versa.
+- **Grinning:** **background visible** through paint; imperfect opacity.
+Ex: Cure grinning by an extra opaque coat.
+K: Chalking powder; Wrinkling thick coat; Alligatoring incompatible layers; Grinning opacity
+M: 4 defects 0.625 each
+H: Chalking = paint powder bane, wrinkling = sikud ke silvatein, grinning = neeche ka rang dikhe.
+
+Q: State the cause and cure of mildew, bloom, flashing and running in paint.
+TY: list
+A: These are common finish defects.
+- **Mildew:** fungus in **warm, moist, dark** areas → zinc oxide, phenol mercury oleate.
+- **Bloom:** dull patches; poor paint/ventilation → better paint and ventilation.
+- **Flashing:** glossy patches; poor workmanship/cheap paint → quality paint.
+- **Running/sagging:** paint flows back on **smooth glossy** surface → **rub with emery paper**.
+Ex: Bathroom ceilings often show mildew.
+K: Mildew fungus; Bloom dull; Flashing glossy patches; Running smooth surface
+M: 4 defects 0.625 each
+H: Mildew = fungus, bloom = dhundhla, flashing = jagah-jagah chamak, running = paint behna.
+
+@T Varnish, polish & washes
+
+Q: Define varnish. Name its constituents.
+TY: define
+IMP
+A: **Varnish** is a **clear, pale solution of resin dissolved in oil, turpentine or alcohol**, which dries to a **hard, transparent, glossy film**.
+- **Resins:** copal, amber, **lac/shellac**, common resin.
+- **Solvents:** boiled linseed oil (copal, amber), **methylated spirit** (shellac), turpentine (mastic, dammar), wood naphtha.
+- **Driers:** litharge, white copper, lead acetate.
+Ex: Applied on teak doors to show grain without hiding it.
+K: Resin solution; Transparent glossy film; Resin; Solvent; Drier
+M: Definition 1 · 3 constituents 0.5 each
+H: Varnish = paardarshi chamakdaar parat jo lakdi ke rang-reshe dikhne de.
+
+Q: State the functions and properties of an ideal varnish.
+TY: list
+A: Varnish **decorates without hiding the grain** and **protects** wood.
+- Protects from **atmospheric effects**; enhances painted surfaces.
+- **Glossy, pleasing** surface; **dries fast**, uniform.
+- **Colour stable** under exposure.
+- **Tough, hard, durable** film; **no cracks or shrinkage**.
+Ex: Over-varnishing an enamel-painted door improves durability.
+K: Shows wood grain; Protection; Glossy; Fast drying; No shrinkage cracks
+M: Functions 1 · properties 1.5
+H: Lakdi ki sundarta dikhaye aur bachaaye — jaldi sukhe, crack na ho.
+
+Q: Name the types of varnishes with their characteristics.
+TY: list
+A: Varnishes are classified by **solvent used**.
+- **Oil varnish:** hard resins in linseed oil + turpentine; **hardest, most durable, slow-drying**.
+- **Turpentine varnish:** soft resins (dammar, mastic); **quick-drying, light colour, weaker**.
+- **Spirit varnish (lacquer):** shellac in methylated spirit; hard, brilliant, quick drying, **weathers easily**.
+- **Water varnish:** shellac in hot water + ammonia/borax; wallpapers, maps.
+- **French polish:** refined spirit varnish.
+Ex: Oil varnish for exterior joinery.
+K: Oil varnish; Turpentine varnish; Spirit varnish; Water varnish; French polish
+M: 5 types 0.5 each
+MN: "OTSW-F": Oil, Turpentine, Spirit, Water, French.
+D: varnish
+H: Solvent ke hisaab se: oil (sabse tikau), turpentine (jaldi), spirit (chamakdaar), water (kaagaz ke liye).
+
+Q: What is French polish? How is it applied?
+TY: define
+A: **French polish** is a **spirit varnish** — about **0.15 kg shellac in 1 L methylated spirit**, dissolved **without heat**, with pigment for colour.
+1. Smooth the hardwood surface by rubbing.
+2. Prepare **filler** (2 kg whiting + 1.5 L spirit, or POP + red ochre + linseed oil).
+3. Fill pores and cracks; rub and dust after drying.
+4. Apply **two coats** of polish.
+- **Dries in minutes**, fine glossy finish; for **furniture, handrails**.
+Ex: Classic finish on rosewood furniture.
+K: Spirit varnish; Shellac; Methylated spirit; Filler; Glossy furniture
+M: Definition 1 · steps 1.5
+H: Shellac + spirit = French polish. Furniture ko shandaar chamak deta hai.
+
+Q: Differentiate between paint and varnish.
+TY: diff
+IMP
+A: Paint **hides** the surface; varnish **reveals** it.
+|Paint|Varnish|
+|**Opaque** film with pigment|**Transparent** film, no pigment|
+|**Hides** wood grain|**Shows** natural grain|
+|Base + vehicle + thinner + drier + pigment|Resin + solvent + drier|
+|Wood, metal, plaster|Mainly **wood**, over paint|
+Ex: Teak doors are varnished; pine doors are painted.
+K: Opaque; Transparent; Pigment; Resin; Wood grain
+M: 3 points 0.75 each + 0.25
+H: Paint rang se dhak deta hai, varnish lakdi dikhaata hai.
+
+Q: What is wax polish? How is it applied?
+TY: define
+A: **Wax polish** is **beeswax dissolved in turpentine**, used to **highlight wood grain**.
+- **Rub over the surface with a rag** until bright; usually **two coats**.
+- On marble: 1 part wax in 4 parts hot turpentine.
+- Alternative mix: wax : linseed oil : turpentine : varnish = **2 : 1.5 : 1 : 0.5**.
+Ex: Used on wooden floors and antique furniture.
+K: Beeswax; Turpentine; Rag rubbing; Two coats; Wood grain
+M: Definition 1 · application 1 · alternative 0.5
+H: Madhumakkhi ka mom + turpentine — kapde se ragdo, chamak aa jaati hai.
+
+Q: Explain white washing and colour washing.
+TY: explain
+A: **White washing** is the **oldest surface finish**, made from **pure fat lime**; **colour washing** adds pigment.
+- **White wash:** slake lime to cream → **rest 24–48 h** → strain through coarse cloth → add **3 kg gum + 10 kg rice** per m³ of slaked lime.
+- Gives **opaque, smooth white** coat.
+- **Colour wash:** mix pigment with slaked lime, screen, **stir continuously**; colour uniform, should not rub off.
+Ex: Village homes are whitewashed before Diwali.
+K: Fat lime; Slaking; Gum and rice; Pigment; Uniform colour
+M: White wash 1.5 · colour wash 1
+H: Chuna + gond + chawal = safedi. Rang milao to colour wash.
+
+Q: State the paintworks commonly specified for different parts of a building.
+TY: list
+A: Paint systems are chosen by **location and surface**.
+- **External walls:** clean, fill cracks, remove algae, **2 coats antifungal exterior emulsion**.
+- **Ceilings:** 2 coats **acrylic distemper (OBD)**.
+- **New interior walls:** cement primer + putty + **2 coats acrylic emulsion**.
+- **Doors, windows, steel grills:** **2 coats synthetic enamel**.
+- **Repair walls:** 2 coats cement paint.
+Ex: CPWD specifications follow this pattern.
+K: Exterior emulsion; OBD distemper; Acrylic emulsion; Synthetic enamel; Cement paint
+M: 5 items 0.5 each
+H: Bahar emulsion, chhat pe distemper, darwaze-grill pe enamel.
+
+@G Vehicle :: Liquid binder of paint, e.g. linseed oil
+@G Base pigment :: Main body of paint giving opacity, e.g. white lead
+@G Drier :: Accelerates drying, e.g. cobalt or litharge
+@G Extender :: Cheap pigment that reduces cost and raises PVC
+@G PVC :: Pigment volume concentration
+@G CPVC :: Critical PVC — just enough binder to wet pigment
+@G Covering power :: Area covered per litre of paint
+@G Knotting :: Sealing wood knots to stop resin exudation
+@G Stopping :: Filling holes/cracks in wood with putty before painting
+@G Varnish :: Transparent resin solution forming glossy film
+@G French polish :: Shellac dissolved in methylated spirit
+@G Distemper :: Water-based wall finish (e.g. OBD)
+@G Chalking :: Paint film turning to powder
+@G Grinning :: Background showing through paint

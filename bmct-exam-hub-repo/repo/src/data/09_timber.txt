@@ -1,0 +1,493 @@
+@U timber | Timber | Module 8 · structure, classification, seasoning, defects, conversion, decay, preservation, fire, tests, wood products
+
+@T Introduction & trees
+
+Q: Define timber. Explain standing, rough and converted timber.
+TY: define
+IMP
+A: **Timber** is **wood obtained from felled trees suitable for construction**.
+- **Standing timber:** timber in the **living tree**.
+- **Rough timber:** obtained **after felling**, before conversion.
+- **Converted timber (lumber):** **sawn into planks, posts, beams** for commercial use.
+Ex: Teak logs at a depot are rough timber; door frames are converted timber.
+K: Felled trees; Standing timber; Rough timber; Converted timber; Lumber
+M: Definition 1 · 3 terms 0.5 each
+H: Khada ped = standing, kaata hua = rough, chirkar plank banaya = converted.
+
+Q: Differentiate between wood and timber.
+TY: diff
+A: All timber is wood, but not all wood is timber.
+|Wood|Timber|
+|**Hard fibrous material** of trunk and branches under bark|Wood **retaining natural structure**, suitable for **engineering works**|
+|Includes all tree wood|Only sound, usable wood of adequate size|
+|General term|Construction material|
+Ex: Firewood is wood; a sal beam is timber.
+K: Fibrous material; Natural structure; Engineering works
+M: 3 points 0.75 each + 0.25
+H: Lakdi (wood) aam shabd; timber = kaam laayak lakdi.
+
+Q: State the advantages and limitations of wood as a building material.
+TY: list
+A: Wood is a **natural, renewable** material with some drawbacks.
+- **Advantages:** high **strength-to-weight ratio**; **low heat conductivity** (insulator); **easily workable**; renewable.
+- **Limitations:** **anisotropic** (strength varies with direction); **decay** by moisture, fungi, insects; **inflammable**; **dimensional instability** with moisture.
+Ex: Wooden roof trusses in hill houses are light and insulating.
+K: Strength-to-weight; Insulator; Workable; Anisotropic; Decay; Inflammable
+M: Advantages 1.25 · limitations 1.25
+H: Halki aur mazboot, garmi rokti hai — par aag, deemak aur nami se kharab.
+
+Q: What are annual rings? State their importance.
+TY: define
+A: **Annual rings** are **concentric layers of wood** added each year by the **cambium layer** in exogenous trees.
+- **Each ring = 1 year** → estimates **age** of tree.
+- Show **rate and uniformity of growth**.
+- **Wide rings → coarse-grained** (fast growth); **narrow → fine-grained** (slow growth).
+- Rings are widest near centre, narrower towards bark.
+Ex: A teak log with 60 rings is about 60 years old.
+K: Concentric rings; Cambium; One year; Age; Fine vs coarse grain
+M: Definition 1 · importance 1.5
+D: rings
+H: Har saal ek ring — ginke ped ki umar pata chalti hai.
+
+Q: When should trees be felled? Why?
+TY: why
+A: Trees should be felled when **mature**, in **mid-summer or mid-winter** when **sap is at rest**.
+- Felling during **sap flow** → timber **decays quickly**.
+- **Young trees** yield soft wood; **over-mature** trees begin to decay.
+- Mature trees give **maximum strength** and durability.
+Ex: Forest departments fell teak in winter.
+K: Mature; Mid-summer mid-winter; Sap at rest; Decays quickly
+M: When 1 · why 1 · age effect 0.5
+H: Jab ras (sap) shaant ho — garmi ya sardi ke beech. Warna lakdi jaldi sadti hai.
+
+Q: Differentiate between endogenous and exogenous trees.
+TY: diff
+IMP
+A: Trees are classified by **manner of growth**.
+|Endogenous|Exogenous|
+|Grow **inwards** — new fibres penetrate old|Grow **outwards** — add **annual rings**|
+|No distinct rings; irregular fibres|Distinct **concentric rings**|
+|**Not used** in engineering|Used in **engineering works**|
+|Bamboo, coconut, palm|Teak, sal, pine, deodar|
+Ex: Exogenous trees are further divided into softwood and hardwood.
+K: Inward growth; Outward growth; Annual rings; Bamboo palm; Teak
+M: 3 points 0.75 each + 0.25
+H: Endogenous andar se badhte (bamboo), exogenous bahar ki taraf ring jodte (teak).
+
+Q: Differentiate between softwood and hardwood.
+TY: diff
+IMP
+A: Exogenous trees yield **softwood (conifers)** and **hardwood (deciduous)**.
+|Softwood|Hardwood|
+|From **coniferous** trees (needle leaves)|From **broad-leaved deciduous** trees|
+|**Light** colour & weight, low density|**Dark, heavy**, high density|
+|**Distinct** annual rings; **resinous**|**Indistinct** rings; non-resinous|
+|Strong only along grain; easy to convert|Strong along & across grain; difficult|
+Ex: Pine, deodar, chir (soft); teak, sal, sheesham (hard).
+K: Coniferous; Deciduous; Resinous; Distinct rings; Pine vs teak
+M: 3 points 0.75 each + 0.25
+MN: "Soft = Pine-Needle-Light; Hard = Teak-Broad-Dark."
+H: Pine halka aur raal wala (soft), teak bhaari aur gehra (hard).
+
+@T Structure of timber
+
+Q: Name the parts of a cross-section of a tree trunk and their functions.
+TY: list
+IMP
+A: A trunk cross-section shows layers from **bark to pith**.
+|Part|Function|
+|**Bark** (outer) / bast (inner)|Protection / downward food transport|
+|**Cambium**|Forms new wood & bast cells (annual rings)|
+|**Sapwood**|Conducts sap, stores starch; light, living|
+|**Heartwood**|Strength & durability; dark, dead cells|
+|**Pith** & **medullary rays**|Food storage / lateral transport|
+Ex: Medullary rays appear as silver lines in oak.
+K: Bark; Cambium; Sapwood; Heartwood; Pith; Medullary rays
+M: 5 parts with function 0.5 each
+D: rings
+H: Bahar se andar: chhaal → cambium → sapwood → heartwood → pith. Heartwood sabse mazboot.
+
+Q: Differentiate between heartwood and sapwood.
+TY: diff
+IMP
+A: Both form the wood of the trunk but differ in **age and activity**.
+|Heartwood|Sapwood|
+|**Inner, older, inactive** zone|**Outer, active** zone|
+|**Dark, hard, strong**|**Light** coloured, softer|
+|Dead cells; **durable**, resists decay|Living cells; conducts sap; **prone to decay**|
+Ex: Teak heartwood is used for doors; sapwood is avoided.
+K: Inner inactive; Outer active; Dark strong; Conducts sap; Durable
+M: 3 points 0.75 each + 0.25
+H: Heartwood = andar ki gehri mazboot lakdi. Sapwood = bahar ki halki, ras wali, jaldi sadne wali.
+
+Q: What are medullary rays and cambium layer?
+TY: define
+A: Both are living structures controlling growth and transport.
+- **Cambium layer:** **thin living layer between bark and wood**; produces **new wood cells inside** and bast outside → responsible for **annual rings**.
+- **Medullary rays:** **radial bands at right angles** to rings; carry **nutrients laterally**; visible as **silver grain** on radial section (oak).
+Ex: Well-developed medullary rays indicate good timber.
+K: Cambium between bark and wood; New cells; Medullary rays radial; Lateral transport
+M: Cambium 1.25 · medullary rays 1.25
+H: Cambium naya lakdi banata hai; medullary rays bagal mein khaana pahunchaati hain.
+
+@T Classification & qualities
+
+Q: State the classification of timber on any four bases.
+TY: list
+A: Timber is classified on several bases (IS 6534 and others).
+- **Position:** standing, rough, converted.
+- **Grading:** **structural/stress** grading and **commercial/utility** grading.
+- **Modulus of elasticity:** Group A **> 12.5**, B 9.8–12.5, C 5.6–9.8 kN/mm².
+- **Durability:** high ≥ 120 months, moderate 60–120, low ≤ 60.
+- Also by **availability** (X, Y, Z), **seasoning** (refractory classes), **treatability**.
+Ex: Teak is Group A, highly durable.
+K: Position; Grading; Modulus of elasticity; Durability; Treatability
+M: Any 4 bases 0.625 each
+H: Jagah, grade, E-value, tikaau-pan — kai tarah se timber baante hain.
+
+Q: State any six characteristics of good timber.
+TY: list
+IMP
+A: Good timber should be **strong, durable and defect-free**.
+- **Strength** in both directions; **hardness**.
+- **Durability** against fungi and insects.
+- **Freedom from defects** — shakes, dead knots.
+- **Straight, close fibres**; regular closely spaced rings.
+- **Heavy, dark, uniform** colour; good **workability** (silky lustre when planed).
+- **Clear ringing sound** when struck; elastic; fire-resistant (no resin).
+Ex: A dull sound indicates decay.
+K: Strength; Durability; Free from defects; Straight fibres; Dark colour; Ringing sound
+M: 6 characteristics ~0.4 each
+H: Achhi lakdi — mazboot, gehra rang, seedhe reshe, gaanth nahi, thokne par khanak.
+
+@T Seasoning
+
+Q: Define seasoning of timber. State its objectives.
+TY: define
+IMP
+A: **Seasoning** is the **process of removing sap and moisture from freshly felled timber under controlled conditions**.
+- **Prevents decay** — increases resistance to fungi and insects.
+- **Increases strength, hardness**, stiffness.
+- **Prevents shrinking, warping, splitting**; dimensional stability.
+- Improves **workability**, painting, gluing; **reduces weight**.
+Ex: Air-seasoned timber reaches 12–15% moisture.
+K: Remove sap and moisture; Controlled conditions; Prevent decay; Strength; Warping
+M: Definition 1 · any 4 objectives 0.375 each
+H: Taazi lakdi se nami aur ras nikaalna — taaki tede na ho, sadhe na, mazboot ho.
+
+Q: Differentiate between natural (air) seasoning and kiln seasoning.
+TY: diff
+IMP
+A: Air seasoning is **slow and cheap**; kiln seasoning is **fast and controlled**.
+|Air seasoning|Kiln seasoning|
+|Planks stacked crosswise in **covered shed**, free air|Timber in **closed chamber with hot air/steam**|
+|**Slow**; large storage area|**Rapid, uniform**; moisture controlled|
+|Simple, inexpensive; MC **12–15%**|Costly; strength loss **< 10%**|
+Ex: Railway sleepers are air-seasoned; furniture timber kiln-seasoned.
+K: Covered shed; Slow; Closed chamber; Controlled moisture; 12–15%
+M: 3 points 0.75 each + 0.25
+H: Hawa mein sukhana sasta par dheema; kiln (bhatti) mein tez aur control mein.
+
+Q: Name the methods of artificial seasoning of timber.
+TY: list
+A: Artificial seasoning uses **water, heat, chemicals or electricity**.
+1. **Water seasoning** — immersed in running water; quick but reduces strength.
+2. **Boiling/steaming** — very rapid, expensive.
+3. **Kiln seasoning** — progressive/compartment kilns.
+4. **Chemical (salt)** — urea/common salt; uniform drying, fewer defects.
+5. **Electric** — current between electrodes; may split.
+6. **McNeill's process** — fuel-combustion gases, 15–60 days; best but costly.
+Ex: Urea preferred over salt (salt corrodes).
+K: Water seasoning; Boiling; Kiln; Chemical; Electric; McNeill
+M: 6 methods ~0.4 each
+MN: "WB-KC-EM": Water, Boiling, Kiln, Chemical, Electric, McNeill.
+D: season
+H: Paani, ubaal, kiln, chemical, bijli, McNeill — 6 artificial tareeke.
+
+Q: Explain water seasoning and chemical seasoning.
+TY: explain
+A: Both are **artificial seasoning** methods.
+- **Water seasoning:** logs immersed in **running water, larger end upstream**; **sap, sugar, gum leached** and replaced by water; then air-dried. **Quick but reduces strength and elasticity**.
+- **Chemical (salt) seasoning:** treated with **urea or common salt** solution of low vapour pressure → **uniform drying**, fewer cracks; urea preferred.
+Ex: Logs floated down rivers are partly water-seasoned.
+K: Running water; Sap leached; Reduces strength; Urea; Uniform drying
+M: Water 1.25 · chemical 1.25
+H: Behte paani mein dubo ke ras nikaalo, ya urea ke ghol se dheere-dheere ek jaisa sukhaao.
+
+@T Defects in timber
+
+Q: Classify defects in timber with examples.
+TY: list
+IMP
+A: Defects arise during **growth, conversion and seasoning**.
+- **Abnormal growth:** checks, **shakes** (heart, cup, star), **knots**, twisted fibres, upsets, **foxiness**, rupture.
+- **Conversion:** **wane**, excessive slope of grain.
+- **Seasoning:** checks, **splits**, **warping** (cupping, twisting, bowing).
+Ex: Star shakes from frost can split logs when sawn.
+K: Abnormal growth; Shakes; Knots; Wane; Warping
+M: 3 classes 0.5 each + examples 1
+D: tdefect
+H: Ugte waqt, chirte waqt, aur sukhate waqt — teen jagah defect aate hain.
+
+Q: Differentiate between heart shake, cup shake and star shake.
+TY: diff
+IMP
+A: **Shakes** are **longitudinal separations** in wood.
+|Heart shake|Cup shake|Star shake|
+|From **pith outward**, wide at centre|**Curved split** between annual rings|Radial from **bark inward**, narrow at centre|
+|Shrinkage of heartwood in **over-mature** trees|**Frost** on sap in young trees|Severe **frost / sun heat**|
+Ex: Star shake is serious — logs may split on sawing.
+K: Pith outward; Between annual rings; From circumference; Over-mature; Frost
+M: Each shake 0.75 + 0.25
+D: shakes
+H: Heart = beech se bahar, cup = ring ke beech golaai mein, star = bahar se beech ki taraf.
+
+Q: What are knots? How are they classified?
+TY: define
+A: **Knots** are **bases of branches or twigs buried in the stem** by cambial growth; they **interrupt grain**, reducing strength and workability.
+- **Live knots** firmly attached; **dead knots** loose, may fall out.
+- **By size:** pin < 12 mm, small 12–20, medium 20–40, large > 40 mm.
+- **By form:** round, spike; **by quality:** sound, decayed, encased, tight; **by occurrence:** single, cluster, branch.
+Ex: Dead knots in a beam's tension zone are dangerous.
+K: Base of branch; Interrupt grain; Live and dead knots; Pin knot < 12 mm
+M: Definition 1 · classification 1.5
+H: Shaakh ki jad jo tane mein dab gayi — gaanth. Reshon ki disha bigaadti hai.
+
+Q: Explain wane, foxiness, upsets and end splits.
+TY: explain
+A: These are common timber defects.
+- **Wane:** **bark or rounded edge** left on sawn surface → reduced section (conversion defect).
+- **Foxiness:** **yellow/red discolouration** — sign of **incipient decay** in over-mature trees.
+- **Upsets:** **fibres crushed transversely** by strong winds or bad felling.
+- **End splits:** cracks at ends due to **fast end-grain drying**; prevented by painting ends or iron bands.
+Ex: Wane is common in cheap sawn battens.
+K: Wane bark edge; Foxiness discolouration; Upsets crushed fibres; End splits
+M: 4 defects 0.625 each
+H: Wane = chhaal reh gayi, foxiness = laal-peela rang (sadne ki shuruaat), upset = reshe kuchle.
+
+Q: Name the seasoning defects of timber.
+TY: list
+A: Seasoning defects result from **excessive or uneven drying**, bad stacking, wind or rain.
+- **Checks** — longitudinal cracks not through full section.
+- **Splits** — separation through from face to face.
+- **Warping:** **cupping** (curvature across width), **twisting** (spiral), **bowing** (curvature along length).
+- Consequences: distortion, loose joints, poor finish.
+Ex: A cupped plank rocks on a flat floor.
+K: Checks; Splits; Cupping; Twisting; Bowing
+M: 5 defects 0.5 each
+H: Galat sukhaane se — daraar, phatna, aur tedha hona (cup, twist, bow).
+
+@T Conversion
+
+Q: Name the methods of sawing timber with their merits.
+TY: list
+A: **Conversion** is sawing logs into usable sections; four methods are used.
+- **Ordinary sawing:** along diameter; **quick, economical**; may warp.
+- **Quarter sawing:** log quartered first; **less differential shrinkage**.
+- **Tangential (flat) sawing:** tangent to rings; prone to **warping**, rays cut.
+- **Radial (rift) sawing:** for hardwood; **least shrinkage, decorative grain**, but **maximum wastage**.
+Ex: Quarter-sawn oak shows attractive ray figure.
+K: Ordinary sawing; Quarter sawing; Tangential sawing; Radial sawing; Wastage
+M: 4 methods 0.625 each
+D: sawing
+H: Seedha, chaar hisse, ring ke tangent, aur radial — radial mein sabse kam tedha par sabse zyada barbaadi.
+
+@T Decay & diseases
+
+Q: Differentiate between dry rot and wet rot.
+TY: diff
+IMP
+A: Both are **rots** that weaken timber.
+|Dry rot|Wet rot|
+|**Fungal attack** reducing wood to **fine powder**|Decomposition by **alternate wet and dry** conditions|
+|Imperfectly seasoned timber in **warm, moist, unventilated** space|Moisture through bark wounds / during seasoning|
+|Remedy: cut affected part, paint rest; ventilate|Remedy: seasoned timber, preservatives, paint|
+Ex: Floorboards over damp, closed basements suffer dry rot.
+K: Fungal attack; Powder; Confined moist space; Alternate wet and dry
+M: 3 points 0.75 each + 0.25
+H: Dry rot = fungus se lakdi powder. Wet rot = baar-baar geela-sookha hone se.
+
+Q: State the causes of decay of timber and conditions for fungal growth.
+TY: explain
+A: Timber decays mainly due to **fungi, insects and rodents**, also weathering and chemicals.
+- **Fungi** produce spores → **mycelia** secrete enzymes that decompose cellulose/lignin.
+- **Conditions:** **moisture**, temperature **18–30°C**, wood as food.
+- Symptoms: **discolouration**, mottled surface, soft spots.
+- **Control:** keep dry, avoid wet–dry cycles, kiln-season, ventilate, **avoid sapwood**.
+Ex: Merulius lacrymans causes dry rot even in dry wood.
+K: Fungi; Mycelia enzymes; Moisture; 18–30°C; Avoid sapwood
+M: Causes 0.75 · conditions 1 · control 0.75
+H: Fungus ko nami aur 18–30°C chahiye. Lakdi sookhi aur hawadaar rakho.
+
+Q: Name the insects that damage timber and their control.
+TY: list
+A: Insects **bore holes and consume wood**, often hidden.
+- **Termites (white ants):** hollow out wood leaving outer shell.
+- **Powder-post beetles:** turn sapwood to fine powder.
+- **Long-horn, ambrosia (pin-hole), furniture, death-watch beetles:** tunnels and pellets.
+- **Carpenter ants:** tunnel for habitation.
+- **Control:** penetrating **insecticides**, periodic application; **turpentine + orthodichlorobenzene** vapour.
+Ex: Termite-hollowed door frames sound hollow when tapped.
+K: Termites; Powder-post beetle; Furniture beetle; Insecticide; Periodic application
+M: 4 insects 0.5 each + control 0.5
+H: Deemak andar se khokhla karti hai, beetle powder banaate hain. Dawai baar-baar lagao.
+
+@T Preservation & fire
+
+Q: State the objectives and types of timber preservatives.
+TY: list
+A: **Preservation** protects timber from **decay, insects, fire and swelling**; it does not improve strength.
+- **Oil-type:** **creosote**, carbolinium, solignum — external, smelly, not paintable.
+- **Organic solvent:** pentachlorophenol, copper naphthenate — paintable.
+- **Water-soluble:** boric acid, zinc chloride, **CCA (copper-chrome-arsenic)** — odourless, indoor.
+- **Acetic anhydride** for veneers, plywood.
+Ex: Railway sleepers and electric poles are creosoted.
+K: Creosote; Organic solvent; Water-soluble; CCA; Odourless
+M: Objective 0.5 · 3 types with examples 2
+H: Tel wale (creosote), solvent wale aur paani mein ghulne wale (CCA) — teen tarah ke preservative.
+
+Q: Name the methods of preservative treatment of timber.
+TY: list
+A: Methods range from **surface application to pressure impregnation**.
+1. **Surface application** — brushing, spraying, dipping (≥ 2 coats).
+2. **Soaking** — submerged until absorption adequate.
+3. **Hot and cold process** — heated to 90–95°C, cooled in solution.
+4. **Boucherie process** — green sapwood/bamboo under hydrostatic pressure.
+5. **Full-cell (Bethel)** and **empty-cell** (Lowry, Rueping) pressure processes.
+6. **Diffusion** — green timber, paste or dip.
+Ex: Bethel process gives maximum absorption for sleepers.
+K: Brushing; Soaking; Hot and cold; Boucherie; Bethel full-cell; Diffusion
+M: Any 5 methods 0.5 each
+H: Upar se lagao, dubo, garam-thanda, ya pressure se andar ghusao.
+
+Q: Explain the full-cell (Bethel) process of timber preservation.
+TY: steps
+A: The **Bethel process** is a **pressure process for maximum preservative absorption**.
+1. Apply **vacuum** to remove air from wood cells.
+2. Introduce **preservative under vacuum**.
+3. Apply **pressure 0.35–1.25 N/mm²** to inject preservative.
+4. Release pressure; apply final **vacuum** to remove excess.
+- **Empty-cell** process (Lowry, Rueping) gives maximum penetration with **minimum retention**.
+Ex: Used for creosoting railway sleepers and transmission poles.
+K: Vacuum; Preservative; Pressure 0.35–1.25 N/mm²; Maximum absorption; Empty-cell
+M: 4 steps 0.5 each + empty-cell 0.5
+D: bethel
+H: Vacuum se hawa nikaalo → dawai bharo → pressure se andar dhakelo → extra nikaal do.
+
+Q: Explain the combustion stages of timber. When does wood sustain combustion?
+TY: explain
+A: Timber burns in **five temperature stages**.
+1. Moisture vaporises — **100–118°C**.
+2. Volatiles released — **110–165°C**.
+3. Decomposition, flammable gases ignite — **165–220°C**.
+4. **Char formation**, glowing — **220–390°C**.
+5. Quick ignition of gases and charcoal — **390–530°C**.
+- Until surface reaches **~220°C**, wood **cannot sustain its own combustion**.
+Ex: Heavy timber beams char outside and keep a sound core.
+K: 100–118°C moisture; 165–220°C decomposition; Char 220–390°C; 220°C sustain
+M: Stages 1.5 · key point 1
+H: 220°C tak lakdi khud nahi jalti; upar char (koyla) parat banti hai jo andar bachaati hai.
+
+Q: State the methods of fire-proofing timber.
+TY: list
+A: Fire-proofing makes timber **difficult to ignite and slow-burning**.
+- **Chemical:** impregnate with **ammonium phosphate/sulphate, borax, boric acid**; seal with water-repellent paint (Flamex).
+- **Abel's process:** weak **sodium silicate** → lime paste → concentrated sodium silicate (2 coats, 6 h apart).
+- **Surface coatings:** cement grout, silicate/phosphate paints — release non-flammable gas or form barrier.
+- **Structural:** **heavy sections** char and insulate; thin members burn fast.
+Ex: Theatre wooden panels get fire-retardant treatment.
+K: Ammonium phosphate; Borax; Abel's process sodium silicate; Surface coating; Heavy timber char
+M: 4 methods 0.625 each
+H: Chemical bharo, sodium silicate lagao, coating karo, aur moti lakdi use karo.
+
+@T Testing & wood products
+
+Q: Name the tests on timber with specimen sizes.
+TY: list
+A: Important works need **lab tests for strength and moisture**.
+- **Tensile** — 5 × 5 × 20 cm, parallel/perpendicular to grain.
+- **Compressive** — 5 × 5 × 20 cm, parallel to grain (slope ≤ 1 in 20).
+- **Shear** — 5 × 5 × 6.25 cm, notched, parallel to grain only.
+- **Bending** — gives **MOR and MOE**.
+- **Moisture content** = (moist wt − oven-dry wt) / oven-dry wt × 100.
+Ex: High moisture causes warping and paint blistering.
+K: Tensile; Compressive parallel to grain; Shear; Bending MOR MOE; Moisture content
+M: 5 tests 0.5 each
+H: Kheencho, dabao, shear, mod — aur nami check karo.
+
+Q: What is plywood? How is it manufactured?
+TY: define
+IMP
+A: **Plywood** is a board made of **thin wood layers (veneers, 0.4–6 mm)** glued with **grains of adjacent layers perpendicular**.
+1. Logs (1.5–2.5 m) **steamed**.
+2. **Veneers sliced/peeled**.
+3. **Odd number (≥ 3)** of veneers glued cross-wise.
+4. **Pressed** at 0.7–1.4 N/mm² hot or cold (IS 303).
+- Types: **3-ply** (6–25 mm), **multiply** (> 3, odd).
+Ex: Wardrobes, partitions, formwork shuttering.
+K: Veneers; Perpendicular grains; Odd number; Glued and pressed; IS 303
+M: Definition 1 · steps 1 · types 0.5
+H: Patli parton ko aada-tirchha chipka ke dabao — plywood. Hamesha odd number.
+
+Q: Differentiate between plywood, block board and particle board.
+TY: diff
+A: All are **industrial timber products** differing in core.
+|Plywood|Block board|Particle board|
+|**Odd veneers** cross-glued|**Solid core of wood strips** between veneers|**Wood particles + resin**, hot-pressed|
+|Structural & decorative|Thickness ≥ 19 mm; doors, table tops|Heavier, stable panels; **furniture only**, not structural|
+Ex: Block board for long shelves avoids sagging.
+K: Veneers; Wood strips core; Particles with resin; Structural; Furniture
+M: Each 0.75 + 0.25
+H: Plywood = parten, block board = beech mein patti, particle board = buraada + gond.
+
+Q: What are hardboard and fibreboard?
+TY: define
+A: Both are made from **wood fibres/pulp** under heat and pressure.
+- **Hardboard:** **compressed wood pulp ~3 mm** thick; smooth hard top, patterned back. CPWD types: medium (480–800), normal (800–1200), **tempered (> 1200 kg/m³)** — tempered for **door shutters**.
+- **Fibreboard:** chips steamed → fibres + **resin & wax** → pressed; **25–32 mm**, sheet **2.44 × 1.22 m**; flush doors, cabinets, partitions.
+Ex: Soft fibreboard for acoustic ceilings.
+K: Compressed pulp; Tempered hardboard; Fibres resin wax; 2.44 × 1.22 m; Flush doors
+M: Hardboard 1.25 · fibreboard 1.25
+H: Hardboard patla aur sakht, fibreboard mota — dono reshon ko dabaake banate hain.
+
+Q: State the advantages and disadvantages of processed (industrial) timber.
+TY: list
+A: Processed timber **maximises wood use** with uniform properties.
+- **Advantages:** uses otherwise **unusable wood**; thin costly veneers cover large areas cheaply; **dimensional stability** (except particle board); durable with good adhesives; **easy working and fixing** of nails/screws.
+- **Disadvantages:** needs **reliable quality material**; generally **not for very wet areas** like bathrooms.
+Ex: Teak veneer on plywood gives a teak look at lower cost.
+K: Utilise waste wood; Veneers; Dimensional stability; Not for wet areas
+M: Advantages 1.5 · disadvantages 1
+H: Bachi lakdi ka istemaal, sasta aur tikaau — par bathroom jaisi geeli jagah nahi.
+
+Q: Give suitable timbers for any five uses.
+TY: list
+A: Timber is chosen by **strength, durability, workability and water resistance**.
+- **Furniture:** teak, deodar, sheesham, walnut.
+- **Railway sleepers:** **sal**, deodar, sundari.
+- **Bridges / piles:** sal, babul, sissoo, ironwood.
+- **Scaffolding:** **bamboo** (flexible, strong).
+- **Packing boxes / matchboxes:** simul, mango / kail.
+- Ships & boats: teak, jarul.
+Ex: Hardwoods for structural uses; softwoods for light items.
+K: Teak furniture; Sal sleepers; Bamboo scaffolding; Simul packing; Water durable
+M: 5 uses 0.5 each
+H: Furniture = teak, sleeper = sal, scaffolding = bamboo, packing = aam/simul.
+
+@G Standing timber :: Timber in a living tree
+@G Converted timber :: Timber sawn into planks, beams etc. (lumber)
+@G Annual ring :: One year's growth layer formed by cambium
+@G Heartwood :: Inner dark, dead, strong wood
+@G Sapwood :: Outer light, living wood that conducts sap
+@G Cambium :: Living layer between bark and wood producing new cells
+@G Medullary rays :: Radial bands carrying food laterally
+@G Seasoning :: Controlled removal of moisture and sap from timber
+@G Shake :: Longitudinal separation of wood fibres
+@G Knot :: Base of a branch embedded in the trunk
+@G Wane :: Bark or rounded edge left on sawn timber
+@G Foxiness :: Reddish/yellow discolouration — early decay
+@G Dry rot :: Fungal decay converting wood to powder
+@G Creosote :: Oil-type timber preservative
+@G Bethel process :: Full-cell pressure preservation process
+@G Plywood :: Odd number of cross-glued veneers
+@G Veneer :: Thin sheet of wood (0.4–6 mm)

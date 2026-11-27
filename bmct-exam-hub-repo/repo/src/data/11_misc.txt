@@ -1,0 +1,324 @@
+@U misc | Miscellaneous Materials | Adhesives, asbestos, insulation, waterproofing, fibres, geosynthetics, smart & composite materials, fly ash, gypsum, bitumen, glass, plastics, rubber
+
+@T Adhesives
+
+Q: Define adhesives. State their advantages and disadvantages.
+TY: define
+IMP
+A: **Adhesives** are **natural or synthetic binders** used to join surfaces; modern structural adhesives use **epoxies, acrylics, silanes**.
+- **Advantages:** **distribute stress over large areas** (better than rivets/bolts); reduce **galvanic corrosion**; bond thin sheets; economical.
+- **Disadvantages:** lose stability at **high temperature**; **poor peel resistance**; need care; **long bonding time**.
+Ex: Epoxy bonding of FRP plates to RC beams.
+K: Natural or synthetic binder; Stress distribution; Galvanic corrosion; High temperature; Peel resistance
+M: Definition 1 · advantages 0.75 · disadvantages 0.75
+H: Gond jo surfaces jodta hai — load poore area par baantata hai, par garmi mein kamzor.
+
+Q: State the important physical properties of adhesives.
+TY: list
+A: Adhesives need **strength, adherence, proper flow and wetting**.
+- **Cohesive strength:** higher than bonded materials (but more brittle).
+- **Adherence:** strong bond at both interfaces; **clean surfaces** essential.
+- **Fluidity:** **thixotropy** — thin when stirred, thick at rest (no sag); applied hot.
+- **Wettability:** must wet, spread, fill crevices; surfactants lower surface tension.
+Ex: Tile adhesives are thixotropic to stay on vertical walls.
+K: Cohesive strength; Adherence; Thixotropy; Wettability; Clean surface
+M: 4 properties 0.625 each
+H: Andar se mazboot, dono taraf chipke, hilaane pe patla aur ruk ke gaadha, aur surface ko geela kare.
+
+Q: Name the types of adhesives with examples.
+TY: list
+A: Adhesives are classified by **carrier and curing**.
+1. **Organic solvent-thinned** — solvent evaporates before joining (ethyl acetate).
+2. **Latex** — natural/synthetic rubber, e.g. **neoprene, SBR**.
+3. **Water-dispersed** — **animal glue, casein**, dextrin; destroyed by soaking; woodwork, paper.
+4. **Two-package** — no solvent, e.g. **epoxy**.
+Ex: Fevicol-type PVA glues are water-dispersed for carpentry.
+K: Solvent-thinned; Latex neoprene; Water-dispersed casein; Two-package epoxy
+M: 4 types 0.625 each
+H: Solvent wala, rubber latex, paani wala (lakdi ke liye), aur do-hisse wala epoxy.
+
+@T Insulation, waterproofing & asbestos
+
+Q: What is asbestos? State its properties and uses.
+TY: define
+A: **Asbestos** is a **fibrous mineral** (magnesium hydrosilicate, 3MgO·2SiO₂·2H₂O) found in rock veins.
+- Groups: acid-resistant (crocidolite, amosite) and **chrysotile** (most important).
+- Fibre strength 600–800 N/mm² after processing.
+- **Incombustible**, low heat and electrical conductivity, **alkali-resistant**, poor acid resistance.
+- Uses: **roofing sheets**, false ceilings, partitions, pipes, paints.
+Ex: AC (asbestos-cement) roofing sheets in industrial sheds.
+K: Fibrous mineral; Magnesium hydrosilicate; Chrysotile; Incombustible; Roofing sheets
+M: Definition 1 · properties 0.75 · uses 0.75
+H: Reshe wala khanij — aag nahi pakadta. Purani chhaton ki AC sheet isi se.
+
+Q: State the properties of heat insulating materials with examples.
+TY: list
+A: Heat insulators **reduce heat transfer** from warm to cool zones.
+- Examples: **aerated concrete, gypsum board, cork board, foam plastic, glass wool, aluminium foil, vermiculite**, reflective paints.
+- Properties: **low thermal conductivity**, water-impermeable, **fireproof, insect-resistant**.
+- **Porous structure** → lower strength and stability.
+Ex: Thermocol and glass wool above false ceilings.
+K: Reduce heat transfer; Low conductivity; Glass wool; Cork; Porous
+M: Purpose 0.5 · examples 1 · properties 1
+H: Garmi rokne wale — halke, chhed wale, aag-proof.
+
+Q: State the properties of sound insulating materials with examples.
+TY: list
+A: Sound insulators **control noise** for comfort.
+- Materials: **cellular concrete, rock wool, glass wool**, asbestos, cane fibre, **porous tiles**, gypsum plaster.
+- Properties: **low density, porous**, moisture-resistant, incombustible, light, easy to fix, **vermin-proof**.
+Ex: Auditorium walls lined with acoustic tiles.
+K: Control noise; Porous; Low density; Rock wool; Acoustic tiles
+M: Purpose 0.5 · materials 1 · properties 1
+H: Awaaz sokhne wale — halke aur chhed wale.
+
+Q: What is thermocol? State its properties.
+TY: define
+A: **Thermocol** is a **lightweight cellular plastic** (expanded polystyrene).
+- **Light, strong, durable**.
+- Compressive strength **11.7–14.4 N/mm²** (as per notes).
+- Excellent **heat, sound and electrical insulation**.
+- Uses: insulation in **ceilings, walls, refrigerators, AC ducts**, packaging.
+Ex: Cold storage walls are lined with thermocol.
+K: Cellular plastic; Lightweight; Heat insulation; Sound insulation
+M: Definition 1 · properties 1 · uses 0.5
+H: Halka plastic jhaag — garmi, awaaz aur bijli sab rokta hai.
+
+Q: Classify waterproofing materials with examples.
+TY: list
+IMP
+A: Waterproofing materials **prevent dampness** and are used as **DPC** horizontally or vertically.
+- **Flexible:** **bitumen felt**, polythene sheet.
+- **Semi-rigid:** **mastic asphalt**, layered materials.
+- **Rigid:** bricks, stones, **cement concrete**.
+- **Grout:** cement slurry with **acrylic/polymers**.
+- Good material: **impervious, durable**, resists loads and movements.
+Ex: DPC of 1:2:4 concrete with waterproofing compound at plinth level.
+K: Damp-proof course; Flexible bitumen felt; Mastic asphalt; Rigid; Polymer grout
+M: Purpose 0.5 · 4 types 0.5 each
+H: Lachila (felt), aadha-sakht (mastic), sakht (concrete) aur grout — seelan rokne ke liye.
+
+@T Fibres, geosynthetics, smart & composite materials
+
+Q: Classify fibres with examples.
+TY: list
+A: **Fibre** is a material of **continuous filaments or elongated pieces**.
+- **Natural:** vegetable (cotton, **jute**, sisal), wood pulp, animal (wool, silk), mineral (**asbestos**).
+- **Man-made from natural raw material:** rayon, modal, Lyocell.
+- **Synthetic:** **nylon, polyester, acrylic, carbon fibre**.
+- **Special high-performance:** **Kevlar, Nomex, Dyneema**.
+Ex: Polypropylene fibres in concrete control plastic shrinkage.
+K: Natural fibres; Jute; Synthetic nylon; Carbon fibre; Kevlar
+M: Definition 0.5 · 4 classes 0.5 each
+H: Prakritik (jute, ooni), banaye hue (nylon, carbon), aur special (Kevlar).
+
+Q: What are geosynthetics? State their functions.
+TY: define
+IMP
+A: **Geosynthetics** are products made from **synthetic polymers** (polypropylene, nylon, PVC) used with soil.
+- Types: **geotextiles, geogrids, geomembranes, geocomposites**.
+- Functions: **reinforcement, separation, drainage, filtration**, moisture/seepage barrier.
+- Rapid installation, economical, replace scarce materials.
+Ex: Geogrid-reinforced embankments on soft soil for highways.
+K: Synthetic polymers; Geotextile; Geogrid; Reinforcement; Separation drainage filtration
+M: Definition 1 · types 0.75 · functions 0.75
+MN: "RSDF-B": Reinforce, Separate, Drain, Filter, Barrier.
+D: geo
+H: Mitti ke saath plastic ki jaali/kapda — mitti ko mazboot karna, alag rakhna, paani nikaalna.
+
+Q: Differentiate between geotextiles, geogrids and geomembranes.
+TY: diff
+A: The three main geosynthetics differ in **form and function**.
+|Geotextile|Geogrid|Geomembrane|
+|**Permeable** woven/non-woven fabric|**Stiff grid**, apertures 10–50 mm|**Continuous low-permeability** sheet|
+|Separation, **filtration**, drainage|**Reinforcement** by soil interlock; not for filtration|**Fluid barrier** (landfill, canal liners)|
+Ex: Landfill: geomembrane liner + geotextile protection.
+K: Permeable fabric; Apertures interlock; Impermeable sheet; Filtration; Barrier
+M: Each 0.75 + 0.25
+H: Geotextile = kapda (filter), geogrid = jaali (mazbooti), geomembrane = plastic sheet (paani roko).
+
+Q: State any five applications of geosynthetics.
+TY: list
+A: Geosynthetics improve **pavements, slopes, walls and drainage**.
+- **Subgrade stabilisation** — prevent fill punching, reduce rutting.
+- **Rail beds** — separate ballast and subgrade.
+- **Asphalt overlays** — retard reflective cracking.
+- **Reinforced embankments** and **steep slopes**; reinforced retaining walls.
+- **Erosion control**, subsurface drainage, landfill liners.
+Ex: Mechanically stabilised earth walls on flyover approaches.
+K: Subgrade stabilisation; Rail beds; Reflective cracking; Reinforced slopes; Erosion control
+M: 5 applications 0.5 each
+H: Sadak, railway, dhalaan, deewar aur mitti katav — sab mein geosynthetic.
+
+Q: What are smart materials? Give examples.
+TY: define
+IMP
+A: **Smart materials** **respond to external stimuli** (temperature, electric/magnetic field, stress) with a **useful change** in shape, viscosity or conductivity.
+- **Piezoelectrics** — charge on strain; sensors/actuators.
+- **Shape memory alloys** — recover shape on heating.
+- **ER/MR fluids** — viscosity changes in milliseconds under field (dampers).
+- **Smart concrete** — **carbon fibres (0.2–0.5%)**; resistance changes with strain → **self-sensing**.
+Ex: Structural health monitoring of bridges.
+K: Respond to stimuli; Piezoelectric; Shape memory alloy; MR fluid; Smart concrete
+M: Definition 1 · 3 examples 0.5 each
+H: Bahari asar (garmi, bijli, dabaav) par khud badal jaane wale padarth.
+
+Q: What is smart concrete? State its benefits.
+TY: define
+A: **Smart concrete** contains **conductive carbon fibres (~0.2–0.5% by volume)** whose **electrical resistance changes with strain**.
+- Acts as a **self-sensing** material for **strain/damage monitoring**.
+- Also improves **toughness and crack control**.
+- Cost ↑ ~**30%** of material, but cheaper than embedded sensor networks.
+Ex: Detecting vehicle loads on highways or cracks in bridge decks.
+K: Carbon fibres 0.2–0.5%; Electrical resistance; Self-sensing; Health monitoring
+M: Definition 1 · benefits 1 · cost 0.5
+H: Concrete mein carbon fibre — dabaav par resistance badle, concrete khud bataye kahan crack hai.
+
+Q: Define composite materials. Name their constituents.
+TY: define
+IMP
+A: A **composite** combines **two or more distinct materials** — a **reinforcing phase** (fibres, particles) embedded in a **matrix** — to obtain properties not available singly.
+- **Fibres:** glass, carbon, boron, ceramic, natural; carry load.
+- **Matrix:** polymer, metal, ceramic; binds fibres, transfers load, gives toughness.
+- **Interface:** controls load transfer and failure (debonding, pull-out).
+Ex: RCC, FRP wraps, plywood, asphalt concrete.
+K: Two or more materials; Reinforcement; Matrix; Interface; FRP
+M: Definition 1 · 3 constituents 0.5 each
+H: Do cheezein milao jo akele nahi kar sakti — jaise reshe + gond = FRP.
+
+Q: State the advantages and civil uses of composite materials.
+TY: list
+A: Composites offer **tailorable, light and corrosion-resistant** solutions.
+- **Advantages:** high **specific strength/stiffness**; **directional properties**; less corrosion; better **energy absorption**; embedded sensing.
+- **Drawback:** usually **costlier** initially.
+- **Uses:** **FRP wrapping/retrofitting** of columns and beams, bridge decks, **GRC facade panels**, sandwich panels, pipes.
+Ex: CFRP laminates strengthen old flyover girders.
+K: Specific strength; Tailorable; Corrosion resistant; FRP retrofitting; GRC panels
+M: Advantages 1.25 · uses 1.25
+H: Halke, mazboot, jung-proof — purane pul ko FRP se majboot karte hain.
+
+@T Fly ash, gypsum, bitumen, glass, plastics, rubber
+
+Q: What is fly ash? State its composition and uses.
+TY: define
+IMP
+A: **Fly ash** is the **fine residue from combustion of pulverised coal/lignite** — spherical glassy particles **1–150 µm**.
+- Composition: **SiO₂ 30–60%**, **Al₂O₃ 15–30%**, unburnt carbon up to 30%, CaO 1–7%.
+- Quality: high fineness, **low carbon (LOI)**, good pozzolanic reactivity (IS 3812).
+- **Uses:** pozzolana / partial cement replacement, **PPC**, cellular blocks, **fly-ash bricks** (~12% cheaper).
+Ex: NTPC plant fly ash used in brick kilns and RMC.
+K: Coal combustion residue; Spherical; Silica alumina; Pozzolanic; Fly ash bricks
+M: Definition 1 · composition 0.75 · uses 0.75
+H: Thermal plant ki raakh — cement mein milao ya eent banao. Sasta aur paryavaran ke liye achha.
+
+Q: What is gypsum plaster? State its properties and uses.
+TY: define
+A: **Gypsum** is **hydrated calcium sulphate (CaSO₄·2H₂O)**; heating to **120–180°C** gives **plaster of Paris** (hemihydrate).
+- Properties: **light, quick-setting**, low drying shrinkage, good adhesion, slightly soluble, porous (sound-absorbing).
+- Uses: **ornamental plaster**, **gypsum boards** (ceilings, partitions), blocks, **acoustic tiles**, POP.
+Ex: Gypsum board false ceilings in offices.
+K: CaSO₄·2H₂O; Plaster of Paris; Quick setting; Gypsum board; Acoustic tiles
+M: Definition 1 · properties 0.75 · uses 0.75
+H: Gypsum garam karo to POP — jaldi jamta hai, false ceiling aur murti ke liye.
+
+Q: Differentiate between bitumen and tar.
+TY: diff
+IMP
+A: Both are **bituminous binders** but differ in **origin and solubility**.
+|Bitumen|Tar|
+|Complex hydrocarbon — **natural or petroleum refining**|Viscous liquid from **carbonisation of organic matter** (coal tar)|
+|**Soluble in carbon disulphide**|Graded **RT-1 to RT-5**|
+|Binder for roads, **waterproofing**|Surface painting, premix, grouting|
+Ex: Bitumen forms: cutback (volatile diluent) and emulsion (in water).
+K: Petroleum; Carbon disulphide; Coal tar; RT-1 to RT-5; Cutback emulsion
+M: 3 points 0.75 each + 0.25
+H: Bitumen petroleum se, tar koyle se. Dono sadak aur waterproofing mein.
+
+Q: State the requirements of bitumen for paving.
+TY: list
+A: Paving bitumen must work well **during construction and in service**.
+- **Mixable** with aggregates.
+- **Stable** — including in adverse weather.
+- **Flexible** — to avoid cracking.
+- **Good adhesion** with aggregates.
+- Available as **cutback** (fast application) or **emulsion** (cold mix, damp aggregates).
+Ex: Emulsions are used for monsoon patch repairs.
+K: Mixable; Stable; Flexible; Adhesion; Cutback emulsion
+M: 4 requirements 0.5 each + forms 0.5
+H: Gitti se mile, garmi-sardi mein tike, lachila ho aur chipke.
+
+Q: State the constituents and properties of glass.
+TY: list
+A: Glass is an **amorphous** material made mainly from **silica**.
+- **Constituents:** silica (main), **soda/potash** (lower melting point), **lime** (durability), MnO₂ (colour correction), **cullet**, colouring agents.
+- **Properties:** **no sharp melting point**, transparent/translucent, polishable, **brittle**, resists most agents but **attacked by alkalis**.
+Ex: Float glass for building facades.
+K: Silica; Soda; Lime; Amorphous; Brittle
+M: Constituents 1.25 · properties 1.25
+H: Ret (silica) + soda + chuna = kaanch. Paardarshi par toot-ne wala.
+
+Q: Name the types of glass with uses.
+TY: list
+A: Glass types differ in **composition and processing**.
+- **Soda–lime** — windows, plate glass.
+- **Flint (lead) glass** — optical, tableware.
+- **Borosilicate (Pyrex)** — heat-resistant labware.
+- **Wired glass** — fire resistance; **safety/laminated**, **bullet-proof** (layers + resin).
+- **Frosted/translucent**, **glass blocks** (insulation), float glass.
+Ex: Wired glass in fire-exit doors.
+K: Soda–lime; Flint; Borosilicate; Wired glass; Safety glass
+M: 5 types 0.5 each
+H: Khidki ke liye soda-lime, lab ke liye borosilicate, aag ke liye wired glass.
+
+Q: Differentiate between thermoplastics and thermosetting plastics.
+TY: diff
+IMP
+A: Plastics are **organic resins** classified by behaviour on heating.
+|Thermoplastics|Thermosets|
+|**Soften on heating**, can be **remoulded** repeatedly|**Set irreversibly** on heating/curing|
+|Acrylic (Perspex), **PVC**, polyethylene|**Bakelite**, phenol/urea-formaldehyde, polyester|
+|Pipes, sheets, windows|Electrical fittings, moulded parts|
+Ex: PVC water pipes (thermoplastic); bakelite switches (thermoset).
+K: Soften on heating; Remoulded; Set irreversibly; PVC; Bakelite
+M: 3 points 0.75 each + 0.25
+H: Thermoplastic garam karo to phir se mod lo. Thermoset ek baar jam gaya to bas.
+
+Q: State the advantages of plastics as building materials.
+TY: list
+A: Plastics are **light, durable and low-maintenance**.
+- **Light weight**, **corrosion-resistant**.
+- Good **thermal and electrical insulation**.
+- **Easy to work**, many colours.
+- **Shock-absorbing**, low maintenance.
+- Relatively **cheap**.
+Ex: uPVC windows and CPVC plumbing in modern flats.
+K: Lightweight; Corrosion resistant; Insulation; Easy to work; Low maintenance
+M: 5 advantages 0.5 each
+H: Halka, jung nahi, bijli-garmi rokta, aur sasta.
+
+Q: What is vulcanisation of rubber? State uses of rubber in construction.
+TY: define
+A: **Vulcanisation** is heating rubber with **sulphur** to adjust **hardness and durability** (low S → soft, high S → hard).
+- Rubber: **natural (latex)** or **synthetic** (neoprene etc.); reclaimed from scrap tyres.
+- Uses: **polymer-latex modified mortar/concrete** (better adhesion, waterproofing); **resilient flooring**; **neoprene bridge bearings**, expansion-joint seals; gaskets, vibration isolation.
+Ex: Elastomeric bearings under bridge girders.
+K: Sulphur; Hardness; Latex; Neoprene bearings; Resilient flooring
+M: Definition 1 · uses 1.5
+H: Rubber mein gandhak milake garam karo — mazboot. Pul ke bearing aur floor tiles mein.
+
+@G Adhesive :: Natural or synthetic binder that joins surfaces
+@G Thixotropy :: Becoming fluid when stirred, thick when at rest
+@G Asbestos :: Fibrous mineral, incombustible (magnesium hydrosilicate)
+@G DPC :: Damp-proof course that stops moisture rise
+@G Geotextile :: Permeable fabric for separation and filtration
+@G Geogrid :: Stiff polymer grid for soil reinforcement
+@G Geomembrane :: Impermeable sheet acting as fluid barrier
+@G Smart material :: Material that responds usefully to external stimuli
+@G Shape memory alloy :: Alloy that regains its shape on heating
+@G Composite :: Reinforcement embedded in a matrix
+@G Fly ash :: Fine residue of pulverised coal combustion
+@G Plaster of Paris :: Hemihydrate of gypsum, quick-setting
+@G Bitumen :: Petroleum hydrocarbon binder soluble in CS₂
+@G Cutback :: Bitumen thinned with volatile diluent
+@G Thermoplastic :: Plastic that softens on heating and can be remoulded
+@G Vulcanisation :: Curing rubber with sulphur

@@ -1,0 +1,227 @@
+@U special | Special Concretes | RCC, PSC, polymer, fibre, ferrocement, LWC, HSC, SCC, RMC, shotcrete, HPC, bacterial
+
+@T Reinforced & prestressed
+
+Q: Define RCC. Why is steel used in concrete?
+TY: define
+IMP
+A: **RCC** is a composite of **cement concrete (resists compression) + steel reinforcement (resists tension and shear)**.
+- Steel overcomes the **low tensile strength** of concrete by being placed in **tension zones**.
+- **Bond** ensures strain compatibility; steel adds **ductility**.
+- **Lateral ties** in columns prevent buckling and confine concrete.
+Ex: Beams, slabs, columns, bridges, foundations of every multi-storey building.
+K: Composite; Compression by concrete; Tension by steel; Bond; Ductility
+M: Definition 1 · purpose 1 · bond/ties 0.5
+H: Concrete dabaav sambhaalta hai, sariya khinchaav. Dono milke RCC.
+
+Q: Define prestressed concrete. State its advantages.
+TY: define
+IMP
+A: **Prestressed concrete** is concrete in which **internal compressive stresses are intentionally induced before loading** to counteract tensile stresses.
+- Uses **high-strength concrete** (≥ 40 MPa pre-tensioned, ≥ 30 MPa post-tensioned) and **high-tensile steel** (up to 2010 N/mm²).
+- **Advantages:** **crack-free section** (whole section effective), **smaller, lighter sections**, suits **long spans** and precast units.
+Ex: Railway sleepers, metro box girders, long-span bridges.
+K: Pre-compression; Before loading; High-tensile steel; Crack-free; Long spans
+M: Definition 1 · materials 0.5 · advantages 1
+H: Load aane se pehle hi concrete ko daba do — phir tension aaye to bhi crack nahi.
+
+Q: Differentiate between pre-tensioning and post-tensioning.
+TY: diff
+IMP
+A: The two methods differ in **when the tendons are stressed**.
+|Pre-tensioning|Post-tensioning|
+|Tendons tensioned **before casting**|Tendons tensioned **after concrete hardens**|
+|Force transferred by **bond**|Force transferred by **end anchorages**|
+|Concrete ≥ **40 MPa**; factory precast|Concrete ≥ **30 MPa**; in-situ, large spans|
+Ex: Sleepers are pre-tensioned; flyover box girders are post-tensioned.
+K: Before casting; After hardening; Bond; Anchorage; 40 / 30 MPa
+M: 3 points 0.75 each + 0.25
+H: Pre = pehle taar kheencho phir concrete daalo. Post = concrete sakht ho jaaye phir duct mein taar kheencho.
+
+Q: Differentiate between RCC and PSC.
+TY: diff
+A: Both use steel, but PSC **pre-compresses** the concrete.
+|RCC|PSC|
+|Ordinary steel, **passive** reinforcement|**High-tensile** steel, **actively** stressed|
+|Cracks under service load (tension zone)|**Crack-free** section|
+|Heavier sections; short–medium spans|Lighter sections; **long spans**|
+Ex: House slab = RCC; 40 m bridge girder = PSC.
+K: Passive steel; High tensile steel; Cracks; Crack-free; Long span
+M: 3 points 0.75 each + 0.25
+H: RCC mein sariya chupchaap padi rehti hai, PSC mein pehle se tension mein.
+
+@T Polymer, fibre & ferrocement
+
+Q: What is polymer concrete? Name its types.
+TY: define
+A: **Polymer concrete** uses polymers to **fill pores**, increasing strength, durability and bond.
+- Mechanism: **impregnation of monomer** followed by **polymerization**.
+- Types: **PIC** (polymer-impregnated), **PCC** (polymer–cement), **PC** (polymer only, no cement), partially impregnated/surface-coated.
+- Polymers: **epoxy, polyester, MMA, PVA, styrene**.
+- Limitations: **brittle, costly**.
+Ex: Chemical plant floors, sewage works, bridge decks.
+K: Monomer impregnation; Polymerization; PIC PCC PC; Epoxy; Reduced porosity
+M: Definition 1 · types 1 · uses/limits 0.5
+H: Concrete ke chhed mein plastic (polymer) bhar do — mazboot aur paani-roka.
+
+Q: What is fibre reinforced concrete? State its properties.
+TY: define
+IMP
+A: **FRC** is concrete containing **randomly distributed short fibres** that improve **tensile strength and ductility**.
+- Fibres: **steel, glass, carbon, polypropylene, nylon, asbestos, sisal**.
+- **Aspect ratio (L/D)** governs strength and crack control.
+- Properties: higher **tensile and flexural strength**, **crack resistance**, reduced segregation.
+- Drawbacks: **lower workability**, **fibre balling**.
+Ex: Industrial floors, airport pavements, tunnel linings.
+K: Random fibres; Aspect ratio; Tensile strength; Ductility; Fibre balling
+M: Definition 1 · fibres/aspect ratio 0.75 · properties 0.75
+H: Concrete mein chhote reshe (fibre) daalo — crack kam, kheenchne ki taakat zyada.
+
+Q: What is ferrocement? State its properties and uses.
+TY: define
+A: **Ferrocement** is a **thin composite of rich cement mortar reinforced with closely spaced wire meshes** and small rods.
+- Mortar **1:2 or 1:1.5**; thickness **10–40 mm**; steel **1–8%**.
+- Meshes: hexagonal, welded, woven, expanded.
+- Properties: high **crack resistance**, toughness, impermeability; **no formwork**, light, low cost.
+- Uses: **boats, water tanks**, shells, domes, canal linings, manhole covers.
+Ex: Low-cost ferrocement roofs and water tanks in rural Kerala.
+K: Thin mortar; Wire mesh; 10–40 mm; No formwork; Boats water tanks
+M: Definition 1 · details 0.75 · uses 0.75
+H: Jaali + patla cement mortar = ferrocement. Naav, tanki banti hai bina saanche ke.
+
+@T Lightweight, heavy & high strength
+
+Q: What is lightweight concrete? How is it produced?
+TY: define
+IMP
+A: **Lightweight concrete** has low density (**300–1200 kg/m³** for cellular; up to 1800) to **reduce dead load** and improve **thermal insulation**.
+- **No-fines concrete** — fine aggregate omitted.
+- **Lightweight aggregates** — pumice, clinker, expanded slate.
+- **Aerated concrete:** **foam** concrete or **gas** concrete (Al + Ca(OH)₂ → H₂).
+- Good fire/thermal insulation, **poor sound insulation**.
+Ex: AAC blocks used for walls of high-rise flats.
+K: Low density; Dead load; No-fines; Lightweight aggregate; Aerated / gas concrete
+M: Definition 1 · three methods 1.5
+H: Halka concrete — ret hatao, halki gitti lo, ya bulbule bharo. AAC block isi ka udaharan.
+
+Q: What is heavyweight concrete? Where is it used?
+TY: define
+A: **Heavyweight concrete** has density **33.6–38 kN/m³** (≈ 3400–3900 kg/m³), used for **radiation shielding**.
+- Shields **neutrons and gamma rays**.
+- Aggregates: **barite, magnetite, hematite, steel punchings**.
+- Uses: **nuclear power plants**, hospital **radiotherapy rooms**, atomic research labs.
+Ex: Walls of cancer-treatment bunkers in hospitals.
+K: High density; Radiation shielding; Barite; Magnetite; Nuclear plants
+M: Definition 1 · aggregates 0.75 · uses 0.75
+H: Bhaari concrete radiation rokta hai — barite jaisi bhaari gitti se banta hai.
+
+Q: What is high strength concrete? State its requirements.
+TY: define
+A: **High strength concrete (HSC)** has strength **> 40 MPa**.
+- **Low w/c (0.2–0.35)**, high cement **(> 385 kg/m³)**, small aggregates.
+- **Superplasticizers** and pozzolanas (**fly ash, silica fume**, slag).
+- Features: high early strength, **dense microstructure**, low creep/shrinkage, **brittle** failure, excellent durability.
+Ex: Columns of super-tall buildings and long-span bridges.
+K: > 40 MPa; Low w/c 0.2–0.35; Superplasticizer; Silica fume; Brittle
+M: Definition 1 · requirements 1 · features 0.5
+H: 40 MPa se zyada — paani bahut kam, silica fume aur superplasticizer zaroori.
+
+Q: Differentiate between high strength concrete and high performance concrete.
+TY: diff
+A: HPC is defined by **overall performance**, HSC only by **strength**.
+|High Strength Concrete|High Performance Concrete|
+|Defined by **strength > 40 MPa**|Superior in **strength, durability, workability, permeability, service life**|
+|Focus: load capacity|Focus: **performance under service conditions**|
+|May be brittle|Low permeability, high modulus, tailored|
+Ex: Marine bridges specify HPC for 100-year life.
+K: Strength > 40 MPa; Superior durability; Low permeability; Service life
+M: 3 points 0.75 each + 0.25
+H: HSC = sirf strong. HPC = har tarah se behtar, zaroori nahi bahut strong ho.
+
+@T Modern concretes
+
+Q: What is self-compacting concrete? State its properties.
+TY: define
+IMP
+A: **Self-compacting concrete** **flows under its own weight** and fills forms **without vibration**.
+- Components: **high fines**, **superplasticizers**, **viscosity modifiers**, fly ash/silica fume.
+- Properties: **highly flowable, non-segregating, self-levelling**; saves labour, superior finish.
+- Challenges: cost, mix control, lack of standard design methods.
+Ex: Densely reinforced bridge piers and precast tunnel segments.
+K: Flows under own weight; No vibration; Viscosity modifier; Non-segregating; Self-levelling
+M: Definition 1 · components 0.75 · properties 0.75
+H: Apne aap beh ke har kone mein bhar jaata hai — vibrator ki zaroorat nahi.
+
+Q: What is ready-mixed concrete? State its advantages.
+TY: define
+IMP
+A: **Ready-mixed concrete (RMC)** is concrete **mixed in a central batching plant** and **delivered in plastic state** by **transit mixers**.
+- **Consistent quality**, speed, less site congestion and wastage.
+- Ideal for **urban, congested** projects.
+- Uses superplasticizers, **retarders**, slump retainers for long haul.
+Ex: Most high-rise buildings in Bengaluru and Mumbai use RMC.
+K: Batching plant; Transit mixer; Plastic state; Consistent quality; Congested sites
+M: Definition 1 · advantages 1 · admixtures 0.5
+H: Plant mein bana, ghoomne wale truck mein site pe aaya — RMC.
+
+Q: What is shotcrete? State its advantages and limitations.
+TY: define
+A: **Shotcrete** is concrete **pneumatically projected** (dry or wet mix) at high velocity onto a surface.
+- Low w/c, quick setting, **compacted by jet impact**.
+- **Advantages:** no full formwork, **good adhesion**, durable.
+- **Limitations:** high cost, **rebound loss**, dust.
+- Uses: **tunnel linings, slope stabilisation**, repairs, thin shells.
+Ex: Himalayan road tunnels use shotcrete lining.
+K: Pneumatically projected; Jet impact; No formwork; Rebound loss; Tunnel lining
+M: Definition 1 · advantages 0.75 · limitations/uses 0.75
+H: Hose se concrete phenk ke lagana — tunnel aur pahadi dhalaan ke liye.
+
+Q: What is roller compacted concrete? State its features.
+TY: define
+A: **Roller compacted concrete** is a **no-slump concrete placed and compacted using rollers**.
+- **Low cement (250–350 kg/m³)**, **high fly ash (25–70%)**.
+- **No formwork**, fast placement, minimal cooling.
+- Economical, rapid, durable.
+- Uses: **dams, pavements, runways**, storage yards.
+Ex: Gravity dams built in layers with vibratory rollers.
+K: No-slump; Rollers; Low cement; High fly ash; Dams pavements
+M: Definition 1 · features 1 · uses 0.5
+H: Sookha concrete jise road roller se dabaate hain — dam aur sadak ke liye.
+
+Q: What is shrinkage compensating concrete?
+TY: define
+A: **Shrinkage compensating concrete** uses **expansive cement** to induce **pre-compression** that offsets drying shrinkage.
+- Expansion during curing (by **ettringite formation**) is **restrained by steel** → compression.
+- Advantages: **reduced shrinkage cracking**, high density, better impermeability.
+- Limitation: needs **moist curing**.
+- Uses: slabs, pavements, **water-retaining structures**.
+Ex: Joint-less industrial floors.
+K: Expansive cement; Ettringite; Restrained by steel; Offsets shrinkage; Moist curing
+M: Definition 1 · mechanism 1 · use 0.5
+H: Pehle thoda phoolta hai, sariya rokti hai, baad mein sikudta hai — crack nahi aata.
+
+Q: What is bacterial (self-healing) concrete?
+TY: define
+IMP
+A: **Bacterial concrete** contains bacteria that **precipitate calcium carbonate (CaCO₃) to seal cracks** automatically.
+- Bacteria: **Bacillus pasteurii, Sporosarcina pasteurii**.
+- Activated by water entering cracks → form **calcite** → seal fissures and protect steel.
+- Advantages: **longer service life**, better impermeability, **eco-friendly**.
+Ex: Proposed for tunnels, marine structures and bridges.
+K: Self-healing; Bacteria; Calcium carbonate; Bacillus pasteurii; Seals cracks
+M: Definition 1 · mechanism 1 · advantage 0.5
+H: Concrete mein sote hue bacteria — crack mein paani aaye to jaagke chuna (CaCO₃) banake crack bhar dete hain.
+
+@G RCC :: Reinforced cement concrete — concrete with steel in tension zones
+@G Prestressed concrete :: Concrete pre-compressed by tensioned steel before loading
+@G Pre-tensioning :: Tendons stressed before concrete is cast
+@G Post-tensioning :: Tendons stressed after concrete hardens
+@G Ferrocement :: Thin rich mortar reinforced with closely spaced wire mesh
+@G FRC :: Fibre reinforced concrete with random short fibres
+@G Aspect ratio :: Length ÷ diameter of a fibre
+@G AAC / gas concrete :: Aerated concrete made by H₂ from Al powder + lime
+@G SCC :: Self-compacting concrete that flows without vibration
+@G RMC :: Ready-mixed concrete delivered by transit mixer
+@G Shotcrete :: Pneumatically sprayed concrete
+@G HPC :: High-performance concrete — superior durability and service life
+@G Bacterial concrete :: Self-healing concrete using calcite-forming bacteria

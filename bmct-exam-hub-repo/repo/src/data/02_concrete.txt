@@ -1,0 +1,491 @@
+@U concrete | Concrete: Basics, Admixtures & Production | Module 5 · ingredients, classification, admixtures, w/c ratio, gel-space, manufacture, maturity
+
+@T Introduction & classification
+
+Q: Define concrete. What are its constituents?
+TY: define
+IMP
+A: **Concrete** is a **composite, man-made material** obtained by mixing a **binder (cement/lime), fine and coarse aggregates, water** and admixtures, which hardens into a stone-like mass.
+- **Cement + water** form a **paste (matrix)** that fills voids and binds aggregates.
+- Matrix ≈ **22–34%** of volume; aggregates ≈ **70–80%**.
+- **Admixtures** impart special properties.
+Ex: Concrete is the most widely used construction material — from house slabs to metro viaducts.
+K: Composite material; Binder; Fine and coarse aggregate; Water; Matrix
+M: Definition 1 · constituents 1 · matrix/role 0.5
+H: Cement + ret + gitti + paani = concrete. Cement-paani ka paste sabko jod deta hai.
+
+Q: State any five properties of cement concrete.
+TY: list
+A: Cement concrete is **strong in compression but weak in tension**.
+- **High compressive strength** (varies with grade); **weak in tension**.
+- **Hardens with age**; rate slows later.
+- **Shrinks** on loss of water; not completely impervious.
+- **Fire-resistant**, free from corrosion, withstands weather.
+- **Hard, abrasion-resistant** surface; **economical and durable**.
+Ex: Steel is added in RCC because concrete alone cracks in tension.
+K: High compressive strength; Weak in tension; Shrinkage; Fire resistant; Durable
+M: 5 properties 0.5 each
+H: Concrete dabane mein mazboot, kheenchne mein kamzor. Aag aur mausam jhel leta hai.
+
+Q: Differentiate between green concrete and hardened concrete.
+TY: diff
+A: Concrete is classified by **stage** into wet (green) and set (hardened).
+|Green (fresh) concrete|Hardened concrete|
+|Freshly mixed, **before setting**|After **setting and curing**|
+|**Plastic, workable**, can be moulded|Rigid, **gains strength** with age|
+|Key property: **workability**|Key properties: **strength, durability**|
+Ex: Slump test is done on green concrete; cube test on hardened concrete.
+K: Before setting; Plastic; Workability; Hardened; Strength
+M: 3 points 0.75 each + 0.25
+H: Green = geela, mould kar sakte ho. Hardened = sakht, ab strength dekhte hain.
+
+Q: Differentiate between nominal mix and design mix concrete.
+TY: diff
+IMP
+A: Nominal mix follows **fixed proportions**; design mix is proportioned for **specified performance**.
+|Nominal mix (prescriptive)|Design mix (performance)|
+|Fixed ratios e.g. **1:1.5:3**|Proportioned for **strength, w/c, workability**|
+|Ignores material variation; w/c not specified|Based on actual materials and **trial mixes**|
+|IS 456 allows only **up to M20**|Used for **M20 and above**, important works|
+Ex: M20 nominal = 1:1.5:3; M25 and above should be designed.
+K: Fixed proportions; Prescriptive; Performance; Up to M20; Trial mixes
+M: 3 points 0.75 each + 0.25
+H: Nominal = ratio ratta maaro. Design = apne material ke hisaab se calculate karke trial karo.
+
+Q: Write the nominal mix proportions for M10, M15, M20 and M25.
+TY: list
+A: Nominal mixes are **cement : sand : coarse aggregate** by volume.
+|Grade|Mix|fck (N/mm²)|
+|M10|1 : 3 : 6|10|
+|M15|1 : 2 : 4|15|
+|M20|1 : 1.5 : 3|20|
+|M25|1 : 1 : 2|25|
+- "M" = **Mix**, number = **characteristic strength** at 28 days.
+Ex: PCC bed under footings is usually M10 (1:3:6).
+K: 1:3:6; 1:2:4; 1:1.5:3; 1:1:2; Characteristic strength
+M: 4 ratios 0.5 each + meaning of M 0.5
+MN: "Halve the sand, halve the gitti": 3:6 → 2:4 → 1.5:3 → 1:2.
+H: M10 se M25 tak ratio aadha-aadha hota jaata hai: 1:3:6, 1:2:4, 1:1.5:3, 1:1:2.
+
+Q: Classify concrete based on grade (strength) and bulk density.
+TY: list
+A: Concrete is classified by **28-day cube strength** and by **density**.
+- **Strength:** Low **< 20 N/mm²**; Medium **20–40**; High **> 40 N/mm²**.
+- Grades: M5 to M55 (150 mm cube, 28 days).
+- **Density (kg/m³):** Super heavy **> 2500**; Dense **1800–2500**; Light-weight **500–1800**; Extra light **< 500**.
+Ex: Normal RCC ≈ 2400 kg/m³ (dense); radiation-shield concrete is super heavy.
+K: 28-day cube; <20 low; >40 high; 1800–2500 dense; <500 extra light
+M: Strength classes 1.25 · density classes 1.25
+H: Strength se: 20 se kam low, 40 se zyada high. Density se: 2500 se upar super heavy.
+
+Q: Classify concrete based on cementing material and place of casting.
+TY: list
+A: Concrete may be classified by **binder** and by **where it is cast**.
+- **Cementing material:** **lime concrete**, **gypsum concrete**, **cement concrete**.
+- **Place of casting:** **In-situ** — mixed and placed at site; **Precast** — cast in factory, transported and assembled.
+Ex: Lime concrete is still used for roof terracing; precast for metro segments and railway sleepers.
+K: Lime concrete; Gypsum concrete; Cement concrete; In-situ; Precast
+M: By binder 1.25 · by casting 1.25
+H: Binder se — lime, gypsum, cement. Jagah se — site pe (in-situ) ya factory mein (precast).
+
+Q: Differentiate between PCC, RCC and PSC.
+TY: diff
+IMP
+A: They differ in **whether and how steel is used** with concrete.
+|PCC|RCC|PSC|
+|Cement + aggregates + water, **no steel**|Concrete + **steel bars** in tension zone|**High-tensile wires pre-stressed** before loading|
+|Compression members: foundations, floors|Beams, slabs, columns, tanks|Bridges, sleepers, long-span beams|
+Ex: Railway concrete sleepers are PSC; house slabs are RCC.
+K: No reinforcement; Steel reinforcement; Pre-stressed; High tensile wires; Long span
+M: Each type 0.75 + 0.25
+H: PCC mein sariya nahi, RCC mein sariya, PSC mein pehle se kheenche hue taar.
+
+Q: State the functions of each constituent of concrete.
+TY: list
+A: Each ingredient of concrete serves a **specific function**.
+- **Coarse aggregate:** acts as **filler**, gives bulk and strength.
+- **Fine aggregate:** **fills voids** between paste and coarse aggregate.
+- **Cement + water:** form the **binder** paste that holds the mix.
+- **Admixtures:** improve **workability, mobility** and performance.
+Ex: Well-graded aggregates reduce voids, saving cement.
+K: Filler; Fills voids; Binder; Admixture; Workability
+M: 4 constituents 0.5 each + 0.5 intro
+H: Gitti = filler, ret = khali jagah bharna, cement-paani = gond, admixture = special guna.
+
+@T Aggregates & water
+
+Q: Differentiate between fine and coarse aggregate.
+TY: diff
+A: Aggregates are separated by the **4.75 mm sieve**.
+|Fine aggregate|Coarse aggregate|
+|**Passes 4.75 mm** sieve (sand)|**Retained on 4.75 mm** sieve|
+|FM **2.0–3.2**|FM **6–8.5**|
+|Fills voids of coarse aggregate|Acts as main filler/skeleton|
+Ex: River sand is fine aggregate; 20 mm crushed stone is coarse.
+K: 4.75 mm sieve; Fineness modulus; Sand; Gravel crushed stone
+M: 3 points 0.75 each + 0.25
+H: 4.75 mm se chhota = ret (fine), bada = gitti (coarse).
+
+Q: What is fineness modulus? Give the FM ranges of sand.
+TY: define
+A: **Fineness modulus (FM)** is an index of **aggregate coarseness**, found from sieve analysis (sum of cumulative % retained ÷ 100).
+- Fine sand: **2.2–2.6**; Medium sand: **2.6–2.9**; Coarse sand: **2.9–3.2**.
+- Coarse aggregate ideal FM: **6–8.5**.
+- Higher FM → coarser aggregate.
+Ex: Sand with FM 2.8 is classed as medium sand.
+K: Index of coarseness; Sieve analysis; 2.2–2.6 fine; 2.9–3.2 coarse; 6–8.5
+M: Definition 1 · sand ranges 1 · CA range 0.5
+H: FM bataata hai ret kitni moti hai. Zyada FM = moti ret.
+
+Q: Classify aggregates and give examples.
+TY: list
+A: Aggregates occupy **70–80%** of concrete volume and are classified by **weight and origin**.
+- By weight: **normal weight**, **light-weight**, **heavy-weight**.
+- **Natural:** sand, gravel, crushed rock.
+- **Artificial:** broken brick, slag, **sintered fly ash**, bloated clay.
+- Good aggregate is **hard, durable, clean, well-graded**.
+Ex: Pumice is light-weight; barite is heavy-weight aggregate.
+K: Normal weight; Light-weight; Heavy-weight; Natural; Artificial
+M: By weight 1 · by origin with examples 1.5
+H: Aggregate natural (ret, gitti) ya artificial (slag, fly ash) ho sakte hain.
+
+Q: State the requirements of water for concrete as per IS 456.
+TY: list
+A: Mixing water should be **clean, preferably potable**, with **pH 6–8**.
+- Organic ≤ **200 mg/l**; Inorganic ≤ **3000 mg/l**.
+- Sulphates (SO₃) ≤ **400 mg/l**.
+- Chlorides ≤ **2000 mg/l (PCC)**, ≤ **500 mg/l (RCC)**.
+- Suspended solids ≤ **2000 mg/l**.
+- Test: 7- and 28-day strength ≥ **90%** of that with distilled water.
+Ex: Sea water is not used for RCC because chlorides corrode steel.
+K: Potable; pH 6–8; Chlorides 500 mg/l RCC; Sulphates 400 mg/l; 90% strength
+M: General 0.5 · any 4 limits 1.5 · test 0.5
+H: Peene layak paani sabse achha. RCC mein chloride bahut kam — warna sariya mein jung.
+
+@T Admixtures
+
+Q: Define admixture. State any four functions.
+TY: define
+IMP
+A: **Admixtures (IS 9103)** are materials **other than cement, aggregates and water**, added **before or during mixing** to modify properties of concrete.
+- **Accelerate or retard** setting time.
+- **Improve workability** and pumpability.
+- **Reduce heat of hydration** and permeability.
+- **Increase durability**; inhibit steel corrosion; reduce bleeding/segregation.
+Ex: Ready-mix trucks use retarders and superplasticizers for long hauls in city traffic.
+K: Other than cement aggregate water; Before or during mixing; Accelerate retard; Workability; Durability
+M: Definition 1 · any 4 functions 0.375 each
+H: Concrete mein "masala" — setting tez/dheemi karna, workability badhana, durability badhana.
+
+Q: Classify admixtures used in concrete.
+TY: list
+A: Admixtures are classified by **their function** (IS 9103).
+1. Accelerators  2. Retarders  3. Waterproofers  4. Workability agents
+5. Surface-active / **air-entraining** agents  6. **Pozzolanas**  7. Grouting agents
+8. **Plasticizers & superplasticizers**  9. Expansion-producing  10. Bonding agents
+11. Fungicides & algicides
+Ex: Calcium chloride is an accelerator; sugar is a retarder.
+K: Accelerators; Retarders; Plasticizers; Air-entraining; Pozzolanas
+M: Any 8–10 types 0.25 each (max 2.5)
+MN: "AR-WW-SP-GPE-BF": Accelerator, Retarder, Waterproofer, Workability, Surface-active, Pozzolana, Grouting, Plasticizer, Expansion, Bonding, Fungicide.
+D: admix
+H: Admixture ke 11 type — kaam ke hisaab se: tez, dheema, waterproof, plasticizer, air, etc.
+
+Q: Differentiate between accelerators and retarders.
+TY: diff
+IMP
+A: Accelerators **speed up**, retarders **slow down** the setting of concrete.
+|Accelerator|Retarder|
+|**Reduces setting time**, increases early strength|**Delays setting** by reducing rate of hydration|
+|e.g. **CaCl₂ (≤ 2%)**, sulphates, alkali carbonates|e.g. **sugar, gypsum (CaSO₄)**, starch, lignosulphonates|
+|**Cold-weather** concreting, early form removal|**Hot weather**, grouting, tunnel linings, long transport|
+Ex: CaCl₂ above 2% can cause flash set.
+K: Reduces setting time; CaCl₂; Delays setting; Sugar; Hot weather
+M: 3 points 0.75 each + 0.25
+MN: "Cold → Chloride (speed). Hot → Sugar (slow)."
+H: Thand mein accelerator (CaCl₂), garmi mein retarder (cheeni). Bilkul ulta kaam.
+
+Q: What are plasticizers? Explain their mechanism.
+TY: explain
+IMP
+A: **Plasticizers** are **water-reducing admixtures** that improve workability **without adding water**.
+- They impart a **negative charge** to cement particles → particles **repel** each other.
+- **Trapped water is released** → better flow (dispersion).
+- Effects: improved slump retention, **less water for same strength**.
+- Examples: **lignosulphonates**, hydroxy-carboxylic acids.
+Ex: Same slump with 10% less water gives higher strength.
+K: Water reducing; Negative charge; Repulsion; Dispersion; Lignosulphonates
+M: Definition 1 · mechanism 1 · example 0.5
+D: plast
+H: Plasticizer har cement ke daane ko negative charge deta hai — daane door bhaagte hain aur phansa hua paani nikal aata hai. Bina paani badhaye concrete behne lagta hai.
+
+Q: What are superplasticizers? State their advantages and limitations.
+TY: explain
+A: **Superplasticizers** are **high-range water reducers** that can cut w/c ratio by up to **30%**.
+- **Advantages:** high workability **without segregation**; suit **pumped, prestressed, underwater** concrete; early demoulding.
+- **Limitations:** **loss of workability with time**; not for slopes **> 3°**; overdose raises heat.
+- Dosage **1–6 L/m³**; e.g. **SMF, SNF** condensates, modified lignosulphonates.
+Ex: Self-compacting concrete relies on superplasticizers.
+K: High-range water reducer; 30% w/c reduction; Pumped concrete; Slump loss; SNF SMF
+M: Definition 1 · advantages 0.75 · limitations 0.75
+H: Super-plasticizer — plasticizer ka bada bhai, 30% tak paani kam. Par thodi der baad asar khatam.
+
+Q: What are air-entraining agents? State their effects.
+TY: define
+A: **Air-entraining agents** introduce **tiny, discontinuous air bubbles (< 0.05 mm)** into concrete.
+- Air content **4–7%** by volume.
+- Bubbles act as **ball bearings** → better **workability**.
+- Improve **freeze–thaw resistance**, reduce bleeding and segregation.
+- **Slight reduction in strength**.
+- Examples: **Vinsol resin**, Darex, calcium lignosulphonate.
+Ex: Used for pavements in cold regions like Ladakh.
+K: Tiny air bubbles; 4–7%; Freeze–thaw; Ball bearing; Vinsol resin
+M: Definition 1 · effects 1 · example 0.5
+H: Chhote-chhote hawa ke bulbule — barf jamne se bachaate hain aur concrete ko phisalna aasaan.
+
+Q: What are pozzolanas? Give examples.
+TY: define
+A: **Pozzolanas** are **siliceous/aluminous materials** that **react with lime (Ca(OH)₂) in presence of water** to form cementitious compounds.
+- They **improve durability**, lower heat and **reduce rate of hardening**.
+- Reduce permeability and alkali–aggregate reaction.
+- Examples: **fly ash, burnt clay (surkhi), blast furnace slag, silica fume**.
+Ex: Fly ash from NTPC thermal plants is used in PPC and RMC.
+K: Siliceous aluminous; React with lime; Fly ash; Silica fume; Durability
+M: Definition 1 · effects 0.75 · examples 0.75
+H: Pozzolana khud cement nahi, par cement se nikle lime ke saath milkar extra gond banata hai.
+
+Q: Name the types of waterproofing admixtures with examples.
+TY: list
+A: Waterproofers make concrete **impervious to water** and are of two types.
+- **Water-repellent:** soda/potash soaps, calcium soaps, resins, oils, waxes.
+- **Pore-filling:** **sodium silicate**, aluminium/zinc sulphates, aluminium/calcium chlorides.
+- Other special admixtures: **colouring agents** (red oxide, chromium oxide), **bonding agents** (latex, PVC), **fungicides** (tributyl tin).
+Ex: Integral waterproofing compounds are added to roof slab concrete.
+K: Water-repellent; Pore-filling; Sodium silicate; Soaps; Impervious
+M: Two types with examples 1 each + others 0.5
+H: Ya to paani ko bhagao (soap, wax) ya chhed bhar do (sodium silicate).
+
+@T Water–cement ratio & gel–space ratio
+
+Q: Define water–cement ratio. State its effect on strength.
+TY: define
+IMP
+A: **Water–cement ratio (w/c)** is the **ratio of weight of water to weight of cement** in a mix.
+- It mainly controls **porosity** of hardened paste → strength.
+- **Lower w/c → higher strength** (if fully compacted).
+- Max strength at **w/c ≈ 0.4**; good workability at **0.4–0.6**.
+- w/c > 0.6 → excess water → capillary pores → weak, permeable.
+Ex: 25 kg water with 50 kg cement gives w/c = 0.5.
+K: Weight of water / weight of cement; Porosity; Lower w/c higher strength; 0.4; Capillary pores
+M: Definition 1 · effect 1 · typical values 0.5
+D: wc
+H: Paani ÷ cement. Paani kam = strength zyada (bas compaction achha ho).
+
+Q: State Abram's water–cement ratio law and its limitations.
+TY: explain
+IMP
+A: **Abram's law (1918):** For plastic mixes with clean aggregates, **strength depends on the net water per bag of cement**: S = A / Bˣ (x = w/c), A = 14000 psi, B = 7.
+- Strength **decreases exponentially** as w/c increases.
+- **Limitations:** ignores **degree of hydration**, curing conditions, aggregate type/grading, **air entrainment and admixtures**.
+- Hence a **useful rule, not an exact law**; basis of **IS 10262** mix design.
+Ex: Doubling w/c from 0.4 to 0.8 sharply lowers strength.
+K: Abram's law 1918; S = A/B^x; Net water per bag; Exponential; Basis of mix design
+M: Statement + formula 1.25 · limitations 1.25
+H: Abram ne kaha — strength sirf paani/cement par depend karti hai. Par curing, aggregate, air ko ignore karta hai.
+
+Q: State Feret's formula for strength of concrete.
+TY: explain
+A: **Feret's formula (1897)** relates strength to the **volumes of cement, water and air**: S = K [c / (c + w + a)]².
+- S = strength, c = volume of cement, w = volume of water, a = volume of air, K = constant.
+- It **includes air voids**, so it accounts for overall **porosity**.
+- Strength **falls** with increase in water and air content.
+Ex: Poorly compacted concrete (more air) is weaker even at same w/c.
+K: Feret 1897; Volume of cement; Water; Air voids; Porosity
+M: Formula 1 · terms 0.75 · interpretation 0.75
+H: Feret ne hawa (air) ko bhi formula mein daala — hawa zyada to strength kam.
+
+Q: Define gel–space ratio. State Powers' relationship.
+TY: define
+IMP
+A: **Gel–space ratio (x)** is the ratio of **volume of hydrated cement gel to the sum of volumes of gel and capillary pores** (space available).
+- **Powers & Brownyard:** **S = 240 x³** (N/mm²); 240 = intrinsic strength of gel.
+- Strength increases **cubically** with gel–space ratio.
+- Unlike w/c, it is **independent of age** — a more fundamental measure.
+Ex: x = 0.7 gives S ≈ 240 × 0.343 ≈ 82 N/mm² (theoretical).
+K: Hydrated gel volume; Space available; S = 240x³; Independent of age; Powers
+M: Definition 1 · formula 1 · significance 0.5
+H: Kitna gel bana vs kitni jagah thi — ye ratio. Strength iske cube ke hisaab se badhti hai.
+
+Q: State the limitations of gel–space ratio theory. What does Griffith's theory explain?
+TY: explain
+A: Gel–space theory **over-predicts strength** because it assumes **flawless, homogeneous** concrete.
+- Real concrete has **micro-cracks, voids, bleeding channels**, weak interfaces, shrinkage cracks.
+- **Griffith's theory** explains strength reduction by the **presence of flaws/cracks**.
+- It relates strength to **crack size** and energy needed for fracture → more realistic prediction.
+Ex: Actual cube strength is lower than 240x³ predicts.
+K: Theoretical > actual; Flawless assumption; Micro-cracks; Griffith; Crack size
+M: Limitations 1.25 · Griffith 1.25
+H: Theory perfect concrete maanti hai; asli mein daraarein hoti hain — Griffith ne yahi samjhaya.
+
+Q: Differentiate between w/c ratio and gel–space ratio as measures of strength.
+TY: diff
+A: Both relate porosity to strength, but gel–space is **more fundamental**.
+|w/c ratio (Abram)|Gel–space ratio (Powers)|
+|Weight of water / cement in **mix**|Volume of **gel / (gel + space)**|
+|Does not account for **degree of hydration**|Directly reflects **actual hydration**|
+|Relation **depends on age**|Relation **independent of age**|
+Ex: Two cubes with same w/c but different curing have different gel–space ratios.
+K: Weight ratio; Volume of gel; Degree of hydration; Age dependent; Independent of age
+M: 3 points 0.75 each + 0.25
+H: w/c sirf shuruaat dekhta hai, gel-space dekhta hai asal mein kitna hydration hua.
+
+@T Manufacture of concrete
+
+Q: List the steps in manufacturing of concrete.
+TY: steps
+IMP
+A: Concrete production involves **seven stages**, each needing quality control.
+1. **Proportioning** – select quantities.
+2. **Batching** – measure materials.
+3. **Mixing** – uniform distribution.
+4. **Conveyance** – transport without segregation.
+5. **Placing** – within initial setting time.
+6. **Compaction** – remove entrapped air.
+7. **Curing** – maintain moisture for hydration.
+Ex: Followed on every site from slab casting to bridge piers.
+K: Proportioning; Batching; Mixing; Compaction; Curing
+M: 7 steps (≈0.35 each)
+MN: "Please Bring Milk; Carry, Place, Compact, Cure" — PB-M-CPCC.
+D: mfgconc
+H: Naapo → tolo → milao → le jao → daalo → dabao (compaction) → paani do (curing).
+
+Q: Differentiate between volume batching and weigh batching.
+TY: diff
+IMP
+A: **Batching** is measuring materials for a batch of concrete, by **volume or by weight**.
+|Volume batching|Weigh batching|
+|Measured by **loose volume** in a **gauge box** (0.035 m³)|Measured **by weight** (platform scales, weigh buckets, automatic plants)|
+|Needs **bulking correction** for sand|No bulking error, more accurate|
+|Only for **small works**|For **all important works**|
+Ex: Accuracy required: ±3% for cement, aggregates, water; ±5% for admixtures.
+K: Gauge box; Bulking of sand; Weight; Accuracy ±3%; Important works
+M: 3 points 0.75 each + 0.25
+H: Volume = dabba bhar ke (chhota kaam). Weight = taraazu se (bada, zaroori kaam).
+
+Q: What is a gauge box? Why is cement always measured by weight?
+TY: explain
+A: A **gauge box** is a **standard wooden/steel box** used in volume batching to measure aggregates.
+- Its volume = one cement bag (**50 kg ≈ 0.035 m³**).
+- Made **deeper with narrow top** for easy level estimation.
+- Cement is measured **by weight (whole bags)** because its loose volume varies with **compaction/aeration**.
+- **Bulking correction** is applied to moist sand.
+Ex: For 1:2:4, use one bag cement, 2 gauge boxes sand, 4 of aggregate.
+K: Standard box; 0.035 m³; Narrow top; Cement by weight; Bulking correction
+M: Definition 1 · design 0.5 · cement by weight 1
+H: Gauge box = ek bori cement jitna dabba. Cement ko bori se hi naapo, dabbe se nahi.
+
+Q: Differentiate between hand mixing and machine mixing of concrete.
+TY: diff
+A: Mixing aims at **uniform distribution** of all materials.
+|Hand mixing|Machine mixing|
+|For **small works**|**Preferred** for all important works|
+|Add **10% extra cement**|No extra cement needed|
+|Less uniform|Uniform; **batch or continuous mixers**|
+Ex: Village house slab may be hand-mixed; RMC plants use pan/drum mixers.
+K: Small works; 10% extra cement; Batch mixer; Continuous mixer; Uniform
+M: 3 points 0.75 each + 0.25
+H: Haath se milao to 10% cement zyada daalo. Machine se behtar mix.
+
+Q: Why is compaction of concrete necessary? Name the methods.
+TY: why
+IMP
+A: **Compaction** removes **entrapped air** to increase **density, strength and impermeability**.
+- **Manual:** rodding, tamping, ramming — small works.
+- **Mechanical:** **vibrators** (needle, surface, form) — preferred.
+- Advantages of vibration: **dense, impermeable** concrete, **better bond with steel**, reduced creep and shrinkage.
+Ex: 5% air voids can reduce strength by ~30%.
+K: Entrapped air; Density; Vibrators; Rodding tamping; Bond with steel
+M: Purpose 1 · methods 1 · advantage 0.5
+H: Andar phansi hawa nikaalo — warna concrete khokhla aur kamzor. Vibrator best.
+
+Q: Define curing. Name the methods of curing.
+TY: define
+IMP
+A: **Curing** is **maintaining moisture (and temperature)** in concrete so that **hydration continues** and strength develops.
+1. **Direct curing** – ponding, spraying, wet gunny bags.
+2. **Membrane curing** – sheets or curing compounds prevent evaporation.
+3. **Steam curing** – for **precast** elements.
+4. **Chemical curing** – CaCl₂ etc. on surface retains moisture.
+Ex: Roof slabs are ponded with water for 7–14 days.
+K: Maintain moisture; Hydration; Ponding; Membrane; Steam curing
+M: Definition 1 · 4 methods 0.375 each
+H: Curing = concrete ko geela rakhna taaki hydration chalta rahe. Chhat par paani bharna sabse aam tarika.
+
+Q: Name the types of concrete finishes.
+TY: list
+A: Finishing provides **architectural appearance and smoothness**.
+1. **Formwork finish** – appearance depends on formwork shape and quality.
+2. **Surface treatment** – **smooth** (floors) or **rough** (pavements by brooming, raking).
+3. **Applied finish** – mortar rendering (1:3), sand-faced, **rough-cast**.
+- Others: non-slip, coloured, wear-resistant, crazed finishes.
+Ex: Highway concrete is broom-finished for skid resistance.
+K: Formwork finish; Surface treatment; Brooming; Applied finish; Rough cast
+M: 3 types 0.75 each + 0.25
+H: Saancha se finish, surface pe jhaadu se khurdura, ya upar se plaster.
+
+Q: What is revibration? State its benefits.
+TY: define
+A: **Revibration** is **delayed vibration** of concrete that has already been placed and compacted.
+- Releases **entrapped air and water** → better compaction.
+- Rearranges particles → **denser, stronger** concrete.
+- Improves **bond between layers** and surface finish.
+- Must be done while concrete is **still plastic**, within **30–60 min**.
+Ex: Happens naturally when the upper layer of a pier is vibrated.
+K: Delayed vibration; Still plastic; 30–60 minutes; Denser; Bond between layers
+M: Definition 1 · benefits 1 · condition 0.5
+H: Thodi der baad dobara vibrate karna — concrete aur ghana. Par set hone se pehle hi.
+
+@T Maturity of concrete
+
+Q: Define maturity of concrete. Calculate maturity of fully matured concrete.
+TY: define
+IMP
+A: **Maturity** is the **sum of products of time and temperature** (above datum) during curing: M = Σ (time × (T − T₀)).
+- Datum temperature **T₀ = −11°C** (hydration stops below this).
+- Units: **°C·h** or °C·day.
+- Fully matured: 28 days at 18°C → M = 28 × 24 × [18 − (−11)] = **19,488 °C·h** (≈ 19,800).
+Ex: Used to decide formwork removal in winter.
+K: Time × temperature; Datum −11°C; °C·hour; 19,800; Fully matured
+M: Definition 1 · datum 0.5 · calculation 1
+H: Maturity = time × temperature ka jod. 28 din 18°C pe = lagbhag 19,800 °C·h.
+
+Q: State the uses and limitations of the maturity concept.
+TY: explain
+A: Maturity helps estimate **in-situ strength** without destructive tests.
+- **Uses:** **cold-weather** concreting; **early formwork removal**; field curing quality control; accelerated curing prediction.
+- Strength increases **logarithmically** with maturity (Plowman's constants A, B).
+- **Limitations:** assumes same relation for all concretes; ignores **cement type, admixtures, moisture**; gives only approximate strength.
+Ex: A maturity meter shows when a slab is strong enough to de-shutter.
+K: In-situ strength; Formwork removal; Cold weather; Logarithmic; Approximate
+M: Uses 1.25 · limitations 1.25
+H: Bina cube tode pata chal jaata hai concrete kitna strong hua — par andaza hi hai.
+
+@G Concrete :: Composite of binder, aggregates and water that hardens into stone-like mass
+@G Matrix :: Cement–water paste that binds aggregates (22–34% of volume)
+@G Nominal mix :: Concrete with fixed volume proportions (allowed up to M20)
+@G Design mix :: Concrete proportioned for specified strength and workability
+@G Fineness modulus :: Index of coarseness of aggregate from sieve analysis
+@G Admixture :: Material other than cement, aggregate, water added to modify properties
+@G Accelerator :: Admixture that reduces setting time (e.g. CaCl₂)
+@G Retarder :: Admixture that delays setting (e.g. sugar, gypsum)
+@G Superplasticizer :: High-range water reducer; cuts w/c by up to 30%
+@G Air-entraining agent :: Creates tiny air bubbles (4–7%) for freeze–thaw resistance
+@G Water–cement ratio :: Weight of water ÷ weight of cement
+@G Abram's law :: Strength governed by net water per bag of cement
+@G Gel–space ratio :: Gel volume ÷ (gel + capillary space); S = 240x³
+@G Batching :: Measuring ingredients for one batch of concrete
+@G Gauge box :: Box equal to one cement bag volume (0.035 m³) for volume batching
+@G Compaction :: Removal of entrapped air to densify concrete
+@G Curing :: Keeping concrete moist so hydration continues
+@G Maturity :: Σ time × (temperature − (−11°C)), in °C·h
+@G Revibration :: Delayed vibration of placed concrete while still plastic

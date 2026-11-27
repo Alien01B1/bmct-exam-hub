@@ -1,0 +1,508 @@
+@U cement | Cement | Module 4 · OPC ingredients, manufacture, Bogue's compounds, hydration, types, tests, storage
+
+@T Introduction & ingredients
+
+Q: Who invented Portland cement and why is it called "Portland"?
+TY: explain
+A: **Joseph Aspdin** (England, **1824**) invented modern cement and patented it as Portland cement.
+- Named so because the hardened product **resembled natural Portland stone** of England.
+- Earlier, **John Smeaton (1756)** found limestone + clay gives superior **hydraulic** properties (Eddystone Lighthouse).
+- Manufacture in **India began in 1904**; it is commonly called **OPC**.
+Ex: Today cement occupies the topmost position among construction materials.
+K: Joseph Aspdin; 1824; Portland stone; John Smeaton; India 1904
+M: Inventor + year 1 · reason for name 1 · Smeaton/India fact 0.5
+MN: "Aspdin 18-24, stone looks like Port-land."
+H: Aspdin ne 1824 mein cement banaya. Set hone ke baad Portland ke patthar jaisa dikhta tha, isliye naam Portland cement pada.
+
+Q: List the main ingredients of OPC with their percentage range.
+TY: list
+IMP
+A: OPC is made mainly of **lime, silica and alumina** with small amounts of other oxides.
+|Ingredient|Range (%)|
+|Lime (CaO)|60–65|
+|Silica (SiO₂)|17–25|
+|Alumina (Al₂O₃)|3.5–9.0|
+|Iron oxide (Fe₂O₃)|0.5–6.0|
+|MgO / SO₃ / Alkalis|0.5–4 / 1–2 / 0.4–1.3|
+Ex: Lime is the largest constituent, roughly two-thirds of the cement.
+K: Lime 60–65%; Silica 17–25%; Alumina 3.5–9%; Iron oxide; Magnesia
+M: Naming 4 main oxides 1 · correct ranges 1.5
+MN: "LSA-I": Lime > Silica > Alumina > Iron, in falling order.
+H: Cement mein sabse zyada lime (60–65%), phir silica, phir alumina aur thoda iron oxide hota hai.
+
+Q: State the functions of lime and silica in cement, and the effect of their excess.
+TY: explain
+A: **Lime** gives strength and **silica** forms the silicates that give strength.
+- **Lime (CaO):** main constituent → **strength**. Excess → **unsound**, expands and disintegrates; deficiency → low strength, **quick setting**.
+- **Silica (SiO₂):** forms **C₂S and C₃S** → strength. Excess → more strength but **delays setting**.
+Ex: For massive dams, silica is raised to ~21% to cut heat of hydration.
+K: Lime strength; Unsoundness; Silica forms C₃S C₂S; Delays setting
+M: Lime function + excess 1.25 · Silica function + excess 1.25
+H: Lime zyada → cement phool ke fat jaata hai (unsound). Silica zyada → strength badhti hai par setting late hoti hai.
+
+Q: What is the role of alumina, iron oxide, MgO, SO₃ and alkalis in cement?
+TY: list
+A: These minor oxides control **setting, colour and soundness**.
+- **Alumina:** imparts **quick setting**; excess reduces strength.
+- **Iron oxide:** gives **colour, hardness**; forms **C₄AF**; eases burning.
+- **MgO:** hardness/colour; excess → **unsound**.
+- **SO₃:** small amount makes cement **sound**; excess → unsound.
+- **Alkalis:** act as **accelerators**; excess → **efflorescence** and staining.
+Ex: White cement is made free of iron oxide to avoid grey colour.
+K: Alumina quick setting; Iron oxide colour; MgO soundness; SO₃; Alkalis efflorescence
+M: Any 4 oxides with role 0.5 each + 0.5 for effect of excess
+MN: "Alu = Fast, Iron = Colour, Alkali = White patches."
+H: Alumina se jaldi set hota hai, iron se rang aata hai, alkali zyada ho to deewar pe safed daag (efflorescence).
+
+Q: How does the ratio SiO₂/(Al₂O₃+Fe₂O₃) control the setting rate and heat of hydration?
+TY: explain
+A: The **silica modulus** SiO₂/(Al₂O₃ + Fe₂O₃) regulates the **rate of setting** of cement paste.
+- Higher silica → **slower setting**, lower heat.
+- For **mass concrete**, silica ≈ **21%**, alumina and iron oxide ≤ **6% each**.
+- For **sulphate resistance**, silica ≈ **24%**, alumina and iron oxide ≈ **4% each**.
+Ex: Gravity dams like Bhakra need low-heat composition to avoid thermal cracks.
+K: Silica modulus; Rate of setting; 21% silica mass concrete; 24% silica sulphate resistance
+M: Ratio + meaning 1 · two applications 0.75 each
+H: Silica ko alumina+iron se divide karo — ye ratio batata hai cement kitni jaldi set hoga. Dam ke liye silica badha dete hain.
+
+Q: State any five requirements of good quality cement.
+TY: list
+A: Quality cement must be **uniform, fresh and within IS chemical limits**.
+- **Uniform colour**, smooth, **free from lumps**; a pinch thrown in water should **sink**.
+- Al₂O₃/Fe₂O₃ ≥ **0.66**; sulphur ≤ **2.75%**; magnesia ≤ **5%**.
+- Insoluble residue ≤ **1.5%**; loss on ignition ≤ **4%**.
+- Fineness ≥ **2250 mm²/g** (specific surface).
+- Setting: initial ≈ **30 min**, final ≈ **10 h**; soundness expansion ≤ **10 mm**.
+Ex: Field check: a handful should feel cool and smooth, not gritty.
+K: Free from lumps; Sinks in water; Magnesia ≤5%; LOI ≤4%; Soundness ≤10 mm
+M: Any 5 requirements 0.5 each
+H: Achha cement — ek rang, gaanth nahi, paani mein dubna chahiye, aur IS ke chemical limit ke andar.
+
+@T Properties of OPC
+
+Q: Define fineness of cement. Why is it important?
+TY: define
+IMP
+A: **Fineness** is the measure of **particle size** of cement, expressed as **specific surface area**.
+- **Finer grains** → larger surface area → **faster hydration** and early strength.
+- IS limit: residue ≤ **10% on 90 µm sieve**.
+- Tested by **sieve test** or **Blaine's air permeability** test (cm²/g).
+Ex: 53-grade OPC is ground finer than 33-grade to gain strength faster.
+K: Specific surface; Particle size; 90 micron sieve; 10% residue; Blaine
+M: Definition 1 · importance 0.75 · limit/test 0.75
+H: Cement jitna bareek, utna jaldi paani se react karta hai aur jaldi strong hota hai.
+
+Q: Differentiate between initial and final setting time of cement.
+TY: diff
+IMP
+A: Setting time marks how long cement paste stays **workable** and when it becomes **rigid**.
+|Initial setting time|Final setting time|
+|Time when paste starts **losing plasticity**|Time when paste attains **sufficient firmness**|
+|OPC: **≥ 30 minutes**|OPC: **≤ 600 minutes (10 h)**|
+|Gives time for mixing, placing, compacting|Indicates readiness to bear load/remove forms|
+Ex: Tested with Vicat's apparatus using needle and annular collar.
+K: Loses plasticity; 30 minutes; Firmness; 600 minutes; Vicat's apparatus
+M: Def of each 0.75 + 0.75 · limits 0.5 · test 0.5
+MN: "30 min to start, 10 hours to finish."
+H: Initial = paste narm se thoda sakht hona shuru. Final = poora sakht. OPC: kam se kam 30 min, zyada se zyada 10 ghante.
+
+Q: What is soundness of cement? How is unsoundness controlled?
+TY: explain
+IMP
+A: **Soundness** is the ability of cement to **resist undesirable expansion after setting**.
+- Unsoundness is caused by **free lime or magnesia**.
+- Controlled by limiting **MgO < 5%**, **fine grinding** and **aeration** (storing for some days).
+- Tested by **Le Chatelier's apparatus**; expansion ≤ **10 mm**.
+Ex: Unsound cement can crack plaster and concrete months after construction.
+K: Undesirable expansion; Free lime; Magnesia; Le Chatelier; 10 mm
+M: Definition 1 · cause 0.5 · control 0.5 · test 0.5
+H: Set hone ke baad cement phoole nahi — yahi soundness hai. Free lime/MgO se phoolta hai.
+
+Q: State the IS requirements for compressive strength and heat of hydration of OPC.
+TY: list
+A: OPC strength is tested on **1:3 cement–sand mortar cubes**; heat by a **calorimeter**.
+- Compressive strength (IS 650): **3 days ≥ 16 MPa**, **7 days ≥ 22 MPa**.
+- Heat of hydration: ≤ **66 cal/g at 7 days**, ≤ **75 cal/g at 28 days**.
+- Heat varies with temperature (≈ 37 cal/g at 5°C to 80 cal/g at 40°C).
+- **Specific gravity** of OPC ≈ **3.15**.
+Ex: Cube size used is 7.06 cm (area 50 cm²).
+K: 1:3 mortar cubes; 16 MPa 3 days; 22 MPa 7 days; 75 cal/g; Specific gravity 3.15
+M: Strength values 1 · heat values 1 · test/SG 0.5
+H: Cement ki taakat 1:3 mortar cube banake check karte hain; 3 din mein 16, 7 din mein 22 MPa.
+
+Q: What is loss on ignition (LOI)? What does it indicate?
+TY: define
+A: **LOI** is the **loss in weight** when cement is ignited at high temperature.
+- Loss is due to **evaporation of moisture** and **release of CO₂** from free lime and magnesia.
+- It indicates **freshness** of cement — **lower LOI = better quality**.
+- Typical ≈ **2%**, limit **≤ 4%**.
+Ex: Cement stored long in a damp godown absorbs moisture/CO₂ and shows higher LOI.
+K: Loss in weight; Moisture; CO₂; Freshness; ≤ 4%
+M: Definition 1 · cause 0.75 · significance + limit 0.75
+H: Cement ko garam karo, jitna vajan ghate wahi LOI. Kam LOI = taaza cement.
+
+Q: What is insoluble residue in cement? How is it determined?
+TY: define
+A: **Insoluble residue** is the **inactive, unreactive portion** of cement representing inert impurities.
+- Determined by mixing **1 g cement with water and HCl → boiling → filtering → drying and weighing**.
+- **Lower residue = better cement**.
+- Limit: ≤ **0.85%** (notes) / ≤ 1.5% (IS 269 chemical test).
+Ex: Adulteration with sand or clay raises insoluble residue.
+K: Unreactive portion; HCl; Boiling and filtering; Impurities; Lower is better
+M: Definition 1 · procedure 1 · limit 0.5
+H: Jo hissa acid mein bhi ghulta nahi — wahi kachra hai. Kam ho to achha cement.
+
+@T Manufacture
+
+Q: What are the stages of cement manufacture? Name the three processes used.
+TY: steps
+IMP
+A: Cement is made by **mixing raw materials, burning in a kiln and grinding clinker with gypsum**.
+- Stage 1: **Mixing** limestone/chalk + clay/shale in correct proportion.
+- Stage 2: **Burning** the mixture in a **rotary kiln** → clinker.
+- Stage 3: **Grinding clinker with gypsum** → OPC.
+- Processes: **Wet** (slurry), **Dry** (dry powder, modern), **Semi-dry** (10–14% water before burning).
+Ex: Plants need abundant limestone, transport, water and power — e.g. plants near limestone belts in MP and Rajasthan.
+K: Mixing; Rotary kiln; Clinker; Gypsum; Wet Dry Semi-dry
+M: Three stages 1.5 · three processes 1
+D: mfg
+H: Kachcha maal milao → bhatti (kiln) mein jalao → clinker ko gypsum ke saath peeso. Bas cement taiyaar.
+
+Q: List the steps of the wet process of cement manufacture.
+TY: steps
+A: In the wet process raw materials are ground **with water into a slurry** before burning.
+1. **Crushing & grinding:** limestone crushed, ground with clay in **ball/tube mill** with water → slurry.
+2. **Slurry storage:** stored in tanks, **continuously agitated**, composition corrected.
+3. **Burning:** slurry sprayed at upper end of **rotary kiln (30–200 m)** → flakes → **clinker nodules 3–20 mm**.
+4. **Grinding:** cooled clinker ground with **3–5% gypsum** → OPC.
+Ex: Wet process suits raw materials with high moisture like chalk.
+K: Slurry; Ball mill; Agitated; Rotary kiln; Clinker 3–20 mm
+M: Four steps 0.5 each + gypsum role 0.5
+D: wet
+H: Wet process mein sab kuch paani ke saath ghol (slurry) banake kiln mein daalte hain.
+
+Q: List the steps of the dry process and state its advantages.
+TY: steps
+A: In the dry process raw materials are **ground dry**, pelletised and burnt.
+1. **Crush and grind dry** → fine powder.
+2. **Blend and correct** using compressed air.
+3. **Pellets** formed in a granulator with ~**12% water**.
+4. **Burn in rotary kiln** → clinker; 5. **grind with 2–3% gypsum**.
+- **Advantages:** **smaller kiln**, **less coal**, economical, widely adopted in modern plants.
+Ex: Most new Indian plants use the dry process for fuel economy.
+K: Ground dry; Compressed air blending; Pellets 12% water; Less fuel; Smaller kiln
+M: Steps 1.5 · advantages 1
+D: dry
+H: Dry process mein paani bahut kam — isliye bhatti chhoti aur koyla kam lagta hai.
+
+Q: Differentiate between wet process and dry process of cement manufacture.
+TY: diff
+A: Both make OPC; they differ in **how raw materials are mixed** before burning.
+|Wet process|Dry process|
+|Raw materials ground **with water → slurry**|Raw materials ground **dry → powder/pellets**|
+|**Longer kiln**, more fuel|**Smaller kiln**, less coal|
+|Older method|Modern, economical, widely used|
+Ex: Gypsum is added at the final grinding stage in both.
+K: Slurry; Dry powder; Kiln size; Fuel consumption; Modern
+M: 3 points 0.75 each + 0.25 intro
+H: Wet = ghol, Dry = sukha powder. Dry mein fuel bachta hai.
+
+Q: Why is gypsum added to cement clinker?
+TY: why
+IMP
+A: Gypsum is added (**2–5%**) to **prevent flash setting** and **control setting time** of cement.
+- **C₃A** reacts almost instantly with water causing **flash set**.
+- Gypsum (CaSO₄) reacts with C₃A to form **ettringite**, which coats particles and slows the reaction.
+- This gives enough time for **mixing, placing and finishing**.
+Ex: Quick-setting cement is made by *reducing* gypsum and adding aluminium sulphate.
+K: Flash setting; C₃A; Ettringite; Retarder; 2–5%
+M: Purpose 1 · mechanism 1 · example 0.5
+MN: "Gypsum = brake pedal for C₃A."
+H: Gypsum na ho to cement turant jam jaata hai (flash set). Gypsum C₃A ko slow kar deta hai.
+
+@T Bogue's compounds & hydration
+
+Q: Name Bogue's compounds with formulas and their contribution.
+TY: list
+IMP
+A: **Bogue's compounds** are the four main compounds formed in the kiln.
+|Compound|Formula / %|Contribution|
+|**C₃S** Tricalcium silicate (Alite)|3CaO·SiO₂ ~45%|**Early strength** (up to 28 days)|
+|**C₂S** Dicalcium silicate (Belite)|2CaO·SiO₂ ~25%|**Later strength** (after 28 days)|
+|**C₃A** Tricalcium aluminate|3CaO·Al₂O₃ ~10%|Flash set, early heat|
+|**C₄AF** Tetracalcium aluminoferrite|~10%|Low strength, reduces cost|
+Ex: 70–80% of OPC strength comes from C₃S + C₂S.
+K: C₃S early strength; C₂S later strength; C₃A flash set; C₄AF; Alite Belite
+M: 4 compounds 0.5 each + contribution 0.5
+MN: "3-S is Speedy, 2-S is Slow, 3-A is Alarm (flash), 4-AF is Afterthought."
+D: bogue
+H: C₃S jaldi strength deta hai, C₂S dheere-dheere baad mein. C₃A turant jamata hai, C₄AF ka role chhota hai.
+
+Q: Define hydration of cement. Name its main products.
+TY: define
+IMP
+A: **Hydration** is the **chemical reaction between cement compounds (C₃S, C₂S, C₃A, C₄AF) and water** that produces strength.
+- **C–S–H gel (50–60%)** — main strength-giving compound, high surface area.
+- **Ca(OH)₂ / portlandite (20–25%)** — less strength, soluble.
+- **Ettringite** — controls setting.
+- Key reaction: C₃S + H₂O → C–S–H + Ca(OH)₂.
+Ex: Hydration stops if concrete dries — hence curing is essential.
+K: Chemical reaction with water; C–S–H gel; Calcium hydroxide; Ettringite; Strength
+M: Definition 1 · products 1 · reaction 0.5
+H: Cement + paani ki chemical reaction = hydration. Isse C-S-H gel banta hai jo asli "gond" hai.
+
+Q: State the order of hydration and the order of heat of hydration of cement compounds.
+TY: list
+A: Compounds react with water at **different rates**.
+- **Order of hydration:** **C₃A → C₃S → C₄AF → C₂S**.
+- C₃A hydrates fastest → **initial setting**; C₃S → early strength; C₂S → long-term strength.
+- **Heat of hydration (descending):** **C₃A > C₃S > C₄AF > C₂S**.
+Ex: Low-heat cement keeps C₃A low and C₂S high for dams.
+K: C₃A fastest; C₃S early strength; C₂S slowest; Heat C₃A > C₃S > C₄AF > C₂S
+M: Hydration order 1 · heat order 1 · role 0.5
+MN: "A–S–F–S" for hydration: Alarm, Speedy, Fe, Slow.
+D: hydr
+H: Sabse pehle C₃A react karta hai, sabse aakhir mein C₂S. Garmi bhi C₃A sabse zyada deta hai.
+
+Q: List the stages of hydration of cement.
+TY: steps
+A: Hydration proceeds in **five stages** after water is added.
+1. **Initial wetting** – contact with water.
+2. **Dormant/induction period (2–5 h)** – slow reaction, concrete stays **workable**.
+3. **Acceleration** – products form → **stiffening and strength**.
+4. **Deceleration** – diffusion barrier slows reaction.
+5. **Steady state** – long-term strength gain.
+Ex: The dormant period is what allows transit of ready-mix concrete to site.
+K: Initial wetting; Dormant period 2–5 h; Acceleration; Deceleration; Steady state
+M: 5 stages 0.5 each
+D: hydstage
+H: Paani daalo → kuch ghante shaant (kaam kar sakte ho) → phir tezi se sakht → phir dheema → lambe samay tak strength.
+
+Q: How much water is required for complete hydration of cement?
+TY: explain
+A: About **38% water by weight of cement** is needed for complete hydration.
+- **23%** is **chemically bound water**.
+- **15%** is **gel water** that fills gel pores.
+- **Excess water** forms **capillary pores** → reduced strength.
+- w/c below 0.38 is still possible in **high-strength concrete** with superplasticizers.
+Ex: Practical mixes use w/c 0.4–0.6 to get workability.
+K: 38%; Bound water 23%; Gel water 15%; Capillary pores; Excess water
+M: Total 1 · split 1 · effect of excess 0.5
+MN: "23 + 15 = 38."
+H: 100 kg cement ko poora react karne ke liye ~38 kg paani chahiye. Zyada paani = chhed (pores) = kamzor.
+
+Q: Differentiate between setting and hardening of cement.
+TY: diff
+A: Setting is **stiffening**; hardening is **strength gain**.
+|Setting|Hardening|
+|Change from **plastic to stiff solid**|**Gain of strength** after setting|
+|Occurs in first few hours|Continues for days, months, years|
+|Measured by setting time (Vicat)|Measured by compressive strength|
+Ex: Hardening is due to hydration, not drying — it stops if concrete dries.
+K: Plastic to stiff; Strength gain; Hydration; Not drying
+M: 3 points 0.75 each + 0.25
+H: Setting = jamna. Hardening = taakat badhna. Dono hydration se, sukhne se nahi.
+
+@T Types & grades of cement
+
+Q: State the composition and uses of Rapid Hardening and Low Heat Portland cement.
+TY: explain
+A: Both are modified OPCs differing in **C₃S/C₂S/C₃A content**.
+- **RHPC (IS 8041):** **high C₃S, low C₂S, finely ground** → high early strength. Uses: roads, bridges, **repair**, precast, urgent works.
+- **LHPC (IS 12600):** **low C₃A, high C₂S** → slow hydration, **low heat**. Uses: **mass concreting** — gravity dams, thick rafts.
+Ex: RHPC for overnight repair of a highway slab; LHPC for Sardar Sarovar-type dams.
+K: High C₃S; Early strength; Low C₃A high C₂S; Low heat; Mass concrete
+M: RHPC 1.25 · LHPC 1.25
+H: RHPC = jaldi strong (repair ke liye). LHPC = kam garmi (dam ke liye).
+
+Q: Differentiate between Rapid Hardening cement and Quick Setting cement.
+TY: diff
+A: Rapid hardening means **fast strength gain**; quick setting means **fast stiffening**.
+|Rapid Hardening Cement|Quick Setting Cement|
+|**High C₃S**, finely ground|**Aluminium sulphate added**, gypsum reduced|
+|Sets normally, **gains strength quickly**|**Sets very quickly**|
+|Roads, repairs, precast|**Underwater concreting**, emergency repairs|
+Ex: Both help in urgent works but for different reasons.
+K: High C₃S; Strength gain; Aluminium sulphate; Sets quickly; Underwater
+M: 3 points 0.75 each + 0.25
+H: Rapid hardening — jaldi taakat. Quick setting — jaldi jamna. Dono alag cheez hain.
+
+Q: What is Portland Pozzolana Cement? State its uses.
+TY: define
+IMP
+A: **PPC (IS 1489)** is OPC clinker blended with **pozzolanic material** like **fly ash or calcined clay**.
+- Pozzolana reacts with lime to form extra cementitious compounds.
+- **Slow strength gain** → needs **longer curing**; economical, lower heat.
+- Uses: **mass concreting** (dams, foundations), **hydraulic structures**, marine works, plastering.
+Ex: Most bagged cement in Indian markets for housing is PPC (fly-ash based).
+K: Fly ash; Calcined clay; IS 1489; Slow strength gain; Mass concreting
+M: Definition 1 · property 0.5 · uses 1
+H: PPC = OPC + fly ash. Sasta, kam garmi, par dheere strong hota hai — curing zyada karni padti hai.
+
+Q: State the composition and uses of Sulphate Resisting and Portland Slag cement.
+TY: explain
+A: Both resist **aggressive chemical environments**.
+- **SRPC (IS 12330):** **very low C₃A (~5%)**, finely ground → high resistance to sulphate attack. Uses: **marine works, sewage plants**, foundations in sulphate soils.
+- **PSC (IS 455):** **clinker + blast furnace slag** inter-ground → high sulphate resistance. Uses: marine works, foundations, sewage works.
+Ex: Sewage treatment plants and coastal jetties in Mumbai use SRPC/PSC.
+K: Low C₃A; Sulphate attack; Blast furnace slag; Marine works; Sewage
+M: SRPC 1.25 · PSC 1.25
+H: Sulphate wali mitti ya samudri paani mein SRPC ya slag cement lagao — inmein C₃A kam hota hai.
+
+Q: What is hydrophobic cement? Where is it used?
+TY: define
+A: **Hydrophobic Portland cement (IS 8043)** is made by grinding clinker with **0.1–0.4% oleic or stearic acid**.
+- The acid forms a **water-repellent film** around each particle.
+- This **prevents moisture attack** during storage.
+- Film breaks during mixing, so it hydrates normally.
+- Used for **storage in damp/wet climates** — mountain and coastal regions.
+Ex: Useful for projects in Northeast India or Kerala with long monsoons.
+K: Oleic acid; Stearic acid; Water-repellent film; Damp climate storage
+M: Definition 1 · mechanism 0.75 · use 0.75
+H: Har kan par tel jaisi parat — baarish wale ilaake mein bhi cement kharab nahi hota.
+
+Q: State the uses of white cement, coloured cement and high alumina cement.
+TY: list
+A: These are **special cements** for decorative or severe-duty use.
+- **White cement:** free from colouring oxides (Fe₂O₃, MnO); burnt with **oil, not coal**. Uses: floor finish, pointing, tiles, **runway markings**.
+- **Coloured cement:** OPC + **red/cobalt/chromium oxides**. Uses: decorative flooring, swimming pools.
+- **High alumina cement:** long initial set, high strength, **acid & heat resistant**. Uses: **furnace lining**, refractory concrete.
+Ex: White cement is used for terrazzo and putty.
+K: Free of iron oxide; Oil fired; Colouring oxides; Heat resistant; Furnace lining
+M: 3 types with use 0.75 each + 0.25
+H: White cement mein iron nahi hota, isliye safed. HAC bhatti ki lining ke liye.
+
+Q: Name any four other special cements with one use each.
+TY: list
+A: Special cements are made by **adding or removing specific constituents**.
+- **Masonry cement:** clinker + inert + plasticizer → high workability; **brick laying, plastering**.
+- **Oil-well cement:** retarders + low C₃A → resists **high temperature & pressure**; oil-well lining.
+- **Expanding cement:** sulpho-aluminate → **expands** during curing; repair, grouting, leak-proof joints.
+- **Acid-resistant cement:** quartz + sodium silicate → **acid tanks**, factory floors.
+Ex: Expanding cement fills gaps in machine foundation bolts.
+K: Masonry cement; Oil-well cement; Expanding cement; Acid-resistant; Quick setting
+M: 4 types 0.5 each + uses 0.5
+MN: "MOEA": Masonry, Oil-well, Expanding, Acid.
+H: Har kaam ke liye alag cement: eent ke liye masonry, tel ke kuein ke liye oil-well, repair ke liye expanding.
+
+Q: State the grades of OPC with their IS codes and uses.
+TY: list
+IMP
+A: OPC grade = **28-day compressive strength in MPa** of standard mortar cubes.
+|Grade|IS code|Typical use|
+|33|IS 269|Plaster, flooring, masonry (becoming obsolete)|
+|43|IS 8112|General **RCC**, pavements, precast|
+|53|IS 12269|**High-strength RCC**, prestressed, high-rise, bridges|
+- Higher grade via **more C₃S** and **finer grinding**.
+Ex: 53-grade is most popular for structural concrete today.
+K: 28-day strength; 33 43 53; IS 269 8112 12269; Higher C₃S; Finer grinding
+M: Definition 1 · grades+codes 1 · how achieved 0.5
+MN: "33-43-53 → 269-8112-12269."
+H: Grade ka number = 28 din ki strength MPa mein. 53 sabse strong, bareek aur zyada C₃S.
+
+Q: Differentiate between cement and lime.
+TY: diff
+A: Both are binders, but cement is **stronger and sets definitely**.
+|Cement|Lime|
+|**Grey** colour|White / greyish-white|
+|**Does not slake** with water|**Slakes** immediately|
+|Definite, **quick setting**; very high strength|Longer setting; **low strength**|
+|Rigid; many types (OPC, PPC, PSC)|More flexible; limited types|
+Ex: Ancient monuments used lime; modern RCC uses cement.
+K: Slaking; Setting time; Strength; Rigid vs flexible
+M: Any 3 points 0.75 each + 0.25
+H: Lime paani mein daalo to garam hokar phool jaata hai (slake). Cement nahi — wo seedha set hota hai.
+
+@T Tests, storage & uses
+
+Q: Name the laboratory tests on cement as per IS 4031.
+TY: list
+IMP
+A: IS 4031 lists **physical and chemical tests** to check cement quality.
+1. **Fineness** – sieve (≤10% on 90 µm) / Blaine.
+2. **Consistency** – Vicat's apparatus.
+3. **Setting time** – initial ≥30 min, final ≤600 min.
+4. **Compressive strength** – 1:3 mortar cubes at 3, 7, 28 days.
+5. **Soundness** – Le Chatelier (≤10 mm).
+6. **Tensile strength**, 7. **Heat of hydration** (calorimeter), 8. **Chemical composition**.
+Ex: Site engineers routinely check setting time and cube strength for every lot.
+K: Fineness; Consistency; Setting time; Soundness; Compressive strength
+M: Any 5 tests with key detail 0.5 each
+MN: "FCS-SS-TH-C": Fineness, Consistency, Setting, Strength, Soundness, Tensile, Heat, Chemical.
+H: Cement ke 8 test — bareeki, consistency, setting, strength, soundness, tensile, garmi, chemistry.
+
+Q: What is standard consistency of cement? How is it determined?
+TY: define
+A: **Standard consistency** is the **water content** at which a 10 mm Vicat plunger penetrates **33–35 mm** into cement paste.
+- Determined using **Vicat's apparatus** within **3–5 minutes** of mixing.
+- It is expressed as % water by weight of cement (usually 26–33%).
+- Required before **setting time and soundness** tests.
+Ex: If plunger stops at 33–35 mm from the top of the mould, that water % is standard.
+K: Vicat's apparatus; 10 mm plunger; 33–35 mm penetration; Water content
+M: Definition 1 · apparatus/procedure 1 · use 0.5
+H: Kitna paani daalein ki plunger 33–35 mm andar jaaye — wahi standard consistency.
+
+Q: Explain the Le Chatelier soundness test briefly.
+TY: explain
+A: The **Le Chatelier test** detects **unsoundness** due to **uncombined lime or magnesia**.
+- Cement paste is filled in a **split brass mould** with two indicator arms.
+- Kept in water, then **boiled**; distance between arm tips measured before and after.
+- **Expansion must not exceed 10 mm**.
+Ex: A cement showing 14 mm expansion is rejected as unsound.
+K: Le Chatelier; Free lime; Magnesia; Boiling; 10 mm
+M: Purpose 1 · procedure 1 · limit 0.5
+H: Paste ko saanche mein bharke ubaalo; agar arms 10 mm se zyada khule to cement phoolne wala hai.
+
+Q: State any five precautions for storage of cement.
+TY: list
+IMP
+A: Cement must be stored **dry**, as moisture causes lumps and strength loss.
+- Store in **weather-tight sheds/silos**; avoid damp godowns, keep **60 cm** from walls.
+- Stack on **wooden planks 10–20 cm** above floor.
+- Pile height **≤ 15 bags**; stack in header–stretcher fashion if >7 bags.
+- Cover with **700-gauge polythene/tarpaulin** in monsoon.
+- Follow **FIFO** (first in, first out); reject caked cement.
+Ex: 1 tonne = 20 bags of 50 kg; one bag ≈ 0.035 m³.
+K: Weather-tight shed; Wooden planks; 15 bags; FIFO; Polythene cover
+M: 5 precautions 0.5 each
+MN: "DRY-FIFO-15": Dry shed, Raised floor, ≤15 bags, FIFO.
+H: Cement ko nami se bachao — upar uthake rakho, 15 bori se zyada mat chadhao, purana pehle use karo.
+
+Q: How can adulteration of cement be detected in the field?
+TY: explain
+A: Cement may be adulterated with **clay, silt** etc.; a simple **heating test** detects it.
+- Heat a little cement on a **steel plate for ~20 minutes**.
+- **Pure cement → no colour change**; **adulterated → colour changes**.
+- Note: PPC legally contains **≥10% pozzolana (up to 35%)**, which is not adulteration.
+Ex: Market PPC typically has ~20% fly ash.
+K: Clay silt; Steel plate; 20 minutes; Colour change; Pozzolana 10–35%
+M: Meaning 0.5 · test 1.5 · PPC note 0.5
+H: Steel plate par 20 min garam karo — rang badla to milawat hai.
+
+Q: State any five uses of cement.
+TY: list
+A: Cement is a leading engineering material used in almost all construction.
+- **Cement mortar** – masonry, plaster, pointing.
+- **Concrete** – floors, roofs, lintels, beams, columns, stairs.
+- **Engineering structures** – bridges, dams, tunnels, docks, lighthouses.
+- **Water structures** – tanks, wells, septic tanks, roads.
+- **Precast products** – pipes, piles, fencing posts; joints for drains and pipes.
+Ex: Precast RCC hume pipes for culverts.
+K: Mortar; Concrete; Bridges dams; Precast products; Water tanks
+M: 5 uses 0.5 each
+H: Plaster se leke dam tak — cement har jagah.
+
+@G Clinker :: Hard nodules (3–20 mm) formed by burning raw mix in the rotary kiln
+@G OPC :: Ordinary Portland Cement — clinker ground with gypsum
+@G Bogue's compounds :: C₃S, C₂S, C₃A, C₄AF — main compounds of cement
+@G Alite :: C₃S, tricalcium silicate; gives early strength
+@G Belite :: C₂S, dicalcium silicate; gives later strength
+@G Flash set :: Sudden stiffening of paste due to rapid C₃A reaction
+@G C–S–H gel :: Calcium silicate hydrate; main strength-giving product of hydration
+@G Ettringite :: Product of C₃A + gypsum that controls setting
+@G Soundness :: Resistance of set cement to undesirable expansion
+@G Le Chatelier apparatus :: Split mould used to test soundness (≤10 mm)
+@G Vicat's apparatus :: Used for consistency and setting time tests
+@G Loss on ignition :: Weight loss on heating; indicator of freshness (≤4%)
+@G Pozzolana :: Siliceous material that reacts with lime to form cementitious compounds
+@G Warehouse pack :: Lumping of bags due to pressure; corrected by rolling bags

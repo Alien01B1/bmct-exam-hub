@@ -1,0 +1,185 @@
+@U mix | Concrete Mix Design | Objectives, principles, design data, IS method steps
+
+@T Concept & objectives
+
+Q: Define concrete mix design.
+TY: define
+IMP
+A: **Concrete mix design** is the **art of obtaining concrete of desired properties at the lowest cost** by selecting suitable proportions of available materials.
+- Balances **workability** (fresh) with **strength and durability** (hardened).
+- It is not purely mathematical — involves **trial mixes** and experience.
+Ex: Designing M30 for a metro pier using local crushed stone and 53-grade OPC.
+K: Art of proportioning; Desired properties; Lowest cost; Trial mixes
+M: Definition 1.5 · essence 1
+H: Sabse sasta tareeka jisse chahiye wali strength aur workability mile — wahi mix design.
+
+Q: State the objectives of concrete mix design.
+TY: list
+IMP
+A: A designed mix must satisfy **strength, durability, workability and economy**.
+1. Meet **strength** requirement (compressive strength of cubes).
+2. Meet **durability** for the exposure condition.
+3. Be **workable** for mixing, transporting, placing, compacting.
+4. Be **economical** — use **minimum cement** for required strength.
+Ex: A coastal structure needs low w/c for durability even if strength is met at higher w/c.
+K: Strength; Durability; Workability; Economy; Minimum cement
+M: 4 objectives 0.625 each
+MN: "SDWE": Strength, Durability, Workability, Economy.
+H: Strength, durability, workability aur paise ki bachat — mix design ke 4 lakshya.
+
+Q: Why are nominal mixes being phased out in favour of design mixes?
+TY: why
+A: Nominal mixes (1:2:4 etc.) are **rule-of-thumb ratios** with limited significance.
+- They **ignore variation in materials** (cement type, aggregate size, grading).
+- **Water–cement ratio**, the most important factor, is **not specified**.
+- Lead to **inconsistent quality** and often waste cement.
+- Design mix gives required strength **economically** with verified trials.
+Ex: Two sites using 1:1.5:3 with different sand can get very different strengths.
+K: Rule of thumb; Ignore material variation; w/c not specified; Inconsistent quality
+M: 3 reasons 0.75 each + 0.25
+H: Nominal mix andaze se hai — w/c bataata hi nahi. Design mix science se.
+
+Q: Define characteristic strength of concrete.
+TY: define
+IMP
+A: **Characteristic strength (fck)** is the strength **below which not more than 5% of test results are expected to fall**.
+- Measured on **150 mm cubes at 28 days**.
+- Grade **M20 → fck = 20 N/mm²**; "M" = Mix.
+- **M20 is the minimum grade for RCC**.
+Ex: If 100 cubes of M25 are tested, at most 5 may be below 25 MPa.
+K: Not more than 5%; 28 days; 150 mm cube; fck; M20 minimum RCC
+M: Definition 1.25 · test basis 0.75 · M20 0.5
+H: 100 cube mein se 95 isse upar aane chahiye — wahi characteristic strength.
+
+Q: Name the factors affecting choice of mix proportions.
+TY: list
+A: Mix design depends on **material and requirement factors**.
+- **Water–cement ratio** (most important).
+- **Aggregate–cement ratio**.
+- **Grading, shape and texture** of aggregates.
+- Maximum aggregate size, workability, durability exposure, cement type.
+Ex: Rounded aggregate needs less water for same workability than angular.
+K: w/c ratio; Aggregate–cement ratio; Grading; Shape texture
+M: 4 factors 0.5 each + note 0.5
+H: w/c, cement-gitti ratio, aur gitti ki grading-shape — ye mix decide karte hain.
+
+@T Principles & data
+
+Q: State the basic considerations and experimental observations in mix design.
+TY: explain
+A: Mix design rests on **workability and economy**, guided by experimental facts.
+- **Workability:** must place and finish without excess labour.
+- **Economy:** cement is costliest → keep it minimum.
+- Strength and watertightness **increase with cement content and density**.
+- **Plastic mixes (~50 mm slump)** give maximum strength when well-cured; **excess water reduces strength rapidly**.
+- **Air entrainment 4–7%** improves freeze–thaw resistance.
+Ex: Road concrete uses hard, tough, well-graded aggregate with 3–6% air.
+K: Workability; Economy; Density; 50 mm slump; Excess water
+M: Considerations 1 · observations 1.5
+H: Cement kam se kam, paani zyada nahi, mix ghana — yahi siddhant.
+
+Q: List the information required before designing a concrete mix.
+TY: list
+A: Design needs **requirement and material data** (IS 10262).
+- **Grade** of concrete (fck).
+- **Type of cement** (OPC 33/43/53, PPC).
+- **Type and maximum size** of aggregate (10, 20, 40 mm).
+- **Max w/c ratio** and **min/max cement content** (durability, IS 456).
+- **Workability** (slump/CF/Vee-Bee), exposure, admixture, air content, concrete temperature.
+Ex: "M25, 20 mm crushed, OPC 43, moderate exposure, slump 75 mm."
+K: Grade; Type of cement; Max aggregate size; Max w/c; Workability
+M: Any 5 items 0.5 each
+H: Grade, cement, gitti ka size, max w/c, workability — ye pehle pata hona chahiye.
+
+@T IS method
+
+Q: What are the basic assumptions and limitations of the IS method of mix design?
+TY: explain
+A: The **IS method (IS 10262)** is India's standard method for RCC and prestressed concrete.
+- **Assumptions:** strength depends mainly on **free w/c ratio**; for given aggregate, **water content governs workability**.
+- Proportions are **preliminary** — verified by **trial mixes**.
+- **Not applicable** to mixes designed for **flexural strength**, **gap-graded** aggregates, or special pozzolanas/admixtures not covered.
+Ex: Pavement quality concrete designed for flexure needs a different approach.
+K: IS 10262; Free w/c ratio; Water governs workability; Trial mixes; Not for flexural
+M: Assumptions 1.25 · limitations 1.25
+H: IS method maanta hai strength w/c se aur workability paani se. Flexure ya gap-graded ke liye nahi.
+
+Q: List the steps of the IS method of concrete mix design.
+TY: steps
+IMP
+A: The IS method follows a **target-strength approach**.
+1. **Target mean strength**: f't = fck + 1.65 S.
+2. **Select w/c ratio** from IS curves; check durability; adopt **lower** value.
+3. **Water content & sand %** from tables (MSA, workability).
+4. **Cement content** = water ÷ w/c; check minimum; adopt **higher**.
+5. **Fine & coarse aggregate** by **absolute volume** method.
+6. **Trial mixes** and adjustment.
+Ex: Water 186 kg, w/c 0.45 → cement 413 kg/m³.
+K: Target mean strength; w/c from curves; Water content; Cement content; Absolute volume; Trial mix
+M: 6 steps ~0.4 each
+D: isstep
+H: Target strength → w/c → paani → cement → ret-gitti (volume se) → trial. Bas.
+
+Q: What is target mean strength? Why is it higher than characteristic strength?
+TY: define
+IMP
+A: **Target mean strength** is the **average strength aimed for in design**: **f't = fck + 1.65 S**.
+- S = **standard deviation**, depends on **degree of quality control**.
+- Since site results vary, aiming at a higher mean ensures **not more than 5%** fall below fck.
+- Higher grades generally show higher S.
+Ex: M20 with S = 4 → f't = 20 + 6.6 = 26.6 N/mm².
+K: fck + 1.65S; Standard deviation; Quality control; 5% below fck
+M: Definition + formula 1.25 · reason 1 · example 0.25
+H: Site pe strength upar-neeche hoti hai, isliye thoda zyada (1.65S) target karte hain.
+
+Q: How is the water–cement ratio selected in IS mix design?
+TY: explain
+A: w/c is selected from **strength** and checked for **durability**.
+- From **IS correlation curves** (w/c vs 28-day strength) for the cement strength (six curves covering OPC 33, 43, 53).
+- Compare with **maximum w/c for exposure** (IS 456 Table).
+- **Adopt the lower** of the two values.
+Ex: Strength gives 0.50, severe exposure limit 0.45 → adopt 0.45.
+K: IS correlation curves; Cement strength; Durability check; Adopt lower
+M: From strength 1 · durability check 1 · rule 0.5
+H: Strength se w/c nikalo, durability se bhi — jo kam ho wahi lo.
+
+Q: How is cement content calculated and checked in mix design?
+TY: explain
+A: Cement content = **water content ÷ w/c ratio**.
+- Water content is taken from tables for MSA and workability.
+- Compare with **minimum cement content** for exposure (IS 456).
+- **Adopt the higher** of calculated and minimum value.
+Ex: Water 186 kg/m³, w/c 0.45 → C = 186/0.45 = **413.3 kg/m³** (> min 300) → adopt 413.
+K: Water / w/c; Minimum cement content; Adopt higher; kg/m³
+M: Formula 1 · check 1 · example 0.5
+H: Cement = paani ÷ w/c. Agar IS ke minimum se kam aaye to minimum lo.
+
+Q: Explain the absolute volume method used to find aggregate contents.
+TY: explain
+A: The **absolute volume method** assumes **1 m³ concrete = sum of absolute volumes** of all ingredients plus entrapped air.
+- V = [W + C/Sc + fa/(p·Sfa)] × 1/1000, and similarly for coarse aggregate (p = sand fraction).
+- Uses **specific gravities** of cement, fine and coarse aggregate.
+- **Entrapped air:** 10 mm → **3%**, 20 mm → **2%**, 40 mm → **1%**.
+Ex: Gives fa and ca in kg/m³ for SSD aggregates.
+K: Absolute volume; 1 m³; Specific gravity; Entrapped air 2% for 20 mm
+M: Principle 1 · terms 0.75 · air values 0.75
+H: Sabka asli volume (bina khaali jagah) jodo = 1 m³. Usse ret-gitti ka vajan nikalo.
+
+Q: Why are trial mixes necessary? What final checks are made?
+TY: why
+A: Calculated proportions are only a **starting point**; trial mixes **verify and adjust** them with site materials.
+- **Checks:** cement content **≥ minimum**; w/c **≤ maximum**.
+- **Workability** (slump) and **strength** must be satisfactory.
+- Adjust proportions to reach **target mean strength**.
+- Aggregates should be in **SSD condition**; correct water otherwise.
+Ex: If slump is low, add plasticizer rather than water.
+K: Starting point; Verify; Minimum cement; Maximum w/c; Target strength
+M: Reason 1 · checks 1.5
+H: Kaagaz ka hisaab site pe test karke confirm karo — wahi trial mix.
+
+@G Mix design :: Proportioning materials for required properties at lowest cost
+@G Target mean strength :: fck + 1.65 S — mean strength aimed at in design
+@G Standard deviation :: Measure of scatter of cube results; reflects quality control
+@G Absolute volume method :: Sum of solid volumes of ingredients + air = 1 m³
+@G SSD :: Saturated surface dry condition of aggregate
+@G Trial mix :: Test batch to verify calculated proportions

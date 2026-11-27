@@ -1,0 +1,207 @@
+@U strength | Strength of Concrete | Tests (IS 516, IS 5816), specimen effects, factors influencing strength
+
+@T General & tests
+
+Q: State the approximate relationship between compressive, tensile, flexural and shear strength of concrete.
+TY: list
+A: **Compressive strength** is the most important property; concrete is **weak in tension**.
+- **Tensile ≈ 10%** of compressive strength.
+- **Flexural (bending) ≈ 15%**.
+- **Shear ≈ 20%**.
+- No exact relation exists among them.
+Ex: M30 concrete → tensile ≈ 3 MPa, flexural ≈ 4.5 MPa.
+K: Compressive most important; Tensile 10%; Flexural 15%; Shear 20%
+M: Statement 0.5 · three ratios 0.5 each · note 0.5
+MN: "10-15-20: Tension, Flexure, Shear."
+H: Tension 10%, bending 15%, shear 20% — compressive strength ka.
+
+Q: Explain the compression test on concrete cubes (IS 516).
+TY: steps
+IMP
+A: The compression test finds **compressive strength of hardened concrete** on **150 mm cubes**.
+1. Fill moulds in **50 mm layers**, each **35 tamps** (16 mm rod) or vibrate.
+2. Store at **27 ± 3°C, 90% humidity for 24 h**, demould.
+3. **Cure in water**; test at **7 and 28 days**.
+4. Load in CTM at **14 N/mm² per minute** till failure.
+- Result = **average of 3 cubes** (variation ≤ ±15%).
+Ex: 100 mm cubes allowed if aggregate ≤ 19 mm.
+K: 150 mm cube; 35 tamps; 27 ± 3°C; 14 N/mm²/min; Average of three
+M: Specimen 0.5 · casting/curing 1 · loading/result 1
+H: 150 mm ka cube, 28 din paani mein, phir machine mein dabao — tootne ka load / area = strength.
+
+Q: Explain the flexure (modulus of rupture) test.
+TY: explain
+A: The **flexure test** is an **indirect test of tensile strength** using a beam under **third-point loading**.
+- Beam **150 × 150 × 700 mm** (100 × 100 × 500 if aggregate ≤ 19 mm).
+- Supports **600 mm span**; two loads at **third points** (200 mm c/c).
+- Cured in water 48 h, tested wet at **0.7 N/mm²/min**.
+- If a > 200 mm: **fb = P·l / (b·d²)**.
+Ex: Pavement design uses flexural strength (e.g., 4.5 MPa).
+K: Modulus of rupture; Third-point loading; 150×150×700; Indirect tensile; fb = Pl/bd²
+M: Purpose 0.5 · specimen/setup 1 · formula 1
+D: flex
+H: Beam ko do jagah se dabao (third points), jahan toote wahan se bending strength nikalo.
+
+Q: Explain the split tensile strength test (IS 5816).
+TY: explain
+IMP
+A: The **split tensile test** is an **indirect method to find tensile strength** of concrete.
+- Cylinder **150 mm dia × 300 mm** placed **horizontally** in CTM.
+- Load along **opposite generators** induces tensile stress across the diameter.
+- Loading rate ≈ **2.0 N/mm²/min**; fails by **splitting along loaded diameter**.
+- **T = 2P / (π D L)**.
+Ex: P = 200 kN → T = 2×200000/(π×150×300) ≈ 2.83 MPa.
+K: Indirect tensile; Cylinder horizontal; Splitting; T = 2P/πDL; IS 5816
+M: Purpose 0.5 · procedure 1 · formula 1
+D: split
+H: Cylinder ko leta ke dabao — beech se do tukde ho jaata hai. Formula 2P/πDL.
+
+Q: Why is the split tensile test preferred over direct tension test?
+TY: why
+A: **Direct tension** is difficult because gripping concrete causes **stress concentration and eccentricity**.
+- Split test uses the **standard cylinder and CTM** — simple and quick.
+- Gives **uniform tensile stress** across the loaded diameter.
+- Results are **more consistent** and reproducible.
+Ex: Same cylinders cast for compression can be used.
+K: Gripping difficulty; Stress concentration; Uniform tensile stress; Simple CTM
+M: Problem of direct test 1 · advantages 1.5
+H: Concrete ko pakad ke kheenchna mushkil — isliye cylinder ko dabake indirectly tension nikalte hain.
+
+@T Specimen effects
+
+Q: Why does a cube show higher strength than a cylinder of the same concrete?
+TY: why
+IMP
+A: A cube's strength is **~25% higher** due to **frictional end restraint** from the loading platens.
+- Platens **oppose lateral expansion**, inducing confining compression at the ends.
+- In a short cube this restraint extends throughout → **non-uniform triaxial compression**.
+- A **cylinder (h/d = 2)** has less end effect → closer to **true uniaxial strength** (≈ 80% of cube).
+Ex: M25 cube ≈ 20 MPa cylinder strength.
+K: End restraint; Platen friction; Triaxial compression; h/d = 2; 25% higher
+M: Reason 1 · mechanism 1 · cylinder 0.5
+H: Machine ki plate cube ko phailne nahi deti — isliye cube zyada strong dikhta hai. Cylinder lamba hai, asli strength batata hai.
+
+Q: Differentiate between cube and cylinder specimens.
+TY: diff
+A: The two standard specimens differ in **shape effect**.
+|Cube|Cylinder|
+|**150 × 150 × 150 mm**|**150 mm dia × 300 mm**|
+|**High end effects** (triaxial)|**Low end effects** (h/d = 2)|
+|Strength **100%** (standard in India)|≈ **80% of cube**; closer to true strength|
+Ex: India/UK use cubes; USA uses cylinders.
+K: 150 mm cube; 150×300 cylinder; End effect; 80% of cube
+M: 3 points 0.75 each + 0.25
+H: Cube = India standard, zyada strength dikhata hai. Cylinder = asli ke kareeb.
+
+Q: How does specimen size and height-to-side ratio affect strength?
+TY: explain
+A: Measured strength depends on **specimen geometry**.
+- **Smaller cube → higher measured strength** (fewer flaws), but lower modulus of elasticity.
+- Increasing **height-to-side ratio** lowers strength relative to cube; stabilises **beyond h/d = 4**.
+- Specimen must be large enough to **represent the largest aggregate**: 100 mm cube if MSA ≤ 19 mm, else 150 mm.
+Ex: 100 mm cubes give slightly higher results than 150 mm cubes.
+K: Smaller size higher strength; Height-to-side ratio; Stabilises beyond 4; Max aggregate size
+M: Size 1 · h/d 0.75 · aggregate 0.75
+H: Chhota cube = zyada strength dikhata hai. Lamba specimen = kam.
+
+Q: How does moisture condition of the specimen affect strength?
+TY: explain
+A: Strength depends on **moisture content at testing**.
+- **Dry specimens show 10–20% higher strength**: Sdry = (1.1–1.2) × Ssaturated.
+- Absorbed water causes **dilation of gel**, reducing cohesion.
+- Hence specimens are **tested immediately after removal** from the curing tank, in saturated condition.
+Ex: A cube left to dry for a day before testing may read high.
+K: Moisture content; Dry 1.1–1.2 times; Dilation of gel; Test immediately
+M: Effect 1 · reason 1 · practice 0.5
+H: Sookha cube 10–20% zyada strong dikhta hai — isliye tank se nikaalte hi test karo.
+
+Q: How does rate of loading and type of testing machine affect strength?
+TY: explain
+A: Faster loading gives **higher apparent strength**.
+- At low rates, more time for **creep** → lower strength; supports **limiting-strain** failure theory.
+- **S = S₁(1 + k log R)**, k = 0.08 for 28 days; standard rate **14 N/mm²/min**; test lasts 2–3 min.
+- Different machines may differ by **up to 20%** — poor centering, platen wear, seating friction, calibration.
+Ex: Calibrate CTM yearly.
+K: Higher rate higher strength; Creep; S = S1(1 + k log R); 14 N/mm²/min; Calibration
+M: Rate effect 1.25 · machine 1.25
+H: Jaldi load = zyada strength. Machine purani ya calibrate nahi to 20% tak galti.
+
+@T Factors influencing strength
+
+Q: Classify the factors influencing strength of concrete.
+TY: list
+IMP
+A: Factors are grouped as **dependent on testing** and **independent of testing**.
+- **Testing-dependent:** specimen **size**, size vs max aggregate, **moisture** condition, **rate of loading**, type of machine.
+- **Independent:** **type and age of cement**, aggregate type/size, **degree of compaction**, **w/c ratio**, aggregate–cement ratio, air voids, **curing method & temperature**, stress condition.
+Ex: Same concrete can show different results in two labs due to testing factors.
+K: Size of specimen; Moisture; Rate of loading; w/c ratio; Compaction; Curing
+M: Two groups 0.5 · testing factors 1 · independent 1
+H: Kuch factors test karne ke tareeke se (size, nami, speed), kuch concrete khud se (w/c, curing, compaction).
+
+Q: Explain the gain of strength of concrete with age. Give age factors.
+TY: explain
+A: Concrete gains strength with age due to **continuing hydration**; rapid at first, then slower.
+|Age|Age factor|
+|7 days|0.65–0.70|
+|28 days|1.00|
+|3 months|1.10|
+|6 months|1.15|
+|12 months|1.20|
+- 28-day strength is the **characteristic strength**.
+Ex: 7-day cube of M25 ≈ 16–17 MPa is on track.
+K: Continuing hydration; 28-day characteristic; 7 days 0.65–0.70; 12 months 1.20
+M: Explanation 1 · factors 1.5
+H: 7 din mein ~2/3 strength, 28 din mein poori, saal bhar mein 20% aur.
+
+Q: State the relationship between 7-day and 28-day strength.
+TY: explain
+A: Early strength is used to **predict 28-day strength**: **f₂₈ = k₂ (f₇)^k₁**.
+- **k₁ = 0.3–0.8** (depends on **type of cement**).
+- **k₂ = 3–4** (depends on **curing conditions**).
+- Helps **monitor construction progress** without waiting 28 days.
+Ex: Mix design trials often accept based on 7-day results.
+K: f28 = k2 f7^k1; k1 cement type; k2 curing; Monitor progress
+M: Formula 1 · constants 1 · use 0.5
+H: 7 din ki strength se 28 din ki strength ka andaza lagaate hain.
+
+Q: Explain the effect of degree of compaction and air voids on strength.
+TY: explain
+A: Air voids **sharply reduce strength**, so full compaction is essential.
+- **5% air voids → ~30% strength loss**; **10% → ~55% loss**.
+- Voids form from **evaporation of excess mixing water** and entrapped air.
+- More voids → higher porosity, permeability, deterioration.
+Ex: Honeycombed column concrete may fail cube-equivalent checks.
+K: Air voids; 5% → 30% loss; 10% → 55%; Porosity; Full compaction
+M: Effect with figures 1.5 · cause 1
+H: 5% hawa = 30% taakat gayab. Isliye vibrator zaroori.
+
+Q: How do aggregate type, size and cement–aggregate ratio affect strength?
+TY: explain
+A: Aggregate properties affect **packing, bond and voids**.
+- **Crushed angular** aggregate → better bond → higher strength than rounded/flaky.
+- **Larger maximum size** → less bond area, heterogeneity → **lower strength** in high-strength concrete.
+- Higher **cement–aggregate ratio** → higher strength up to a limit; beyond it, **shrinkage cracks**.
+Ex: High-strength concrete for tall buildings uses 10–12.5 mm aggregate.
+K: Crushed aggregate; Bond area; Larger size lower strength; Cement–aggregate ratio
+M: Type 0.75 · size 1 · ratio 0.75
+H: Tooti gitti achha bond deti hai. Badi gitti high-strength concrete mein strength ghatati hai.
+
+Q: How do mixing time and curing temperature affect strength?
+TY: explain
+A: Both affect the **degree of hydration** achieved.
+- **Mixing time:** strength increases up to **2 minutes**; beyond that, no significant gain.
+- **Curing temperature:** higher temperature **accelerates hardening** and early strength.
+- Example: **10 h at 90°C** gives ≈ **70% of 28-day strength** (steam curing).
+- Type and age of cement also matter — **old, poorly stored cement loses strength**.
+Ex: Precast plants use steam curing for daily mould turnover.
+K: 2 minutes mixing; Higher temperature; Accelerates hardening; 90°C 70%; Steam curing
+M: Mixing 1 · curing 1 · cement age 0.5
+H: 2 minute mixing kaafi. Garmi mein curing = jaldi strength (steam curing).
+
+@G Compressive strength :: Load at failure ÷ area of 150 mm cube at 28 days
+@G Modulus of rupture :: Flexural tensile strength from beam test
+@G Split tensile strength :: T = 2P/πDL from cylinder loaded on its side
+@G End restraint :: Platen friction that confines specimen ends
+@G Age factor :: Ratio of strength at given age to 28-day strength
+@G Characteristic strength :: Strength below which not more than 5% results fall

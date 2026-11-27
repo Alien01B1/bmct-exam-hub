@@ -1,0 +1,420 @@
+@U props | Concrete: Workability, Durability, Defects & NDT | Module 5 · fresh-concrete tests, durability, defects, elastic properties, creep, shrinkage, NDT
+
+@T Workability
+
+Q: Define workability of concrete.
+TY: define
+IMP
+A: **Workability** is the **ease with which concrete can be mixed, placed, compacted and finished without segregation** or loss of homogeneity.
+- **Road Research Laboratory (UK):** property that determines the **amount of useful internal work necessary to produce full compaction**.
+- Ensures **uniform compaction**, prevents **honeycombing**.
+- Measured by **slump, compacting factor, Vee-Bee** tests (IS 1199).
+Ex: Heavily reinforced columns need higher workability than a mass footing.
+K: Ease of mixing placing compacting; Without segregation; Useful internal work; Full compaction
+M: Definition 1 · RRL definition 1 · importance/tests 0.5
+H: Concrete kitni aasaani se daala, dabaya aur finish kiya ja sake bina alag hue — yahi workability.
+
+Q: Differentiate between workability and consistency.
+TY: diff
+A: Consistency is only one aspect of workability.
+|Workability|Consistency|
+|Ease of **mixing, placing, compacting**|**Degree of fluidity**/mobility|
+|Depends on water, aggregates, admixtures|Mainly depends on **water content**|
+|Depends on **type of work**|High consistency ≠ high workability|
+Ex: A mix workable for a footing may not be workable for a thin slab.
+K: Ease of placing; Fluidity; Water content; Type of work
+M: 3 points 0.75 each + 0.25
+H: Consistency = kitna patla. Workability = kitna kaam laayak — dono alag.
+
+Q: State the factors affecting workability of concrete.
+TY: list
+IMP
+A: Workability depends on **water, mix proportions, aggregate characteristics and admixtures**.
+- **Water content:** more water → more workable (but segregation risk).
+- **Mix proportion:** rich mix → more paste → more workable.
+- **Size:** larger aggregate → less surface area → more workable.
+- **Shape & texture:** **rounded, smooth** better than angular, rough, flaky.
+- **Grading:** well-graded → fewer voids → better.
+- **Admixtures:** air-entrainers, plasticizers increase it.
+Ex: River gravel concrete is more workable than crushed stone concrete.
+K: Water content; Mix proportion; Aggregate size; Shape and texture; Grading; Admixtures
+M: Any 5 factors 0.5 each
+MN: "WM-SSTG-A": Water, Mix, Size, Shape, Texture, Grading, Admixture.
+H: Paani, cement ka hissa, gitti ka size-shape-grading, aur admixture — ye sab workability badalte hain.
+
+Q: Explain the slump test with apparatus and procedure.
+TY: steps
+IMP
+A: The **slump test** measures **consistency** of fresh concrete (aggregate ≤ 38 mm).
+- **Apparatus:** frustum cone **200 mm bottom, 100 mm top, 300 mm high**; tamping rod **16 mm × 600 mm**.
+1. Fill cone in **4 layers**, tamp each **25 times**.
+2. Strike off top level.
+3. **Lift cone vertically** without jerk.
+4. Measure **drop in height** from 300 mm = slump (mm).
+Ex: RCC beams/slabs: 50–100 mm slump.
+K: Slump cone 200-100-300; 4 layers; 25 blows; Lift vertically; Decrease in height
+M: Apparatus 1 · procedure 1 · result 0.5
+D: slump
+H: Cone mein 4 parat bharo, har parat 25 baar thoko, cone uthao, kitna baith gaya — wahi slump.
+
+Q: Name the types of slump and their significance.
+TY: list
+A: The shape of subsided concrete indicates mix quality.
+|Type|Appearance|Indicates|
+|**True slump**|Uniform subsidence|Good, **cohesive** mix|
+|**Shear slump**|One side shears off|**Lack of cohesion**|
+|**Collapse slump**|Mix collapses fully|**Too wet** / very high workability|
+Ex: Shear slump → repeat test; persistent shear means harsh mix.
+K: True slump; Shear slump; Collapse slump; Cohesion; Too wet
+M: 3 types 0.75 each + 0.25
+D: slump
+H: Seedha baitha = achha. Ek taraf khiska = cohesion nahi. Poora phail gaya = bahut geela.
+
+Q: Give typical slump values for different types of work.
+TY: list
+A: Required slump depends on **section size and reinforcement**.
+|Type of work|Slump (mm)|
+|Mass concrete / foundations|25–50|
+|Reinforced beams, slabs|50–100|
+|Thin sections, congested steel|100–175|
+Ex: Pumped concrete in high-rise columns needs 100+ mm slump.
+K: 25–50 foundations; 50–100 RCC; 100–175 congested; Low medium high
+M: 3 values 0.75 each + 0.25
+H: Footing 25–50, beam-slab 50–100, ghana sariya 100–175 mm.
+
+Q: Explain the compacting factor test.
+TY: steps
+IMP
+A: The **compacting factor test** measures the **degree of compaction** under standard work; more sensitive than slump.
+1. Fill **upper hopper**; open trap door → falls to **lower hopper**.
+2. Open second door → falls into **cylinder**; level and weigh → **W₁ (partially compacted)**.
+3. Refill cylinder, **fully compact**, weigh → **W₂**.
+- **CF = W₁ / W₂**.
+Ex: CF 0.85–0.95 = medium workability (RCC); suited to **dry/medium mixes**.
+K: Two hoppers; Partially compacted; Fully compacted; CF = W1/W2; More sensitive
+M: Procedure 1.5 · formula 0.5 · typical value 0.5
+H: Concrete ko girake jitna apne aap dabta hai vs poora dabaane par — dono ka ratio CF.
+
+Q: Explain the Vee-Bee consistometer test.
+TY: explain
+A: The **Vee-Bee test** finds workability of **dry, stiff (low-slump)** concretes.
+- A slump test is done in a **cylindrical pot on a vibrating table**.
+- A **glass disc** is placed on the concrete; vibrator and stopwatch started.
+- Time until concrete surface fully contacts the disc (**cone → cylinder**) = **Vee-Bee degree (seconds)**.
+- **Shorter time = more workable**.
+Ex: Precast paving slab mixes show > 20 s.
+K: Dry stiff concrete; Vibrating table; Glass disc; Remoulding time; Seconds
+M: Purpose 0.75 · procedure 1 · interpretation 0.75
+H: Vibrate karke dekho cone se cylinder banne mein kitne second lage. Kam second = zyada workable.
+
+Q: Compare slump, compacting factor and Vee-Bee tests.
+TY: diff
+A: The three tests suit **different workability ranges**.
+|Test|Suitable for|Measures|
+|Slump|Medium–high workability (25–175 mm)|Consistency; moderate precision|
+|Compacting factor|Low–medium (CF 0.7–1.0)|Degree of compaction; high precision|
+|Vee-Bee|Very low–medium (0–20 s)|Remoulding time; very high precision|
+Ex: Road concrete (very dry) → Vee-Bee or CF, not slump.
+K: Slump consistency; CF degree of compaction; Vee-Bee remoulding time; Precision
+M: 3 rows 0.75 each + 0.25
+H: Geela concrete → slump. Medium/sookha → CF. Bahut sookha → Vee-Bee.
+
+@T Durability
+
+Q: Define durability of concrete. Name the factors affecting it.
+TY: define
+IMP
+A: **Durability** is the **ability of concrete to perform satisfactorily under expected exposure conditions during its service life**, resisting weathering, chemical attack and abrasion.
+- Factors: **permeability**, **frost action**, **sulphate attack**, **carbonation**.
+- Acids, oils, sugar, **sewage** attack; **thermal effects**; **cracks**.
+Ex: Coastal bridges deteriorate fast if concrete is permeable.
+K: Perform satisfactorily; Service life; Permeability; Sulphate attack; Carbonation
+M: Definition 1 · any 6 factors 0.25 each
+H: Durability = poori umar tak bina kharab hue kaam karna. Sabse bada dushman — permeability.
+
+Q: Why is permeability the main cause of deterioration? State remedies.
+TY: why
+A: Most deterioration occurs by **ingress of water and chemicals**, which depends on **permeability**.
+- **Capillary pores** (from high w/c) cause permeability; gel pores are harmless.
+- Leads to chloride/sulphate entry, **steel corrosion**, frost damage.
+- **Remedies:** **low w/c ratio**, **pozzolanas** (fly ash, silica fume), **air entrainment (≤6%)**, autoclaving.
+Ex: Marine piles use low w/c with silica fume.
+K: Ingress of water; Capillary pores; Low w/c; Pozzolana; Air entrainment
+M: Reason 1 · effects 0.5 · remedies 1
+H: Concrete mein chhed honge to paani aur chemicals andar jaayenge — isliye w/c kam rakho.
+
+Q: What is sulphate attack? How is it prevented?
+TY: explain
+IMP
+A: **Sulphate attack** is the reaction of **sulphate ions** from soil/water with **C₃A and hydration products**, forming **expansive ettringite** → cracking.
+- Severity: CaSO₄ mild < Na₂SO₄ moderate < **MgSO₄ most severe** (attacks C₃A and C–S–H).
+- Sources: sulphate soils, groundwater, unwashed aggregates.
+- **Prevention:** **SRPC / supersulphated / slag cement**, low permeability, **pozzolanas**, clean water and aggregates.
+Ex: Foundations in Rajasthan's saline soils use SRPC.
+K: Sulphate ions; C₃A; Ettringite expansion; Magnesium sulphate; SRPC
+M: Definition 1 · severity/source 0.5 · prevention 1
+H: Mitti ka sulphate cement ke C₃A se milke phoolne wala ettringite banata hai — concrete phat jaata hai.
+
+Q: What is carbonation of concrete? How does it cause corrosion?
+TY: explain
+IMP
+A: **Carbonation** is the reaction of **atmospheric CO₂ (with moisture) with Ca(OH)₂** forming **CaCO₃**.
+- It **lowers pH from ~12–13 to below 10**.
+- Loss of alkalinity **destroys the passive film on steel** → **reinforcement corrosion**, cracks, spalling.
+- **Remedies:** dense low-permeability concrete, **adequate cover**, protective coatings, proper curing.
+Ex: Old buildings in polluted cities like Delhi show spalled balcony slabs.
+K: CO₂; Ca(OH)₂ to CaCO₃; pH below 10; Passive film; Cover
+M: Definition 1 · mechanism 1 · remedy 0.5
+H: Hawa ka CO₂ concrete ki alkalinity khatam kar deta hai — sariya ka suraksha kavach toot jaata hai aur jung lagti hai.
+
+Q: What is frost action? How can it be prevented?
+TY: explain
+A: **Frost action** is damage caused by **freezing of water in concrete pores** → expansion → cracking and scaling.
+- Favoured by **horizontal exposed surfaces**, deep freezing, **repeated freeze–thaw cycles**, **de-icing salts**.
+- **Remedies:** **air-entrained concrete**, **low w/c**, dense concrete, proper drainage and surface protection.
+Ex: Roads in Himachal and Kashmir use air-entrained concrete.
+K: Freezing of pore water; Expansion; Freeze–thaw cycles; De-icing salts; Air entrainment
+M: Definition 1 · factors 0.75 · remedies 0.75
+H: Pore mein paani jamke barf banta hai, phoolta hai, concrete todta hai. Air bubbles se bachav.
+
+Q: How do sewage, acids, oils and sugar affect concrete?
+TY: explain
+A: Several chemicals **attack the cement paste** of concrete.
+- **Sewage:** H₂S from septic sewage → **H₂SO₄** attacks concrete; full flowing sewers less affected.
+- **Organic acids** (acetic, lactic, butyric) attack severely.
+- **Vegetable/animal oils** (fish, cottonseed) cause slow deterioration; mineral oils raise permeability of fresh concrete.
+- **Sugar:** retarder in small doses, **corrosive in large amounts**.
+- Remedy: dense concrete, **sodium silicate, tar, asphalt** coatings.
+Ex: Sugar mill floors are coated with sodium silicate.
+K: H₂S to H₂SO₄; Organic acids; Fish oil; Sugar; Sodium silicate coating
+M: Any 4 agents 0.5 each + remedy 0.5
+H: Gutter ki gas acid banke concrete khaati hai; cheeni zyada ho to bhi nuksaan.
+
+@T Defects in concrete
+
+Q: Differentiate between segregation and bleeding.
+TY: diff
+IMP
+A: Both are defects of fresh concrete; **bleeding is a special case of segregation**.
+|Segregation|Bleeding|
+|**Separation of constituents** (coarse aggregate, paste, water)|**Upward movement of water** as solids settle|
+|Causes: dropping from height, over-vibration, harsh mix|Causes: wet mix, over-vibration, coarse sand|
+|Effect: honeycombing, non-uniform concrete|Effect: weak bond, **laitance** layer|
+Ex: Remedy for both: proper fines, air entrainment, pozzolanas, controlled vibration.
+K: Separation of constituents; Upward water; Over-vibration; Honeycombing; Laitance
+M: 3 points 0.75 each + 0.25
+H: Segregation = gitti, paste, paani alag-alag. Bleeding = sirf paani upar aa jaana.
+
+Q: What is laitance? How is it removed?
+TY: define
+A: **Laitance** is a **thin layer of cement–water slurry (fines)** that rises to the surface during compaction and **sets on top**.
+- It is **weak**, causes **rapid weathering**, dusting and surface cracks.
+- It weakens bond with the next layer.
+- **Remedy:** **remove laitance** (wire brush/chip) before placing the next lift or topping.
+Ex: Construction joints in dams are green-cut to remove laitance.
+K: Cement slurry layer; Rises to surface; Weak; Remove before next lift
+M: Definition 1 · effect 0.75 · remedy 0.75
+H: Upar jo patli safed kamzor parat jamti hai — wo laitance. Agli parat se pehle hata do.
+
+Q: What is crazing? State its causes and remedies.
+TY: define
+A: **Crazing** is a **network of fine, shallow surface cracks** (usually < 12 mm deep).
+- Caused by **differential shrinkage** between surface and interior.
+- Not structurally serious but **spoils appearance**.
+- **Remedies:** earth-moist or **low w/c** mix, **avoid excessive trowelling**, remove cement skin to expose aggregate.
+Ex: Over-trowelled floor tiles often show crazing.
+K: Fine shallow cracks; Differential shrinkage; Appearance; Avoid trowelling
+M: Definition 1 · cause 0.75 · remedies 0.75
+H: Surface pe makdi ke jaale jaisi baarik daraarein — upar aur andar ke alag shrinkage se.
+
+Q: What is efflorescence? State its causes and remedies.
+TY: define
+A: **Efflorescence** is **fluffy white salt deposits** on the surface of concrete or masonry.
+- Caused by **salty water**, **unwashed aggregates**, and **leaching of soluble salts** by rainwater (also excess alkalis in cement).
+- **Remedies:** use **clean materials and fresh water**; apply **water-repellent coating**.
+Ex: White patches on new brick walls after monsoon.
+K: White salt deposits; Soluble salts; Unwashed aggregate; Water repellent
+M: Definition 1 · causes 0.75 · remedies 0.75
+H: Deewar par safed namak jaisa jamaav — paani ke saath namak bahar aake sookh jaata hai.
+
+Q: State the causes of cracks in concrete.
+TY: list
+A: Cracks arise from **material, mix, workmanship and environmental** causes.
+- **Excess water** → settlement, voids, shrinkage cracks.
+- **Early loss of water** (hot weather, dry forms) → **plastic shrinkage cracks**.
+- **Alkali–aggregate reaction** → expansion.
+- **Corrosion of steel** → rust expands, cracks with stains.
+- **Freeze–thaw**, thermal stresses, unsound materials.
+Ex: Map cracking in old dams is often due to AAR.
+K: Excess water; Plastic shrinkage; Alkali–aggregate reaction; Steel corrosion; Freeze–thaw
+M: Any 5 causes 0.5 each
+H: Zyada paani, jaldi sookhna, sariya mein jung, AAR, barf — sab daraar laate hain.
+
+@T Elastic properties, creep & shrinkage
+
+Q: What is modulus of elasticity of concrete? Give its IS formula.
+TY: define
+A: **Modulus of elasticity** of concrete is the **slope of the stress–strain curve at zero stress** (initial tangent), since concrete has **no definite elastic limit**.
+- IS 456: **Ec = 5000 √fck** N/mm².
+- Typical range: **14 × 10³ to 40 × 10³ N/mm²**.
+- Increases with **density, age**; depends on aggregate type and curing.
+Ex: M25 → Ec = 5000 × 5 = 25,000 N/mm².
+K: Slope of stress–strain curve; No definite elastic limit; 5000√fck; 14–40 kN/mm²
+M: Definition 1 · formula 1 · factors 0.5
+H: Concrete perfect elastic nahi; E = 5000√fck. M25 ka E = 25,000 MPa.
+
+Q: Define Poisson's ratio of concrete and give its range.
+TY: define
+A: **Poisson's ratio (μ)** is the **ratio of lateral strain to axial strain** under load.
+- For concrete, lateral strain is **1/6 to 1/12 of axial strain**.
+- Typical range: **0.15 – 0.20**.
+- Increases with **richer mixes**.
+Ex: IS 456 takes μ = 0.2 for design.
+K: Lateral strain / axial strain; 1/6 to 1/12; 0.15–0.20; Richer mix
+M: Definition 1 · range 1 · factor 0.5
+H: Dabane par concrete bagal mein kitna phailta hai — uska ratio. 0.15–0.2.
+
+Q: Define creep of concrete. State its factors and effects.
+TY: define
+IMP
+A: **Creep** is the **time-dependent increase in strain under sustained load** (plastic flow / time yield).
+- Rapid at first; terminal creep in about **5 years**.
+- **Increased by:** high sustained stress, **loading at early age**, porous aggregates, poor compaction.
+- **Causes:** closure of voids, viscous flow of paste, movement of gel water.
+- **Effects in RCC:** stress shifts **from concrete to steel**; large **deflections**; loss of prestress.
+Ex: Long-span slabs sag more over years due to creep.
+K: Time-dependent strain; Sustained load; Plastic flow; Early loading; Deflection
+M: Definition 1 · factors 0.75 · effects 0.75
+H: Load lagaatar raha to concrete dheere-dheere aur dabta jaata hai — yahi creep.
+
+Q: Differentiate between creep and shrinkage.
+TY: diff
+IMP
+A: Both cause time-dependent deformation, but **creep needs load; shrinkage does not**.
+|Creep|Shrinkage|
+|Strain under **sustained load**|Contraction **without external load**|
+|Due to viscous flow, gel water movement|Due to **loss of moisture**|
+|Increases with stress and early loading|Increases with **high w/c, high cement, low humidity**|
+Ex: Schorer's formula for shrinkage: εs = 0.00125 (0.90 − h).
+K: Sustained load; Without load; Loss of moisture; Time dependent
+M: 3 points 0.75 each + 0.25
+H: Creep = load se. Shrinkage = paani sookhne se, bina load ke.
+
+Q: Differentiate between plastic shrinkage and drying shrinkage.
+TY: diff
+A: **Shrinkage** is contraction of concrete in the absence of load; it occurs in two stages.
+|Plastic shrinkage|Drying shrinkage|
+|Occurs **before setting** (fresh concrete)|Occurs **after hardening**|
+|Due to **evaporation and absorption** of water|Due to **loss of moisture** from hardened paste|
+|Prevented by early curing, wind breaks|Reduced by low w/c, less cement, curing|
+Ex: Plastic shrinkage cracks appear on slabs cast on hot windy days.
+K: Before setting; Evaporation; After hardening; Moisture loss; Schorer's formula
+M: 3 points 0.75 each + 0.25
+H: Plastic = geele concrete mein, Drying = sakht hone ke baad.
+
+@T Non-destructive testing
+
+Q: What is non-destructive testing of concrete? State its advantages.
+TY: define
+IMP
+A: **NDT** assesses **in-situ quality of concrete without damaging the structure**, by measuring related physical properties (hardness, rebound, pulse velocity).
+- **In-situ** testing — no separate samples.
+- **Long-term monitoring** possible.
+- **No destruction**, **no material wastage**.
+- Quick and usable in **lab and field**.
+Ex: Structural audit of old Mumbai buildings uses rebound hammer + UPV.
+K: Without damage; In-situ; Rebound; Pulse velocity; No wastage
+M: Definition 1 · 3 advantages 0.5 each
+H: Building tode bina uski concrete ki quality jaanchna — NDT.
+
+Q: Name the categories of NDT methods.
+TY: list
+A: NDT methods are grouped by the **property measured**.
+1. **Penetration** tests (Windsor probe)
+2. **Rebound** tests (Schmidt hammer)
+3. **Pull-out** techniques
+4. **Dynamic** tests (Ultrasonic pulse velocity)
+5. **Radioactive** tests (X-ray, γ-ray)
+6. **Maturity** concept
+Ex: UPV and rebound hammer are the most common field methods.
+K: Penetration; Rebound; Pull-out; Ultrasonic; Radioactive; Maturity
+M: 6 categories ~0.4 each
+MN: "PR-PDR-M": Penetration, Rebound, Pull-out, Dynamic, Radioactive, Maturity.
+D: ndt
+H: 6 tarah ke NDT: ghusao, uchhalo, kheencho, awaaz bhejo, radiation, maturity.
+
+Q: Explain the rebound hammer test.
+TY: explain
+IMP
+A: The **rebound (Schmidt) hammer** is a **surface hardness tester** whose **rebound number** is correlated to compressive strength.
+- A **spring-controlled mass** strikes the surface; rebound distance is read.
+- **Advantages:** simple, **inexpensive, quick**.
+- **Limitations:** accuracy **±15–20%**; affected by surface smoothness, moisture, **carbonation**, aggregate type, orientation.
+Ex: Used in structural audits to map weak zones on columns.
+K: Schmidt hammer; Surface hardness; Rebound number; Spring-controlled; ±15–20%
+M: Principle 1 · advantages 0.75 · limitations 0.75
+H: Hathoda maaro, kitna uchhla — usse strength ka andaza. Sasta par sirf surface ka.
+
+Q: Explain the ultrasonic pulse velocity test and give quality ratings.
+TY: explain
+IMP
+A: **UPV test** measures the **travel time of an ultrasonic pulse** through concrete between two transducers; velocity indicates quality.
+- Detects **uniformity, cracks, voids**, damage.
+|Velocity (m/s)|Quality|
+|> 5000|Excellent|
+|4000–5000|Good|
+|3000–4000|Questionable|
+|< 3000|Poor / very poor|
+- Limitations: ±20% accuracy; affected by moisture, reinforcement.
+Ex: Used to check fire-damaged slabs.
+K: Ultrasonic pulse; Transducers; Pulse velocity; >4000 good; Cracks voids
+M: Principle 1 · ratings 1 · uses/limits 0.5
+H: Awaaz ki tarang concrete se bhejo — jitni tez pahunchi, concrete utna ghana aur achha.
+
+Q: Explain the pull-out test and penetration (Windsor probe) test.
+TY: explain
+A: Both measure **in-situ strength** with minor local damage.
+- **Pull-out:** steel rod with enlarged end **embedded before casting**; **force to pull out** correlates to strength. Quantitative, but must be **pre-planned**.
+- **Windsor probe:** probe (**6.5 mm × 80 mm**) **driven by powder gun**; **depth of penetration** indicates strength. Quick, but needs calibration.
+Ex: Pull-out inserts are placed in post-tensioned slabs to time stressing.
+K: Embedded rod; Pull-out force; Powder gun; Depth of penetration; Calibration
+M: Pull-out 1.25 · Windsor 1.25
+H: Pull-out = pehle se lagi rod kheencho. Windsor = goli jaisa probe maaro, kitna ghusa dekho.
+
+Q: Why is the core test called partially destructive?
+TY: why
+A: In the **core test**, **cylindrical cores are drilled out** of the structure and crushed for compressive strength.
+- Since it **removes material**, it is **partially destructive**, not strictly NDT.
+- **Equivalent cube strength ≈ 85%** of specified cube strength is acceptable.
+- Gives the **most reliable** in-situ strength; holes must be repaired.
+Ex: Done when site cube results fail.
+K: Drilled cores; Removes material; Partially destructive; 85% equivalent cube
+M: Test 1 · reason 1 · acceptance 0.5
+H: Core test mein concrete ka tukda kaatke nikaalte hain — isliye pura NDT nahi.
+
+Q: State the need for NDT in new and existing structures.
+TY: list
+A: NDT is used both **during construction** and for **assessing old structures**.
+- **New:** when specimen results **fail**; doubtful workmanship; **quality control**; timing of **formwork removal, prestressing**, loading.
+- **Existing:** assess deterioration from **chemical attack, fire, explosion**, environment; evaluate **load capacity** for change of use or ownership.
+Ex: Post-fire assessment of a mall structure.
+K: Specimen failure; Formwork removal; Quality control; Fire damage; Load capacity
+M: New 1.25 · existing 1.25
+H: Naye structure mein quality check, purane mein kitna kharab hua — dono ke liye NDT.
+
+@G Workability :: Ease of mixing, placing, compacting and finishing without segregation
+@G Slump :: Drop in height of concrete after lifting the 300 mm cone
+@G Compacting factor :: Weight of partially compacted ÷ fully compacted concrete
+@G Vee-Bee degree :: Time (s) to remould a cone of concrete to a cylinder under vibration
+@G Durability :: Ability to perform satisfactorily over service life in its exposure
+@G Carbonation :: CO₂ converting Ca(OH)₂ to CaCO₃, lowering pH below 10
+@G Sulphate attack :: Expansive reaction of sulphates with C₃A forming ettringite
+@G Segregation :: Separation of concrete constituents
+@G Bleeding :: Upward movement of water in fresh concrete
+@G Laitance :: Weak cement slurry layer formed on surface
+@G Crazing :: Network of fine shallow surface cracks
+@G Efflorescence :: White salt deposits on surface
+@G Creep :: Time-dependent strain under sustained load
+@G Shrinkage :: Contraction of concrete without load due to moisture loss
+@G UPV :: Ultrasonic pulse velocity test for concrete quality
+@G Rebound hammer :: Schmidt hammer; surface hardness NDT
